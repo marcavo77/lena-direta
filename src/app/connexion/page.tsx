@@ -194,7 +194,7 @@ function AuthContent() {
                       onClick={(e) => {
                         e.preventDefault()
                         alert(
-                          "Pour réinitialiser votre mot de passe, contactez notre support à contact@lenadireta.com ou sur WhatsApp au +34 672 86 83 32."
+                          "Pour réinitialiser votre mot de passe, contactez notre support à contact@lenadireta.com ou sur WhatsApp au +34 603 12 93 71."
                         )
                       }}
                       className="text-[11px] text-stone-400 hover:text-amber-400 transition-colors"
@@ -433,13 +433,13 @@ function AuthContent() {
                 <div className="text-stone-400 text-[11px] mt-0.5">Discussion directe sur WhatsApp du lundi au samedi.</div>
               </div>
               <a
-                href="https://wa.me/34672868332"
+                href="https://wa.me/34603129371"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="shrink-0 inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-3.5 py-2 rounded-xl text-xs transition-colors"
               >
                 <WhatsAppIcon className="w-3.5 h-3.5" />
-                <span>+34 672 86 83 32</span>
+                <span>+34 603 12 93 71</span>
               </a>
             </div>
           </div>

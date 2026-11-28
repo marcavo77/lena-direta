@@ -627,13 +627,13 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
               {/* Pied du tiroir avec WhatsApp */}
               <div className="p-4 border-t border-stone-800 bg-stone-950 space-y-2 shrink-0">
                 <a
-                  href="https://wa.me/34672868332"
+                  href="https://wa.me/34603129371"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider active:scale-[0.99] transition-transform"
                 >
                   <WhatsAppIcon className="w-4 h-4" />
-                  <span>+34 672 86 83 32 (WhatsApp)</span>
+                  <span>+34 603 12 93 71 (WhatsApp)</span>
                 </a>
 
                 <div className="text-center text-[10px] text-stone-400 pt-1 flex items-center justify-center gap-1.5">

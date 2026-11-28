@@ -348,7 +348,7 @@ export default function CheckoutTunnelPage() {
         setSubmitting(false)
       }
     } catch {
-      setErrorMessage("Erreur technique. Veuillez contacter notre service commercial sur WhatsApp au +34 672 86 83 32.")
+      setErrorMessage("Erreur technique. Veuillez contacter notre service commercial sur WhatsApp au +34 603 12 93 71.")
       setSubmitting(false)
     }
   }
@@ -1085,7 +1085,7 @@ export default function CheckoutTunnelPage() {
                             </span>
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Paiement direct par virement bancaire SEPA (ING). Coordonnées bancaires transmises à la confirmation avec référence unique.
+                            Paiement direct par virement bancaire SEPA (Revolut). Coordonnées bancaires transmises à la confirmation avec référence unique.
                           </div>
                         </div>
                       </div>
@@ -1096,15 +1096,15 @@ export default function CheckoutTunnelPage() {
                       <div className="mt-3.5 pt-3 border-t border-amber-500/20 text-xs text-stone-300 grid grid-cols-1 sm:grid-cols-3 gap-2 bg-stone-950/60 p-3 rounded-lg font-mono">
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">Titulaire</span>
-                          <span className="font-bold text-stone-200">MARTIN NAVARRO SERGIO</span>
+                          <span className="font-bold text-stone-200">Juan Torres De La Rosa</span>
                         </div>
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">Banque</span>
-                          <span className="text-stone-300">ING (ING Bank Spain)</span>
+                          <span className="text-stone-300">Revolut</span>
                         </div>
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">IBAN Début</span>
-                          <span className="text-amber-400 font-bold">ES52 1465 0230 ...</span>
+                          <span className="text-amber-400 font-bold">ES05 1583 0001 ...</span>
                         </div>
                       </div>
                     )}

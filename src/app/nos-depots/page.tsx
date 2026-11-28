@@ -26,7 +26,7 @@ const DEPOTS = [
     badge: "Exploitation Forestière • Stock permanent",
     address: "Carretera de Vilanova a l'Arboç, Km. 2",
     city: "08800 Vilanova i la Geltrú, Barcelone, Espagne",
-    phone: "+34 672 86 83 32",
+    phone: "+34 603 12 93 71",
     hours: "Lun - Ven : 8h00 - 18h30 • Sam : 8h00 - 16h00",
     description: "Siège de l'exploitation. Tous nos produits sont stockés sous hangars ventilés. Pont-bascule et chariots gros tonnage.",
     access: "Accès poids lourds, véhicules légers et remorques sans restriction.",
@@ -37,7 +37,7 @@ const DEPOTS = [
     badge: "Hub Régional",
     address: "14 Avenue des Artisans",
     city: "77000 Melun",
-    phone: "+34 672 86 83 32",
+    phone: "+34 603 12 93 71",
     hours: "Lun - Ven : 8h30 - 18h00 • Sam : 8h30 - 13h00",
     description: "Plateforme logistique pour l'agglomération melunaise et Fontainebleau. Chargement rapide au chariot élévateur.",
     access: "Proche N105 et A5. Accès facile remorques et utilitaires.",
@@ -48,7 +48,7 @@ const DEPOTS = [
     badge: "Hub Régional",
     address: "ZI des Saules, Rue des Scieurs",
     city: "77100 Meaux",
-    phone: "+34 672 86 83 32",
+    phone: "+34 603 12 93 71",
     hours: "Lun - Ven : 8h00 - 18h00 • Sam : 8h00 - 12h30",
     description: "Dépôt desservant tout le nord 77, l'Oise et le Val-d'Oise. Bûches 33cm, 50cm et pellets Din+ en stock continu.",
     access: "À 5 minutes de la RN3. Quai de chargement et cariste disponible.",
@@ -59,7 +59,7 @@ const DEPOTS = [
     badge: "Plateforme Essonne",
     address: "Plateforme Logistique des Bois, Route de Melun",
     city: "91100 Corbeil-Essonnes",
-    phone: "+34 672 86 83 32",
+    phone: "+34 603 12 93 71",
     hours: "Lun - Ven : 8h30 - 17h30 • Sam fermé",
     description: "Centre logistique dédié à l'Essonne et au Sud Francilien. Chargement direct sur plateau ou dans véhicule utilitaire.",
     access: "Sortie immédiate Francilienne N104 / A6.",
@@ -173,7 +173,7 @@ export default function NosDepotsPage() {
                       </div>
 
                       <a
-                        href="https://wa.me/34672868332"
+                        href="https://wa.me/34603129371"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2 text-stone-300 hover:text-emerald-400 transition-colors"

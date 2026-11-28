@@ -66,13 +66,13 @@ export function Footer() {
           </p>
           <div className="mt-4 flex flex-col gap-2">
             <a
-              href="https://wa.me/34672868332"
+              href="https://wa.me/34603129371"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-xs text-stone-300 hover:text-emerald-400 transition-colors"
             >
               <WhatsAppIcon className="w-4 h-4 text-emerald-500 shrink-0" />
-              <span>Discussion WhatsApp &amp; commandes : <strong>+34 672 86 83 32</strong></span>
+              <span>Discussion WhatsApp &amp; commandes : <strong>+34 603 12 93 71</strong></span>
             </a>
             <a
               href="mailto:contact@lena-directa.company"

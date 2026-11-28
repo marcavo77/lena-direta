@@ -25,11 +25,11 @@ export function HomeStickyBar() {
 
       <div className="flex items-center gap-2">
         <a
-          href="https://wa.me/34672868332"
+          href="https://wa.me/34603129371"
           target="_blank"
           rel="noopener noreferrer"
           className="w-11 h-11 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-500 shrink-0 transition-colors"
-          aria-label="Discuter sur WhatsApp (+34 672 86 83 32)"
+          aria-label="Discuter sur WhatsApp (+34 603 12 93 71)"
         >
           <WhatsAppIcon className="w-5 h-5 text-emerald-500" />
         </a>

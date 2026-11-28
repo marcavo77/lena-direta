@@ -100,7 +100,7 @@ export default function CartPage() {
         )
       } else {
         setPcMessage(
-          res.message || "Zone hors couverture directe. Contactez notre service logistique sur WhatsApp au +34 672 86 83 32."
+          res.message || "Zone hors couverture directe. Contactez notre service logistique sur WhatsApp au +34 603 12 93 71."
         )
       }
     } catch {

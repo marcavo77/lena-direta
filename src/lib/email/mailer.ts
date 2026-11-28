@@ -72,7 +72,7 @@ function wrapEmailLayout(title: string, bodyHtml: string): string {
           <tr>
             <td style="padding:20px 28px;border-top:1px solid #292524;background-color:#151312;font-size:11px;color:#a8a29e;line-height:1.6;">
               <strong style="color:#e7e5e4;">LeñaDirecta</strong> — Carretera de Vilanova a l'Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelone, Espagne<br />
-              Email : <a href="mailto:contact@lena-directa.company" style="color:#f59e0b;text-decoration:none;">contact@lena-directa.company</a> • WhatsApp : +34 672 86 83 32<br />
+              Email : <a href="mailto:contact@lena-directa.company" style="color:#f59e0b;text-decoration:none;">contact@lena-directa.company</a> • WhatsApp : +34 603 12 93 71<br />
               Site officiel : <a href="${SITE_URL}" style="color:#f59e0b;text-decoration:none;">${SITE_URL}</a>
             </td>
           </tr>
@@ -235,7 +235,7 @@ export async function sendContactEmails(data: {
         ${safeMessage}
       </div>
       <p style="margin:0;font-size:12px;color:#a8a29e;line-height:1.6;">
-        Besoin d'une réponse urgente ? Écrivez-nous directement sur WhatsApp au <strong style="color:#34d399;">+34 672 86 83 32</strong> ou répondez simplement à cet email.
+        Besoin d'une réponse urgente ? Écrivez-nous directement sur WhatsApp au <strong style="color:#34d399;">+34 603 12 93 71</strong> ou répondez simplement à cet email.
       </p>
     `
   )
@@ -318,10 +318,10 @@ export async function sendOrderCreatedEmails(data: {
       </table>
       <div style="background-color:#121110;border:1px solid #d97706;border-radius:12px;padding:16px;font-size:12px;line-height:1.6;margin-bottom:18px;">
         <strong style="color:#f59e0b;display:block;margin-bottom:6px;text-transform:uppercase;">Coordonnées Bancaires (RIB) pour le virement :</strong>
-        Titulaire : <strong style="color:#f5f5f4;">MARTIN NAVARRO SERGIO</strong><br />
-        Banque : ING (ING Bank Spain)<br />
-        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES52 1465 0230 4417 4407 3036</strong><br />
-        BIC : <strong style="color:#f5f5f4;font-family:monospace;">INGDESMMXXX</strong><br />
+        Titulaire : <strong style="color:#f5f5f4;">Juan Torres De La Rosa</strong><br />
+        Banque : Revolut<br />
+        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES05 1583 0001 1490 3654 4821</strong><br />
+        BIC : <strong style="color:#f5f5f4;font-family:monospace;">REVOESM2XXX</strong><br />
         Référence obligatoire : <strong style="color:#f5f5f4;font-family:monospace;">${escapeHtml(data.orderNumber)}</strong>
       </div>
       <div style="text-align:center;">

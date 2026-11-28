@@ -118,21 +118,21 @@ export default async function MonComptePage() {
               <div className="bg-stone-900 border border-stone-800 rounded-xl p-3 text-xs space-y-2 font-mono">
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titulaire</div>
-                  <div className="text-stone-200 font-semibold">MARTIN NAVARRO SERGIO</div>
+                  <div className="text-stone-200 font-semibold">Juan Torres De La Rosa</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Banque</div>
-                  <div className="text-stone-300">ING (ING Bank Spain)</div>
+                  <div className="text-stone-300">Revolut</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zone SEPA)</div>
                   <div className="text-amber-400 font-bold text-[11px] select-all">
-                    ES52 1465 0230 4417 4407 3036
+                    ES05 1583 0001 1490 3654 4821
                   </div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">BIC / SWIFT</div>
-                  <div className="text-stone-300 font-bold">INGDESMMXXX</div>
+                  <div className="text-stone-300 font-bold">REVOESM2XXX</div>
                 </div>
               </div>
             </div>
@@ -147,13 +147,13 @@ export default async function MonComptePage() {
                 Une question sur un cubage, un accès ou un virement ? Nos conseillers répondent en direct sur WhatsApp du lundi au samedi.
               </p>
               <a
-                href="https://wa.me/34672868332"
+                href="https://wa.me/34603129371"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 w-full font-bold text-white py-2.5 bg-emerald-600 hover:bg-emerald-500 rounded-xl text-xs transition-colors"
               >
                 <WhatsAppIcon className="w-4 h-4" />
-                <span>WhatsApp : +34 672 86 83 32</span>
+                <span>WhatsApp : +34 603 12 93 71</span>
               </a>
             </div>
           </div>

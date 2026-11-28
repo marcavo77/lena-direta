@@ -144,14 +144,14 @@ export function Header() {
               </Link>
 
               <a
-                href="https://wa.me/34672868332"
+                href="https://wa.me/34603129371"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden sm:flex items-center gap-1.5 text-stone-300 hover:text-emerald-400 font-bold transition-colors"
                 title="Discuter sur WhatsApp"
               >
                 <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-500" />
-                <span>+34 672 86 83 32</span>
+                <span>+34 603 12 93 71</span>
               </a>
 
               {/* Bouton Se Connecter / Mon Espace (Flèche rouge de la capture 2) */}
