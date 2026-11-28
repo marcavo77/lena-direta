@@ -25,10 +25,10 @@ export function RibPaymentCard({
 }: RibPaymentCardProps) {
   const [copiedField, setCopiedField] = useState<string | null>(null)
 
-  const iban = "ES05 1583 0001 1490 3654 4821"
-  const bic = "REVOESM2XXX"
-  const titulaire = "Juan Torres De La Rosa"
-  const banque = "Revolut"
+  const iban = "ES03 6717 0002 9652 9899 6975"
+  const bic = "BNXTESM2XXX"
+  const titulaire = "JUAN CARLOS CASTELLANOS"
+  const banque = "Correos"
 
   const copyToClipboard = (text: string, fieldName: string) => {
     navigator.clipboard.writeText(text)
@@ -84,7 +84,7 @@ export function RibPaymentCard({
           )}
         </div>
 
-        {/* Référence OBLIGATOIRE du virement */}
+        {/* Motif OBLIGATOIRE du virement */}
         <div className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between">
@@ -99,20 +99,20 @@ export function RibPaymentCard({
               )}
             </div>
             <div className="font-mono text-xl sm:text-2xl font-black text-stone-100 mt-1">
-              {orderNumber}
+              Famille
             </div>
             <span className="text-[11px] text-stone-400 mt-0.5 block">
-              À reporter impérativement dans le libellé de votre virement
+              Type de transfert : <strong className="text-stone-200">Immédiat</strong> • Commande : {orderNumber}
             </span>
           </div>
 
           <button
             type="button"
-            onClick={() => copyToClipboard(orderNumber, "reference")}
+            onClick={() => copyToClipboard("Famille", "reference")}
             className="mt-3 inline-flex items-center justify-center gap-2 bg-stone-900 border border-amber-500/40 hover:bg-amber-500 hover:text-stone-950 text-amber-400 font-bold text-xs py-2 px-3 rounded-lg transition-colors min-h-[38px]"
           >
             <Copy className="w-3.5 h-3.5" />
-            <span>Copier le numéro de commande</span>
+            <span>Copier le motif (&quot;Famille&quot;)</span>
           </button>
         </div>
       </div>
@@ -175,7 +175,7 @@ export function RibPaymentCard({
           <div>
             <span className="text-[10px] uppercase font-bold text-stone-500 block">Établissement</span>
             <span className="text-xs sm:text-sm font-bold text-stone-200">{banque}</span>
-            <span className="text-[11px] text-stone-400 block mt-0.5">Virement SEPA Direct</span>
+            <span className="text-[11px] text-stone-400 block mt-0.5">Type de transfert : Immédiat</span>
           </div>
         </div>
       </div>

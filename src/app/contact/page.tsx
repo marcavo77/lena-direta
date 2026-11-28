@@ -305,7 +305,7 @@ export default function ContactPage() {
                       Service Comptabilité &amp; Virements
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
-                      Virements Bancaires SEPA (Revolut)
+                      Virements Bancaires SEPA (Correos)
                     </h3>
                   </div>
                 </div>

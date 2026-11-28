@@ -118,21 +118,31 @@ export default async function MonComptePage() {
               <div className="bg-stone-900 border border-stone-800 rounded-xl p-3 text-xs space-y-2 font-mono">
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titulaire</div>
-                  <div className="text-stone-200 font-semibold">Juan Torres De La Rosa</div>
+                  <div className="text-stone-200 font-semibold">JUAN CARLOS CASTELLANOS</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Banque</div>
-                  <div className="text-stone-300">Revolut</div>
+                  <div className="text-stone-300">Correos</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zone SEPA)</div>
                   <div className="text-amber-400 font-bold text-[11px] select-all">
-                    ES05 1583 0001 1490 3654 4821
+                    ES03 6717 0002 9652 9899 6975
                   </div>
                 </div>
                 <div>
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">BIC / SWIFT</div>
-                  <div className="text-stone-300 font-bold">REVOESM2XXX</div>
+                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">SWIFT / BIC</div>
+                  <div className="text-stone-300 font-bold">BNXTESM2XXX</div>
+                </div>
+                <div className="grid grid-cols-2 gap-2 pt-1 border-t border-stone-800/80">
+                  <div>
+                    <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Transfert</div>
+                    <div className="text-emerald-400 font-bold">Immédiat</div>
+                  </div>
+                  <div>
+                    <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Motif</div>
+                    <div className="text-amber-400 font-bold">Famille</div>
+                  </div>
                 </div>
               </div>
             </div>
