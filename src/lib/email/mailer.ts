@@ -72,7 +72,7 @@ function wrapEmailLayout(title: string, bodyHtml: string): string {
           <tr>
             <td style="padding:20px 28px;border-top:1px solid #292524;background-color:#151312;font-size:11px;color:#a8a29e;line-height:1.6;">
               <strong style="color:#e7e5e4;">LeñaDirecta</strong> — Carretera de Vilanova a l'Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelone, Espagne<br />
-              Email : <a href="mailto:contact@lena-directa.company" style="color:#f59e0b;text-decoration:none;">contact@lena-directa.company</a> • WhatsApp : +34 603 12 93 71<br />
+              Email : <a href="mailto:contact@lena-directa.company" style="color:#f59e0b;text-decoration:none;">contact@lena-directa.company</a> • WhatsApp : +34 633 52 23 45<br />
               Site officiel : <a href="${SITE_URL}" style="color:#f59e0b;text-decoration:none;">${SITE_URL}</a>
             </td>
           </tr>
@@ -235,7 +235,7 @@ export async function sendContactEmails(data: {
         ${safeMessage}
       </div>
       <p style="margin:0;font-size:12px;color:#a8a29e;line-height:1.6;">
-        Besoin d'une réponse urgente ? Écrivez-nous directement sur WhatsApp au <strong style="color:#34d399;">+34 603 12 93 71</strong> ou répondez simplement à cet email.
+        Besoin d'une réponse urgente ? Écrivez-nous directement sur WhatsApp au <strong style="color:#34d399;">+34 633 52 23 45</strong> ou répondez simplement à cet email.
       </p>
     `
   )
@@ -318,13 +318,11 @@ export async function sendOrderCreatedEmails(data: {
       </table>
       <div style="background-color:#121110;border:1px solid #d97706;border-radius:12px;padding:16px;font-size:12px;line-height:1.6;margin-bottom:18px;">
         <strong style="color:#f59e0b;display:block;margin-bottom:6px;text-transform:uppercase;">Coordonnées Bancaires (RIB) pour le virement :</strong>
-        Titulaire : <strong style="color:#f5f5f4;">JUAN CARLOS CASTELLANOS</strong><br />
-        Banque : Correos<br />
-        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES03 6717 0002 9652 9899 6975</strong><br />
-        SWIFT / BIC : <strong style="color:#f5f5f4;font-family:monospace;">BNXTESM2XXX</strong><br />
-        Type de transfert : <strong style="color:#f5f5f4;">Immédiat</strong><br />
-        Motif obligatoire : <strong style="color:#f59e0b;font-family:monospace;">Famille</strong><br />
-        Référence commande : <strong style="color:#f5f5f4;font-family:monospace;">${escapeHtml(data.orderNumber)}</strong>
+        Titulaire : <strong style="color:#f5f5f4;">Manuel Angel Pombo Fernandez</strong><br />
+        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES33 2080 0100 0130 4046 9225</strong><br />
+        BIC : <strong style="color:#f5f5f4;font-family:monospace;">CAGLESMMXXX</strong><br />
+        Type de transfert : <strong style="color:#f5f5f4;">TRANSFERENCIA INMEDIATA</strong><br />
+        Référence obligatoire : <strong style="color:#f5f5f4;font-family:monospace;">${escapeHtml(data.orderNumber)}</strong>
       </div>
       <div style="text-align:center;">
         <a href="${confirmUrl}" style="display:inline-block;background-color:#f59e0b;color:#0c0a09;font-weight:900;font-size:12px;text-decoration:none;padding:12px 22px;border-radius:10px;text-transform:uppercase;">Suivre ma commande / Signaler mon virement</a>

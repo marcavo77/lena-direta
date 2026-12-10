@@ -246,13 +246,13 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
           </Link>
 
           <a
-            href="https://wa.me/34603129371"
+            href="https://wa.me/34633522345"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600/10 border border-emerald-500/30 hover:border-emerald-500 text-emerald-400 font-bold px-5 py-3.5 rounded-xl text-xs transition-colors min-h-[44px]"
           >
             <WhatsAppIcon className="w-4 h-4 text-emerald-400" />
-            <span>WhatsApp Client : +34 603 12 93 71</span>
+            <span>WhatsApp Client : +34 633 52 23 45</span>
           </a>
         </div>
       </div>

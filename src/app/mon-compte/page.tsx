@@ -118,31 +118,21 @@ export default async function MonComptePage() {
               <div className="bg-stone-900 border border-stone-800 rounded-xl p-3 text-xs space-y-2 font-mono">
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titulaire</div>
-                  <div className="text-stone-200 font-semibold">JUAN CARLOS CASTELLANOS</div>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Banque</div>
-                  <div className="text-stone-300">Correos</div>
+                  <div className="text-stone-200 font-semibold">Manuel Angel Pombo Fernandez</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zone SEPA)</div>
                   <div className="text-amber-400 font-bold text-[11px] select-all">
-                    ES03 6717 0002 9652 9899 6975
+                    ES33 2080 0100 0130 4046 9225
                   </div>
                 </div>
                 <div>
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">SWIFT / BIC</div>
-                  <div className="text-stone-300 font-bold">BNXTESM2XXX</div>
+                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">BIC</div>
+                  <div className="text-stone-300 font-bold">CAGLESMMXXX</div>
                 </div>
-                <div className="grid grid-cols-2 gap-2 pt-1 border-t border-stone-800/80">
-                  <div>
-                    <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Transfert</div>
-                    <div className="text-emerald-400 font-bold">Immédiat</div>
-                  </div>
-                  <div>
-                    <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Motif</div>
-                    <div className="text-amber-400 font-bold">Famille</div>
-                  </div>
+                <div className="pt-1 border-t border-stone-800/80">
+                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Type de transfert</div>
+                  <div className="text-emerald-400 font-bold">TRANSFERENCIA INMEDIATA</div>
                 </div>
               </div>
             </div>
@@ -157,13 +147,13 @@ export default async function MonComptePage() {
                 Une question sur un cubage, un accès ou un virement ? Nos conseillers répondent en direct sur WhatsApp du lundi au samedi.
               </p>
               <a
-                href="https://wa.me/34603129371"
+                href="https://wa.me/34633522345"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 w-full font-bold text-white py-2.5 bg-emerald-600 hover:bg-emerald-500 rounded-xl text-xs transition-colors"
               >
                 <WhatsAppIcon className="w-4 h-4" />
-                <span>WhatsApp : +34 603 12 93 71</span>
+                <span>WhatsApp : +34 633 52 23 45</span>
               </a>
             </div>
           </div>

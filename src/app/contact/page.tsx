@@ -224,7 +224,7 @@ export default function ContactPage() {
                       Discussion WhatsApp Directe
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
-                      +34 603 12 93 71
+                      +34 633 52 23 45
                     </h3>
                   </div>
                 </div>
@@ -232,7 +232,7 @@ export default function ContactPage() {
                   Discussion instantanée sans attente. Nos conseillers répondent à vos messages du <strong>lundi au samedi de 8h00 à 19h00</strong>.
                 </p>
                 <a
-                  href="https://wa.me/34603129371"
+                  href="https://wa.me/34633522345"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-colors"
@@ -305,7 +305,7 @@ export default function ContactPage() {
                       Service Comptabilité &amp; Virements
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
-                      Virements Bancaires SEPA (Correos)
+                      Virements Bancaires SEPA (Transferencia Inmediata)
                     </h3>
                   </div>
                 </div>
