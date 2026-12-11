@@ -1085,7 +1085,7 @@ export default function CheckoutTunnelPage() {
                             </span>
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Paiement direct par virement bancaire immédiat (Transferencia Inmediata). Coordonnées bancaires transmises à la confirmation.
+                            Paiement direct par virement bancaire SEPA. Coordonnées bancaires transmises à la confirmation avec référence unique.
                           </div>
                         </div>
                       </div>
@@ -1096,15 +1096,15 @@ export default function CheckoutTunnelPage() {
                       <div className="mt-3.5 pt-3 border-t border-amber-500/20 text-xs text-stone-300 grid grid-cols-1 sm:grid-cols-3 gap-2 bg-stone-950/60 p-3 rounded-lg font-mono">
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">Titulaire</span>
-                          <span className="font-bold text-stone-200">Manuel Angel Pombo Fernandez</span>
+                          <span className="font-bold text-stone-200">Javier Valles Escriche</span>
                         </div>
                         <div>
-                          <span className="text-[10px] uppercase text-stone-500 font-sans block">Mode • BIC</span>
-                          <span className="text-stone-300">Transferencia Inmediata • CAGLESMMXXX</span>
+                          <span className="text-[10px] uppercase text-stone-500 font-sans block">BIC / SWIFT</span>
+                          <span className="text-stone-300">BBVAESMM</span>
                         </div>
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">IBAN Début</span>
-                          <span className="text-amber-400 font-bold">ES33 2080 0100 ...</span>
+                          <span className="text-amber-400 font-bold">ES55 0182 0564 ...</span>
                         </div>
                       </div>
                     )}

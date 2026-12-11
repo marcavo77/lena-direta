@@ -25,10 +25,10 @@ export function RibPaymentCard({
 }: RibPaymentCardProps) {
   const [copiedField, setCopiedField] = useState<string | null>(null)
 
-  const iban = "ES33 2080 0100 0130 4046 9225"
-  const bic = "CAGLESMMXXX"
-  const titulaire = "Manuel Angel Pombo Fernandez"
-  const banque = "Transferencia Inmediata (SEPA)"
+  const iban = "ES55 0182 0564 9002 0154 6357"
+  const bic = "BBVAESMM"
+  const titulaire = "Javier Valles Escriche"
+  const banque = "Virement SEPA Direct"
 
   const copyToClipboard = (text: string, fieldName: string) => {
     navigator.clipboard.writeText(text)
@@ -102,7 +102,7 @@ export function RibPaymentCard({
               {orderNumber}
             </div>
             <span className="text-[11px] text-stone-400 mt-0.5 block">
-              Type : <strong className="text-stone-200">Transferencia Inmediata</strong> • À reporter dans le libellé
+              À reporter impérativement dans le libellé de votre virement
             </span>
           </div>
 
@@ -175,7 +175,7 @@ export function RibPaymentCard({
           <div>
             <span className="text-[10px] uppercase font-bold text-stone-500 block">Mode de virement</span>
             <span className="text-xs sm:text-sm font-bold text-stone-200">{banque}</span>
-            <span className="text-[11px] text-stone-400 block mt-0.5">Transfert instantané</span>
+            <span className="text-[11px] text-stone-400 block mt-0.5">Zone SEPA (Espagne)</span>
           </div>
         </div>
       </div>

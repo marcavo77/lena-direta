@@ -118,21 +118,17 @@ export default async function MonComptePage() {
               <div className="bg-stone-900 border border-stone-800 rounded-xl p-3 text-xs space-y-2 font-mono">
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titulaire</div>
-                  <div className="text-stone-200 font-semibold">Manuel Angel Pombo Fernandez</div>
+                  <div className="text-stone-200 font-semibold">Javier Valles Escriche</div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zone SEPA)</div>
                   <div className="text-amber-400 font-bold text-[11px] select-all">
-                    ES33 2080 0100 0130 4046 9225
+                    ES55 0182 0564 9002 0154 6357
                   </div>
                 </div>
                 <div>
                   <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">BIC</div>
-                  <div className="text-stone-300 font-bold">CAGLESMMXXX</div>
-                </div>
-                <div className="pt-1 border-t border-stone-800/80">
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Type de transfert</div>
-                  <div className="text-emerald-400 font-bold">TRANSFERENCIA INMEDIATA</div>
+                  <div className="text-stone-300 font-bold">BBVAESMM</div>
                 </div>
               </div>
             </div>

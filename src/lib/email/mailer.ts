@@ -318,10 +318,9 @@ export async function sendOrderCreatedEmails(data: {
       </table>
       <div style="background-color:#121110;border:1px solid #d97706;border-radius:12px;padding:16px;font-size:12px;line-height:1.6;margin-bottom:18px;">
         <strong style="color:#f59e0b;display:block;margin-bottom:6px;text-transform:uppercase;">Coordonnées Bancaires (RIB) pour le virement :</strong>
-        Titulaire : <strong style="color:#f5f5f4;">Manuel Angel Pombo Fernandez</strong><br />
-        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES33 2080 0100 0130 4046 9225</strong><br />
-        BIC : <strong style="color:#f5f5f4;font-family:monospace;">CAGLESMMXXX</strong><br />
-        Type de transfert : <strong style="color:#f5f5f4;">TRANSFERENCIA INMEDIATA</strong><br />
+        Titulaire : <strong style="color:#f5f5f4;">Javier Valles Escriche</strong><br />
+        IBAN : <strong style="color:#f59e0b;font-family:monospace;">ES55 0182 0564 9002 0154 6357</strong><br />
+        BIC : <strong style="color:#f5f5f4;font-family:monospace;">BBVAESMM</strong><br />
         Référence obligatoire : <strong style="color:#f5f5f4;font-family:monospace;">${escapeHtml(data.orderNumber)}</strong>
       </div>
       <div style="text-align:center;">
