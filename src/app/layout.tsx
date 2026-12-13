@@ -22,18 +22,18 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: "LeñaDirecta | Bois de Chauffage Sec & Granulés Premium Livrés Directement",
+  title: "LeñaDirecta | Leña Seca y Pellets Premium con Entrega Directa",
   description:
-    "Achetez votre bois de chauffage dur (Chêne, Charme, Hêtre) séché sous abri (< 20% humidité) et granulés Din+. Livraison camion avec chariot embarqué tout-terrain à votre domicile.",
+    "Compre leña dura de calidad (Encina, Roble, Haya) secada bajo cubierto (< 20% humedad) y pellets Din+. Entrega en camión con carretilla todoterreno directamente en su domicilio.",
   keywords: [
-    "bois de chauffage",
-    "stère de bois",
-    "granulés de bois",
+    "leña",
+    "leña seca",
+    "pellets de madera",
     "pellets Din+",
-    "chêne charme sec",
-    "livraison bois de chauffage",
-    "bois fendu 33 cm",
-    "bois fendu 50 cm",
+    "leña de encina",
+    "entrega de leña a domicilio",
+    "leña cortada 33 cm",
+    "leña cortada 50 cm",
   ],
   authors: [{ name: "LeñaDirecta" }],
   icons: {
@@ -49,12 +49,12 @@ export const metadata: Metadata = {
     shortcut: "/favicon.ico",
   },
   openGraph: {
-    title: "LeñaDirecta | Bois de Chauffage Sec & Granulés Premium",
+    title: "LeñaDirecta | Leña Seca y Pellets Premium",
     description:
-      "Vente en ligne et livraison de bois de chauffage dur et pellets certifiés haute performance.",
-    url: "https://lena-direta.com",
+      "Venta online y entrega a domicilio de leña dura y pellets certificados de alto rendimiento.",
+    url: "https://lena-directa.company",
     siteName: "LeñaDirecta",
-    locale: "fr_FR",
+    locale: "es_ES",
     type: "website",
   },
 }
@@ -66,14 +66,14 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="fr"
+      lang="es"
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased dark`}
     >
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.add('light');document.documentElement.classList.remove('dark')}else{document.documentElement.classList.add('dark');document.documentElement.classList.remove('light')}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.add('light');document.documentElement.classList.remove('dark')}else{document.documentElement.classList.add('dark');document.documentElement.classList.remove('light')}if(!localStorage.getItem('preferred_lang')&&document.cookie.indexOf('googtrans=')===-1){document.cookie='googtrans=/fr/es; path=/;';localStorage.setItem('preferred_lang','es')}}catch(e){}})();`,
           }}
         />
       </head>

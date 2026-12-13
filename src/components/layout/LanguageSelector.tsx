@@ -10,9 +10,9 @@ export interface Language {
 }
 
 export const SUPPORTED_LANGUAGES: Language[] = [
+  { code: "es", name: "Espagnol", nativeName: "Español" },
   { code: "fr", name: "Français", nativeName: "Français" },
   { code: "en", name: "Anglais", nativeName: "English" },
-  { code: "es", name: "Espagnol", nativeName: "Español" },
   { code: "pt", name: "Portugais", nativeName: "Português" },
   { code: "de", name: "Allemand", nativeName: "Deutsch" },
   { code: "it", name: "Italien", nativeName: "Italiano" },
@@ -189,7 +189,7 @@ export function LanguageSelector({
   compact?: boolean
 }) {
   const [isOpen, setIsOpen] = useState(false)
-  const [currentLang, setCurrentLang] = useState<string>("fr")
+  const [currentLang, setCurrentLang] = useState<string>("es")
   const [mounted, setMounted] = useState(false)
   const containerRef = useRef<HTMLDivElement>(null)
 
@@ -222,6 +222,11 @@ export function LanguageSelector({
       const stored = localStorage.getItem("preferred_lang")
       if (stored && SUPPORTED_LANGUAGES.some((l) => l.code === stored)) {
         setCurrentLang(stored)
+      } else {
+        // Par défaut : espagnol comme langue principale
+        setCurrentLang("es")
+        localStorage.setItem("preferred_lang", "es")
+        document.cookie = "googtrans=/fr/es; path=/;"
       }
     }
 
