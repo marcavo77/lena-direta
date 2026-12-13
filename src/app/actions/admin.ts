@@ -78,7 +78,7 @@ export async function verifyAdminSession() {
 export async function getAdminProducts(): Promise<{ products: Product[] | null; error: string | null }> {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { products: null, error: "Accès refusé. Veuillez vous connecter en tant qu'administrateur." }
+    return { products: null, error: "Acceso denegado. Inicia sesión como administrador." }
   }
 
   try {
@@ -94,7 +94,7 @@ export async function getAdminProducts(): Promise<{ products: Product[] | null; 
 
     return { products: products || [], error: null }
   } catch (err: any) {
-    return { products: null, error: err?.message || "Erreur lors de la récupération des produits" }
+    return { products: null, error: err?.message || "Error al obtener los productos" }
   }
 }
 
@@ -102,7 +102,7 @@ export async function getAdminProducts(): Promise<{ products: Product[] | null; 
 export async function updateProductAction(rawInput: ProductUpdateInput) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé. Seul un administrateur peut modifier un produit." }
+    return { error: "Acceso no autorizado. Solo un administrador puede modificar un producto." }
   }
 
   const parsed = productUpdateSchema.safeParse(rawInput)
@@ -139,7 +139,7 @@ export async function updateProductAction(rawInput: ProductUpdateInput) {
       .single()
 
     if (error) {
-      return { error: `Erreur Supabase: ${error.message}` }
+      return { error: `Error de Supabase: ${error.message}` }
     }
 
     // Invalidation complète du cache boutique & admin
@@ -147,7 +147,7 @@ export async function updateProductAction(rawInput: ProductUpdateInput) {
 
     return { success: true, product: updatedProduct }
   } catch (err: any) {
-    return { error: err?.message || "Erreur interne lors de la mise à jour" }
+    return { error: err?.message || "Error interno al actualizar" }
   }
 }
 
@@ -170,7 +170,7 @@ function revalidateStorefrontPaths(slug?: string | null) {
 export async function createProductAction(rawInput: ProductCreateInput) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   const parsed = productCreateSchema.safeParse(rawInput)
@@ -213,7 +213,7 @@ export async function createProductAction(rawInput: ProductCreateInput) {
 
     return { success: true, product: newProduct }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la création du produit" }
+    return { error: err?.message || "Error al crear el producto" }
   }
 }
 
@@ -221,7 +221,7 @@ export async function createProductAction(rawInput: ProductCreateInput) {
 export async function toggleProductStatusAction(id: string, currentStatus: boolean) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -241,7 +241,7 @@ export async function toggleProductStatusAction(id: string, currentStatus: boole
 
     return { success: true, newStatus: updated?.is_active ?? !currentStatus }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors du changement de statut" }
+    return { error: err?.message || "Error al cambiar el estado" }
   }
 }
 
@@ -290,7 +290,7 @@ export interface AdminDashboardPayload {
 export async function getAdminDashboardData(): Promise<{ data: AdminDashboardPayload | null; error: string | null }> {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { data: null, error: "Accès refusé. Veuillez vous connecter en tant qu'administrateur." }
+    return { data: null, error: "Acceso denegado. Inicia sesión como administrador." }
   }
 
   try {
@@ -457,7 +457,7 @@ export async function getAdminDashboardData(): Promise<{ data: AdminDashboardPay
     }
   } catch (err: any) {
     console.error("getAdminDashboardData error:", err)
-    return { data: null, error: err?.message || "Erreur de chargement du tableau de bord" }
+    return { data: null, error: err?.message || "Error al cargar el panel de administración" }
   }
 }
 
@@ -465,7 +465,7 @@ export async function getAdminDashboardData(): Promise<{ data: AdminDashboardPay
 export async function confirmOrderPaymentAction(orderId: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -478,10 +478,10 @@ export async function confirmOrderPaymentAction(orderId: string) {
       .single()
 
     if (fetchErr || !ord) {
-      return { error: "Commande introuvable" }
+      return { error: "Pedido no encontrado" }
     }
 
-    const newNote = ((ord.admin_notes || "") + `\n✓ Virement constaté & paiement validé par l'admin le ${new Date().toLocaleString("fr-FR")}`).trim()
+    const newNote = ((ord.admin_notes || "") + `\n✓ Transferencia comprobada y pago validado por el administrador el ${new Date().toLocaleString("es-ES")}`).trim()
 
     const { data: updatedOrder, error: updateErr } = await adminSupabase
       .from("orders")
@@ -519,7 +519,7 @@ export async function confirmOrderPaymentAction(orderId: string) {
 
     return { success: true, order: updatedOrder }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la validation du paiement" }
+    return { error: err?.message || "Error al validar el pago" }
   }
 }
 
@@ -527,7 +527,7 @@ export async function confirmOrderPaymentAction(orderId: string) {
 export async function updateOrderStatusAction(orderId: string, newStatus: string, note?: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -540,12 +540,12 @@ export async function updateOrderStatusAction(orderId: string, newStatus: string
       .single()
 
     if (fetchErr || !ord) {
-      return { error: "Commande introuvable" }
+      return { error: "Pedido no encontrado" }
     }
 
     let updatedNote = ord.admin_notes || ""
     if (note && note.trim()) {
-      updatedNote = (updatedNote + `\n[${new Date().toLocaleDateString("fr-FR")}] Statut changé en ${newStatus} : ${note.trim()}`).trim()
+      updatedNote = (updatedNote + `\n[${new Date().toLocaleDateString("es-ES")}] Estado cambiado a ${newStatus}: ${note.trim()}`).trim()
     }
 
     const { data: updatedOrder, error: updateErr } = await adminSupabase
@@ -583,7 +583,7 @@ export async function updateOrderStatusAction(orderId: string, newStatus: string
 
     return { success: true, order: updatedOrder }
   } catch (err: any) {
-    return { error: err?.message || "Erreur de mise à jour du statut" }
+    return { error: err?.message || "Error al actualizar el estado" }
   }
 }
 
@@ -591,7 +591,7 @@ export async function updateOrderStatusAction(orderId: string, newStatus: string
 export async function deleteCustomerAction(customerId: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -600,7 +600,7 @@ export async function deleteCustomerAction(customerId: string) {
     // Vérifier que le compte à supprimer n'est pas l'admin
     const { data: targetUser } = await adminSupabase.auth.admin.getUserById(customerId)
     if (targetUser?.user?.email === "admin@lena-directa.company") {
-      return { error: "Impossible de supprimer le compte administrateur principal." }
+      return { error: "No se puede eliminar la cuenta de administrador principal." }
     }
 
     // 1. Supprimer le profil
@@ -609,13 +609,13 @@ export async function deleteCustomerAction(customerId: string) {
     // 2. Supprimer l'utilisateur de Supabase Auth
     const { error: deleteAuthErr } = await adminSupabase.auth.admin.deleteUser(customerId)
     if (deleteAuthErr) {
-      return { error: `Erreur Auth: ${deleteAuthErr.message}` }
+      return { error: `Error Auth: ${deleteAuthErr.message}` }
     }
 
     revalidatePath("/admin")
     return { success: true }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la suppression du client" }
+    return { error: err?.message || "Error al eliminar el cliente" }
   }
 }
 
@@ -623,7 +623,7 @@ export async function deleteCustomerAction(customerId: string) {
 export async function deleteOrderAction(orderId: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -636,7 +636,7 @@ export async function deleteOrderAction(orderId: string) {
     revalidatePath("/admin")
     return { success: true }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la suppression de la commande" }
+    return { error: err?.message || "Error al eliminar el pedido" }
   }
 }
 
@@ -644,7 +644,7 @@ export async function deleteOrderAction(orderId: string) {
 export async function markContactMessageReadAction(messageId: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -660,18 +660,18 @@ export async function markContactMessageReadAction(messageId: string) {
     revalidatePath("/admin")
     return { success: true, message: updated }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la mise à jour" }
+    return { error: err?.message || "Error al actualizar" }
   }
 }
 
 export async function replyToContactMessageAction(messageId: string, replyText: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   if (!replyText || replyText.trim().length < 2) {
-    return { error: "Veuillez saisir une réponse." }
+    return { error: "Por favor, escribe una respuesta." }
   }
 
   try {
@@ -683,7 +683,7 @@ export async function replyToContactMessageAction(messageId: string, replyText: 
       .single()
 
     if (fetchErr || !msg) {
-      return { error: "Message introuvable." }
+      return { error: "Mensaje no encontrado." }
     }
 
     const emailRes = await sendAdminContactReplyEmail({
@@ -718,14 +718,14 @@ export async function replyToContactMessageAction(messageId: string, replyText: 
       emailWarning: emailRes.sent ? null : "Réponse enregistrée, mais SMTP Zoho non configuré pour l'envoi automatique.",
     }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de l'envoi de la réponse" }
+    return { error: err?.message || "Error al enviar la respuesta" }
   }
 }
 
 export async function deleteContactMessageAction(messageId: string) {
   const { isAdmin } = await verifyAdminSession()
   if (!isAdmin) {
-    return { error: "Accès non autorisé." }
+    return { error: "Acceso no autorizado." }
   }
 
   try {
@@ -735,6 +735,6 @@ export async function deleteContactMessageAction(messageId: string) {
     revalidatePath("/admin")
     return { success: true }
   } catch (err: any) {
-    return { error: err?.message || "Erreur lors de la suppression" }
+    return { error: err?.message || "Error al eliminar" }
   }
 }
