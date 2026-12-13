@@ -20,9 +20,9 @@ import {
 } from "lucide-react"
 
 export const metadata = {
-  title: "Bois Compressé & Bûches Densifiées | LeñaDirecta Scierie",
+  title: "Leña Comprimida y Briquetas Densificadas | LeñaDirecta Aserradero",
   description:
-    "Achetez vos bûches densifiées de jour, packs nuit longue durée (8h) et pavés 100% chêne. Livraison sur palette avec chariot tout-terrain.",
+    "Compra briquetas de madera densificada de día, packs de noche de larga duración (8h) y bloques 100% roble. Entrega en palé con carretilla todoterreno.",
 }
 
 // Rendu dynamique temps réel pour refléter immédiatement toute mise à jour catalogue
@@ -48,14 +48,14 @@ export default async function BoisCompressePage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
               <Link href="/catalogue" className="hover:text-amber-400 transition-colors">
-                Boutique
+                Tienda
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Bois Compressé &amp; Bûches Densifiées</span>
+              <span className="text-stone-200">Leña Comprimida y Briquetas Densificadas</span>
             </nav>
           </div>
         </div>
@@ -66,37 +66,37 @@ export default async function BoisCompressePage() {
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
                 <Flame className="w-4 h-4 fill-amber-500" />
-                <span>Rendement Calorifique Maximal • Scierie Française</span>
+                <span>Máximo Rendimiento Calorífico • Aserradero Directo</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                Bois Compressé &amp; <span className="text-amber-500">Bûches Densifiées</span>
+                Leña Comprimida y <span className="text-amber-500">Briquetas Densificadas</span>
               </h1>
 
               <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
-                Fabriquées exclusivement à partir de sciures et copeaux de chêne et feuillus durs non traités, nos bûches densifiées offrent un pouvoir calorifique exceptionnel (&gt; 4,8 kWh/kg) avec un taux d&apos;humidité inférieur à 9%.
+                Fabricadas exclusivamente a partir de serrín y virutas de roble y frondosas duras sin tratar, nuestras briquetas densificadas ofrecen un poder calorífico excepcional (&gt; 4,8 kWh/kg) con una humedad inferior al 9%.
               </p>
 
               {/* 4 Piliers Techniques */}
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 text-xs font-semibold">
                 <div className="bg-stone-900 border border-stone-800 p-3 rounded-xl">
                   <div className="text-amber-400 font-bold text-base">&gt; 4,8 kWh/kg</div>
-                  <div className="text-stone-400 text-[11px] mt-0.5">Pouvoir calorifique (PCI)</div>
+                  <div className="text-stone-400 text-[11px] mt-0.5">Poder calorífico (PCI)</div>
                 </div>
 
                 <div className="bg-stone-900 border border-stone-800 p-3 rounded-xl">
                   <div className="text-sky-400 font-bold text-base">&lt; 8,5%</div>
-                  <div className="text-stone-400 text-[11px] mt-0.5">Taux d&apos;humidité ultra-sec</div>
+                  <div className="text-stone-400 text-[11px] mt-0.5">Humedad ultraseca</div>
                 </div>
 
                 <div className="bg-stone-900 border border-stone-800 p-3 rounded-xl">
-                  <div className="text-emerald-400 font-bold text-base">Jusqu&apos;à 8h</div>
-                  <div className="text-stone-400 text-[11px] mt-0.5">Braise continue (Pack nuit)</div>
+                  <div className="text-emerald-400 font-bold text-base">Hasta 8 h</div>
+                  <div className="text-stone-400 text-[11px] mt-0.5">Brasa continua (Pack noche)</div>
                 </div>
 
                 <div className="bg-stone-900 border border-stone-800 p-3 rounded-xl">
-                  <div className="text-amber-400 font-bold text-base">Division par 3</div>
-                  <div className="text-stone-400 text-[11px] mt-0.5">Volume de stockage requis</div>
+                  <div className="text-amber-400 font-bold text-base">3 veces menos</div>
+                  <div className="text-stone-400 text-[11px] mt-0.5">Espacio de almacenaje requerido</div>
                 </div>
               </div>
             </div>
@@ -108,15 +108,15 @@ export default async function BoisCompressePage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
               <h2 className="text-2xl sm:text-3xl font-black text-stone-100">
-                Nos Références Disponibles en Stock
+                Nuestras Referencias Disponibles en Stock
               </h2>
               <p className="text-xs sm:text-sm text-stone-400 mt-1">
-                Conditionnées sur palettes filmées hermétiques pour un stockage garanti sous abri ou garage.
+                Acondicionadas en palés retractilados herméticos para un almacenaje seguro bajo techo o en garaje.
               </p>
             </div>
 
             <div className="text-xs font-bold text-stone-400 bg-stone-900 border border-stone-800 px-3.5 py-2 rounded-xl">
-              {products?.length || 0} références en stock scierie
+              {products?.length || 0} referencias en stock en aserradero
             </div>
           </div>
 
@@ -132,13 +132,13 @@ export default async function BoisCompressePage() {
           <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 sm:p-10 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-amber-500">
-                Comparatif Technique Scierie
+                Comparativa Técnica de Aserradero
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-stone-100 mt-1">
-                Pourquoi Choisir le Bois Compressé ?
+                ¿Por Qué Elegir Leña Comprimida?
               </h2>
               <p className="text-xs sm:text-sm text-stone-400 mt-1">
-                Comparaison certifiée pour 1 tonne de combustible bois
+                Comparativa certificada para 1 tonelada de combustible de madera
               </p>
             </div>
 
@@ -146,48 +146,48 @@ export default async function BoisCompressePage() {
               <table className="w-full text-xs text-left">
                 <thead>
                   <tr className="border-b border-stone-800 text-stone-400 uppercase tracking-wider text-[11px]">
-                    <th className="py-3 px-4">Critère de performance</th>
+                    <th className="py-3 px-4">Criterio de rendimiento</th>
                     <th className="py-3 px-4 bg-amber-500/10 text-amber-400 font-bold rounded-t-lg">
-                      Bûches Compressées LeñaDirecta
+                      Briquetas Comprimidas LeñaDirecta
                     </th>
-                    <th className="py-3 px-4 text-stone-300">Bûches Traditionnelles</th>
+                    <th className="py-3 px-4 text-stone-300">Troncos Tradicionales</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-stone-800/80">
                   <tr>
-                    <td className="py-3.5 px-4 font-semibold text-stone-300">Pouvoir calorifique (PCI)</td>
+                    <td className="py-3.5 px-4 font-semibold text-stone-300">Poder calorífico (PCI)</td>
                     <td className="py-3.5 px-4 bg-amber-500/5 font-bold text-amber-400">
-                      4,8 à 5,0 kWh/kg (Chaleur vive)
+                      4,8 a 5,0 kWh/kg (Calor intenso)
                     </td>
-                    <td className="py-3.5 px-4 text-stone-400">3,8 à 4,0 kWh/kg</td>
+                    <td className="py-3.5 px-4 text-stone-400">3,8 a 4,0 kWh/kg</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-semibold text-stone-300">Taux d&apos;humidité</td>
+                    <td className="py-3.5 px-4 font-semibold text-stone-300">Tasa de humedad</td>
                     <td className="py-3.5 px-4 bg-amber-500/5 font-bold text-emerald-400">
-                      &lt; 8,5% (Prêt direct à l&apos;emploi)
+                      &lt; 8,5% (Lista para uso directo)
                     </td>
-                    <td className="py-3.5 px-4 text-stone-400">18% à 20% (Norme H1)</td>
+                    <td className="py-3.5 px-4 text-stone-400">18% a 20% (Norma H1)</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-semibold text-stone-300">Espace de stockage requis</td>
+                    <td className="py-3.5 px-4 font-semibold text-stone-300">Espacio de almacenaje necesario</td>
                     <td className="py-3.5 px-4 bg-amber-500/5 font-bold text-stone-100">
-                      1 m² pour 1 palette (Propre en garage)
+                      1 m² por 1 palé (Limpio en garaje)
                     </td>
-                    <td className="py-3.5 px-4 text-stone-400">3 à 4 m² sous abri ventilé</td>
+                    <td className="py-3.5 px-4 text-stone-400">3 a 4 m² bajo techo ventilado</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-semibold text-stone-300">Production de cendres</td>
+                    <td className="py-3.5 px-4 font-semibold text-stone-300">Producción de cenizas</td>
                     <td className="py-3.5 px-4 bg-amber-500/5 font-bold text-amber-400">
-                      &lt; 1% (Vitre de poêle propre)
+                      &lt; 1% (Cristal de la estufa limpio)
                     </td>
-                    <td className="py-3.5 px-4 text-stone-400">2% à 3%</td>
+                    <td className="py-3.5 px-4 text-stone-400">2% a 3%</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-semibold text-stone-300">Encrassement du conduit</td>
+                    <td className="py-3.5 px-4 font-semibold text-stone-300">Suciedad en el conducto</td>
                     <td className="py-3.5 px-4 bg-amber-500/5 font-bold text-emerald-400">
-                      Quasi nul (Zéro bistre ni goudron)
+                      Casi nula (Cero hollín ni alquitrán)
                     </td>
-                    <td className="py-3.5 px-4 text-stone-400">Faible à modéré si bien séché</td>
+                    <td className="py-3.5 px-4 text-stone-400">Baja a moderada si está bien seca</td>
                   </tr>
                 </tbody>
               </table>
@@ -204,10 +204,10 @@ export default async function BoisCompressePage() {
               </div>
               <div>
                 <h3 className="font-bold text-base text-stone-100">
-                  Conseils d&apos;utilisation de notre chef d&apos;atelier
+                  Consejos de uso de nuestro jefe de taller
                 </h3>
                 <p className="text-xs text-stone-400">
-                  Nos recommandations pour profiter au mieux de vos bûches densifiées
+                  Nuestras recomendaciones para aprovechar al máximo tus briquetas densificadas
                 </p>
               </div>
             </div>
@@ -218,10 +218,10 @@ export default async function BoisCompressePage() {
                   <span className="w-6 h-6 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                     1
                   </span>
-                  <span>Une seule bûche à la fois</span>
+                  <span>Una sola briqueta cada vez</span>
                 </div>
                 <p className="text-stone-400 leading-relaxed text-[11px]">
-                  Le pouvoir chauffant est très dense. Ne chargez jamais plus d&apos;une bûche compressée dans un poêle compact, car le bois gonfle légèrement en brûlant.
+                  Su poder calorífico es muy denso. Nunca cargues más de una briqueta comprimida en una estufa compacta, ya que la madera se expande ligeramente al arder.
                 </p>
               </div>
 
@@ -230,10 +230,10 @@ export default async function BoisCompressePage() {
                   <span className="w-6 h-6 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                     2
                   </span>
-                  <span>Allumage avec laine de bois</span>
+                  <span>Encendido con lana de madera</span>
                 </div>
                 <p className="text-stone-400 leading-relaxed text-[11px]">
-                  Cassez une rondelle de bûche ou utilisez un cube de laine de bois pour amorcer la combustion sans solvant chimique.
+                  Parte una rodaja de briqueta o utiliza una pastilla de lana de madera para iniciar la combustión sin disolventes químicos.
                 </p>
               </div>
 
@@ -242,10 +242,10 @@ export default async function BoisCompressePage() {
                   <span className="w-6 h-6 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                     3
                   </span>
-                  <span>Stockage impérativement au sec</span>
+                  <span>Almacenaje siempre en lugar seco</span>
                 </div>
                 <p className="text-stone-400 leading-relaxed text-[11px]">
-                  Les bûches compressées ne supportent pas l&apos;humidité directe ou la pluie. Stockez-les dans un garage fermé, un cellier ou une chaufferie sèche.
+                  Las briquetas comprimidas no toleran la humedad directa ni la lluvia. Guárdalas en un garaje cerrado, despensa o cuarto de calderas seco.
                 </p>
               </div>
             </div>
@@ -258,13 +258,13 @@ export default async function BoisCompressePage() {
             <div className="space-y-1">
               <div className="flex items-center gap-2 text-amber-500 font-bold text-xs uppercase tracking-wider">
                 <Warehouse className="w-4 h-4" />
-                <span>Option Retrait Drive Scierie</span>
+                <span>Opción Recogida Drive en Aserradero</span>
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-stone-100">
-                Économisez 40 € par palette en venant retirer à nos dépôts
+                Ahorra 40 € por palé recogiendo tu pedido en nuestros almacenes
               </h3>
               <p className="text-xs text-stone-400">
-                Nos caristes chargent directement votre remorque ou utilitaire à l&apos;exploitation ou dans nos dépôts partenaires.
+                Nuestros operarios cargan directamente tu remolque o furgoneta en la explotación o en nuestros almacenes colaboradores.
               </p>
             </div>
 
@@ -272,7 +272,7 @@ export default async function BoisCompressePage() {
               href="/nos-depots"
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition-all shrink-0 min-h-[44px]"
             >
-              <span>Voir les 4 dépôts Drive</span>
+              <span>Ver los 4 almacenes Drive</span>
               <ChevronRight className="w-4 h-4" />
             </Link>
           </div>

@@ -16,29 +16,29 @@ export function CatalogBrowser({ initialProducts }: CatalogBrowserProps) {
   const [sortBy, setSortBy] = useState<"featured" | "price_asc" | "price_desc">("featured")
 
   const categories = [
-    { id: "all", label: "Tous les produits" },
-    { id: "poeles", label: "Poêles à bois & Four" },
-    { id: "bois_buches", label: "Bûches de bois dur" },
-    { id: "granules_pellets", label: "Granulés & Pellets Din+" },
-    { id: "charbon_bois", label: "Charbon de bois & Hexagonal" },
-    { id: "buches_compressees", label: "Bûches densifiées" },
-    { id: "allumage", label: "Allumage & Petit bois" },
+    { id: "all", label: "Todos los productos" },
+    { id: "poeles", label: "Estufas de leña y Horno" },
+    { id: "bois_buches", label: "Leña de madera dura" },
+    { id: "granules_pellets", label: "Pellets y Granulados Din+" },
+    { id: "charbon_bois", label: "Carbón vegetal y Hexagonal" },
+    { id: "buches_compressees", label: "Briquetas densificadas" },
+    { id: "allumage", label: "Encendido y Astillas" },
   ]
 
   const lengths = [
-    { id: "all", label: "Toutes longueurs" },
-    { id: 15, label: "15 cm (Briquettes)" },
+    { id: "all", label: "Todas las longitudes" },
+    { id: 15, label: "15 cm (Briquetas)" },
     { id: 25, label: "25 cm" },
     { id: 33, label: "33 cm" },
     { id: 50, label: "50 cm" },
   ]
 
   const packagings = [
-    { id: "all", label: "Tous formats" },
-    { id: "palette", label: "Palettes & Demi-palettes" },
-    { id: "sac", label: "Sacs & Cartons (10kg, 15kg, 50L)" },
-    { id: "filet", label: "Filets" },
-    { id: "vrac", label: "Vrac camion souffleur" },
+    { id: "all", label: "Todos los formatos" },
+    { id: "palette", label: "Palets y Medios palets" },
+    { id: "sac", label: "Sacos y Cajas (10kg, 15kg, 50L)" },
+    { id: "filet", label: "Mallas" },
+    { id: "vrac", label: "A granel camión cisterna" },
   ]
 
   const filteredProducts = useMemo(() => {
@@ -95,7 +95,7 @@ export function CatalogBrowser({ initialProducts }: CatalogBrowserProps) {
         <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-2 text-xs font-semibold text-stone-400">
             <SlidersHorizontal className="w-4 h-4 text-amber-500" />
-            <span>Filtres :</span>
+            <span>Filtros:</span>
           </div>
 
           {/* Filtre Longueur */}
@@ -133,7 +133,7 @@ export function CatalogBrowser({ initialProducts }: CatalogBrowserProps) {
               className="text-xs text-amber-500 hover:text-amber-400 font-semibold flex items-center gap-1 px-2 py-1"
             >
               <RotateCcw className="w-3.5 h-3.5" />
-              <span>Réinitialiser</span>
+              <span>Restablecer</span>
             </button>
           )}
         </div>
@@ -146,32 +146,32 @@ export function CatalogBrowser({ initialProducts }: CatalogBrowserProps) {
             onChange={(e) => setSortBy(e.target.value as any)}
             className="bg-stone-950 border border-stone-800 text-stone-200 text-xs font-semibold rounded-lg px-3 py-2 focus:outline-none focus:border-amber-500"
           >
-            <option value="featured">Recommandés</option>
-            <option value="price_asc">Prix croissant</option>
-            <option value="price_desc">Prix décroissant</option>
+            <option value="featured">Recomendados</option>
+            <option value="price_asc">Precio ascendente</option>
+            <option value="price_desc">Precio descendente</option>
           </select>
         </div>
       </div>
 
-      {/* Compteur de résultats */}
+      {/* Contador de resultados */}
       <div className="text-xs text-stone-400 mb-6 font-medium">
-        Affichage de <strong className="text-stone-100">{filteredProducts.length}</strong> référence(s) en stock prête(s) pour livraison directe
+        Mostrando <strong className="text-stone-100">{filteredProducts.length}</strong> referencia(s) en stock lista(s) para entrega directa
       </div>
 
-      {/* Grille des produits */}
+      {/* Cuadrícula de productos */}
       {filteredProducts.length === 0 ? (
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-12 text-center">
           <Flame className="w-10 h-10 text-stone-600 mx-auto mb-3" />
-          <h3 className="text-lg font-bold text-stone-200">Aucun produit ne correspond à ces critères</h3>
+          <h3 className="text-lg font-bold text-stone-200">Ningún producto coincide con estos criterios</h3>
           <p className="text-xs text-stone-400 mt-1 max-w-sm mx-auto">
-            Essayez de réinitialiser vos filtres de longueur ou de catégorie pour voir l&apos;ensemble de nos combustibles disponibles.
+            Pruebe a restablecer los filtros de longitud o categoría para ver todos nuestros combustibles disponibles.
           </p>
           <button
             type="button"
             onClick={handleResetFilters}
             className="mt-5 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-5 py-2.5 rounded-lg text-xs"
           >
-            Voir tous les produits
+            Ver todos los productos
           </button>
         </div>
       ) : (

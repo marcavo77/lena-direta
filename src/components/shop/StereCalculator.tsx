@@ -26,17 +26,17 @@ export function StereCalculator() {
           </div>
           <div>
             <h3 className="font-extrabold text-xl sm:text-2xl text-stone-100">
-              Calculateur de Volume &amp; Stères
+              Calculadora de Volumen y Estéreos
             </h3>
             <p className="text-xs sm:text-sm text-stone-400">
-              Barème officiel de cubage selon la surface et la longueur des bûches
+              Tabla oficial de cubicaje según la superficie y la longitud de los troncos
             </p>
           </div>
         </div>
 
         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-stone-950 border border-stone-800 text-stone-300 text-xs font-semibold self-start sm:self-auto">
           <Award className="w-4 h-4 text-amber-500" />
-          <span>Barème de conversion certifié ADEME</span>
+          <span>Tabla de conversión certificada</span>
         </div>
       </div>
 
@@ -45,7 +45,7 @@ export function StereCalculator() {
         {/* Surface */}
         <div className="bg-stone-950 border border-stone-800 rounded-xl p-5">
           <div className="flex justify-between items-center mb-3">
-            <label className="text-sm font-bold text-stone-200">Surface habitable à chauffer</label>
+            <label className="text-sm font-bold text-stone-200">Superficie habitable a calentar</label>
             <span className="text-base font-black text-amber-400 bg-stone-900 border border-stone-800 px-3 py-1 rounded-md">
               {surface} m²
             </span>
@@ -69,7 +69,7 @@ export function StereCalculator() {
         {/* Usage */}
         <div className="bg-stone-950 border border-stone-800 rounded-xl p-5">
           <label className="text-sm font-bold text-stone-200 block mb-3">
-            Mode d&apos;utilisation du bois
+            Modo de uso de la leña
           </label>
           <div className="grid grid-cols-2 gap-2.5">
             <button
@@ -82,7 +82,7 @@ export function StereCalculator() {
               }`}
             >
               <Flame className="w-4 h-4 fill-current" />
-              <span>Chauffage Principal</span>
+              <span>Calefacción Principal</span>
             </button>
             <button
               type="button"
@@ -93,7 +93,7 @@ export function StereCalculator() {
                   : "bg-stone-900 text-stone-300 border-stone-800 hover:border-stone-700"
               }`}
             >
-              <span>Appoint &amp; Plaisir</span>
+              <span>Apoyo y Ambiente</span>
             </button>
           </div>
         </div>
@@ -101,13 +101,13 @@ export function StereCalculator() {
         {/* Isolation */}
         <div className="bg-stone-950 border border-stone-800 rounded-xl p-5">
           <label className="text-sm font-bold text-stone-200 block mb-3">
-            Qualité d&apos;isolation thermique
+            Calidad del aislamiento térmico
           </label>
           <div className="grid grid-cols-3 gap-2">
             {[
-              { id: "bonne", label: "Récente (RT2012)" },
-              { id: "moyenne", label: "Standard (90-2000)" },
-              { id: "faible", label: "Ancienne / Peu isolée" },
+              { id: "bonne", label: "Reciente (buen aislamiento)" },
+              { id: "moyenne", label: "Estándar (años 90-2000)" },
+              { id: "faible", label: "Antigua / Poco aislada" },
             ].map((opt) => (
               <button
                 key={opt.id}
@@ -129,10 +129,10 @@ export function StereCalculator() {
         <div className="bg-stone-950 border border-stone-800 rounded-xl p-5">
           <div className="flex justify-between items-center mb-3">
             <label className="text-sm font-bold text-stone-200">
-              Longueur de bûche souhaitée
+              Longitud de tronco deseada
             </label>
             <span className="text-xs text-stone-400 font-mono">
-              1 stère = {cutLength === 25 ? "0.6" : cutLength === 33 ? "0.7" : "0.8"} m³ rangé
+              1 estéreo = {cutLength === 25 ? "0.6" : cutLength === 33 ? "0.7" : "0.8"} m³ apilado
             </span>
           </div>
           <div className="grid grid-cols-3 gap-2">
@@ -162,18 +162,18 @@ export function StereCalculator() {
           </div>
           <div>
             <div className="text-xs uppercase tracking-wider text-amber-500 font-bold">
-              Volume recommandé pour la saison
+              Volumen recomendado para la temporada
             </div>
             <div className="text-3xl sm:text-4xl font-black text-stone-100 mt-1">
-              {estimatedSteres} Stères{" "}
+              {estimatedSteres} Estéreos{" "}
               <span className="text-base sm:text-lg font-medium text-stone-400">
-                (soit <strong className="text-stone-100">{equivalentM3} m³</strong> de bois rangé en {cutLength} cm)
+                (es decir <strong className="text-stone-100">{equivalentM3} m³</strong> de leña apilada en {cutLength} cm)
               </span>
             </div>
             <p className="text-xs text-stone-400 mt-1.5 flex items-center gap-1.5">
               <Info className="w-4 h-4 text-amber-500 shrink-0" />
               <span>
-                Plus les bûches sont courtes, plus elles s&apos;empilent sans vide : le volume apparent diminue mais le pouvoir calorifique reste identique.
+                Cuanto más cortos son los troncos, mejor se apilan sin huecos: el volumen aparente disminuye pero el poder calorífico sigue siendo idéntico.
               </span>
             </p>
           </div>
@@ -183,7 +183,7 @@ export function StereCalculator() {
           href="#catalogue"
           className="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3.5 rounded-lg transition-colors flex items-center justify-center gap-2 min-h-[48px] shrink-0 text-sm active:scale-95 whitespace-nowrap"
         >
-          <span>Voir les palettes correspondantes</span>
+          <span>Ver los palets correspondientes</span>
           <ArrowRight className="w-4 h-4" />
         </a>
       </div>

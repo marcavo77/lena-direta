@@ -10,7 +10,7 @@ export async function loginAction(formData: FormData) {
   const password = formData.get("password") as string
 
   if (!email || !password) {
-    return { error: "Veuillez renseigner votre email et mot de passe." }
+    return { error: "Por favor, introduce tu correo electrónico y contraseña." }
   }
 
   const supabase = await createClient()
@@ -22,7 +22,7 @@ export async function loginAction(formData: FormData) {
 
   if (error) {
     if (error.message.includes("Invalid login credentials")) {
-      return { error: "Identifiants incorrects. Vérifiez votre email et mot de passe." }
+      return { error: "Credenciales incorrectas. Comprueba tu correo y contraseña." }
     }
     return { error: error.message }
   }
@@ -38,11 +38,11 @@ export async function signupAction(formData: FormData) {
   const password = formData.get("password") as string
 
   if (!email || !password || !fullName) {
-    return { error: "Tous les champs obligatoires doivent être renseignés." }
+    return { error: "Todos los campos obligatorios deben estar completos." }
   }
 
   if (password.length < 6) {
-    return { error: "Le mot de passe doit comporter au moins 6 caractères." }
+    return { error: "La contraseña debe tener al menos 6 caracteres." }
   }
 
   const supabase = await createClient()
@@ -161,7 +161,7 @@ export async function updateProfileAction(formData: FormData) {
   } = await supabase.auth.getUser()
 
   if (!user) {
-    return { error: "Non connecté" }
+    return { error: "No has iniciado sesión" }
   }
 
   const { error } = await supabase.from("profiles").upsert({

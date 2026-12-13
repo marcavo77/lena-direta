@@ -41,12 +41,12 @@ export async function generateMetadata({ params }: ProductPageProps) {
   const product = await getProductBySlug(slug)
 
   if (!product) {
-    return { title: "Produit non trouvé | LeñaDirecta" }
+    return { title: "Producto no encontrado | LeñaDirecta" }
   }
 
   return {
     title: `${product.name} | LeñaDirecta`,
-    description: product.short_description || "Bois de chauffage, granulés et charbon premium livrés à domicile.",
+    description: product.short_description || "Leña de calefacción, pellets y carbón premium con entrega a domicilio.",
   }
 }
 
@@ -71,11 +71,11 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-3">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium overflow-hidden">
               <Link href="/" className="hover:text-amber-400 transition-colors shrink-0">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600 shrink-0" />
               <Link href="/catalogue" className="hover:text-amber-400 transition-colors shrink-0">
-                Catalogue
+                Catálogo
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600 shrink-0" />
               <span className="text-stone-200 truncate">{product.name}</span>
@@ -112,7 +112,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   <div className="absolute bottom-4 left-4 bg-stone-950/90 border border-stone-700 text-stone-100 text-xs font-bold px-3.5 py-2 rounded-lg flex items-center gap-2 shadow-lg backdrop-blur-sm">
                     <Droplet className="w-4 h-4 text-sky-400 fill-sky-400 shrink-0" />
                     <span className="text-stone-100 font-bold">
-                      Taux d&apos;humidité contrôlé : &lt; {product.humidity_rate}% H1
+                      Humedad controlada: &lt; {product.humidity_rate}% H1
                     </span>
                   </div>
                 )}
@@ -123,29 +123,29 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                 <div className="bg-stone-900 border border-stone-800 rounded-xl p-3.5 text-center">
                   <Award className="w-5 h-5 text-amber-500 mx-auto mb-1.5" />
                   <div className="text-xs font-bold text-stone-200">
-                    {product.category === "poeles" ? "EcoDesign 2022" : "Norme NF H1"}
+                    {product.category === "poeles" ? "EcoDesign 2022" : "Norma NF H1"}
                   </div>
                   <div className="text-[11px] text-stone-400 mt-0.5">
-                    {product.category === "poeles" ? "Flamme Verte 7*" : "Prêt à brûler direct"}
+                    {product.category === "poeles" ? "Alta Eficiencia 7*" : "Lista para quemar"}
                   </div>
                 </div>
 
                 <div className="bg-stone-900 border border-stone-800 rounded-xl p-3.5 text-center">
                   <ShieldCheck className="w-5 h-5 text-emerald-500 mx-auto mb-1.5" />
                   <div className="text-xs font-bold text-stone-200">
-                    {product.category === "poeles" ? "Garantie 5 Ans" : "PEFC 100%"}
+                    {product.category === "poeles" ? "Garantía 5 Años" : "PEFC 100%"}
                   </div>
                   <div className="text-[11px] text-stone-400 mt-0.5">
-                    {product.category === "poeles" ? "Fonte & Acier épais" : "Forêts durables"}
+                    {product.category === "poeles" ? "Fundición y Acero grueso" : "Bosques sostenibles"}
                   </div>
                 </div>
 
                 <div className="bg-stone-900 border border-stone-800 rounded-xl p-3.5 text-center">
                   <Truck className="w-5 h-5 text-amber-500 mx-auto mb-1.5" />
                   <div className="text-xs font-bold text-stone-200">
-                    {product.category === "poeles" ? "Palette Caissée" : "Chariot Tout-Terrain"}
+                    {product.category === "poeles" ? "Palet Embalado" : "Transpaleta Todoterreno"}
                   </div>
-                  <div className="text-[11px] text-stone-400 mt-0.5">Dépose au garage</div>
+                  <div className="text-[11px] text-stone-400 mt-0.5">Entrega en garaje</div>
                 </div>
               </div>
             </div>
@@ -157,8 +157,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   <Flame className="w-4 h-4 fill-amber-600 text-amber-600 dark:fill-amber-500 dark:text-amber-500 shrink-0" />
                   <span>
                     {product.category === "poeles"
-                      ? "Chauffage Autonome & Cuisson Écologique"
-                      : "Combustible Garanti Sans Fumée & Écologique"}
+                      ? "Calefacción Autónoma y Cocina Ecológica"
+                      : "Combustible Garantizado Sin Humo y Ecológico"}
                   </span>
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-black text-stone-100 leading-snug">
@@ -183,30 +183,30 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mb-8">
               <h2 className="text-2xl sm:text-3xl font-black text-stone-100">
-                Fiche Technique &amp; Caractéristiques
+                Ficha Técnica y Características
               </h2>
               <p className="text-xs sm:text-sm text-stone-400 mt-1">
-                Toutes les données certifiées du produit issues de notre cahier des charges forestier
+                Todos los datos certificados del producto procedentes de nuestro pliego de condiciones forestal
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {/* Tableau technique */}
+              {/* Tabla técnica */}
               <div className="bg-stone-950 border border-stone-800 rounded-xl overflow-hidden">
                 <div className="px-5 py-3.5 bg-stone-900 border-b border-stone-800 font-bold text-xs uppercase tracking-wider text-amber-500">
-                  {product.category === "poeles" ? "Spécifications Techniques" : "Caractéristiques Physiques"}
+                  {product.category === "poeles" ? "Especificaciones Técnicas" : "Características Físicas"}
                 </div>
                 <div className="divide-y divide-stone-800 text-xs">
                   <div className="px-5 py-3 flex justify-between">
-                    <span className="text-stone-400">Conditionnement</span>
+                    <span className="text-stone-400">Formato</span>
                     <span className="font-semibold text-stone-200 capitalize">
-                      {product.category === "poeles" ? "Palette caissée sécurisée" : product.packaging}
+                      {product.category === "poeles" ? "Palet embalado seguro" : product.packaging}
                     </span>
                   </div>
                   {product.wood_length_cm && (
                     <div className="px-5 py-3 flex justify-between">
                       <span className="text-stone-400">
-                        {product.category === "poeles" ? "Longueur max des bûches" : "Longueur des bûches"}
+                        {product.category === "poeles" ? "Longitud máx. de los troncos" : "Longitud de los troncos"}
                       </span>
                       <span className="font-bold text-amber-400">
                         {product.wood_length_cm} cm {product.category !== "poeles" && "(± 2 cm)"}
@@ -215,14 +215,14 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   )}
                   {product.volume_stere && (
                     <div className="px-5 py-3 flex justify-between">
-                      <span className="text-stone-400">Volume apparent en stères</span>
-                      <span className="font-bold text-stone-100">{product.volume_stere} Stères</span>
+                      <span className="text-stone-400">Volumen aparente en estéreos</span>
+                      <span className="font-bold text-stone-100">{product.volume_stere} Estéreos</span>
                     </div>
                   )}
                   {product.weight_kg && (
                     <div className="px-5 py-3 flex justify-between">
                       <span className="text-stone-400">
-                        {product.category === "poeles" ? "Poids net de l'appareil" : "Poids indicatif"}
+                        {product.category === "poeles" ? "Peso neto del aparato" : "Peso orientativo"}
                       </span>
                       <span className="font-semibold text-stone-200">≈ {product.weight_kg} kg</span>
                     </div>
@@ -230,33 +230,33 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   {product.species && product.species.length > 0 && (
                     <div className="px-5 py-3 flex justify-between">
                       <span className="text-stone-400">
-                        {product.category === "poeles" ? "Matériaux & Foyer" : "Essences de bois"}
+                        {product.category === "poeles" ? "Materiales y Hogar" : "Especies de madera"}
                       </span>
                       <span className="font-semibold text-stone-200">{product.species.join(", ")}</span>
                     </div>
                   )}
                   {product.humidity_rate && (
                     <div className="px-5 py-3 flex justify-between">
-                      <span className="text-stone-400">Classe d&apos;humidité</span>
-                      <span className="font-bold text-emerald-400">H1 (&lt; {product.humidity_rate}%) Séché</span>
+                      <span className="text-stone-400">Clase de humedad</span>
+                      <span className="font-bold text-emerald-400">H1 (&lt; {product.humidity_rate}%) Secada</span>
                     </div>
                   )}
                   {product.category === "poeles" && (
                     <div className="px-5 py-3 flex justify-between">
-                      <span className="text-stone-400">Normes environnementales</span>
-                      <span className="font-bold text-emerald-400">EcoDesign 2022 / Flamme Verte 7*</span>
+                      <span className="text-stone-400">Normativas medioambientales</span>
+                      <span className="font-bold text-emerald-400">EcoDesign 2022 / Alta Eficiencia 7*</span>
                     </div>
                   )}
                 </div>
               </div>
 
-              {/* Performances & Conseils d'utilisation */}
+              {/* Rendimiento y Consejos de uso */}
               <div className="bg-stone-950 border border-stone-800 rounded-xl overflow-hidden flex flex-col justify-between">
                 <div>
                   <div className="px-5 py-3.5 bg-stone-900 border-b border-stone-800 font-bold text-xs uppercase tracking-wider text-amber-500">
                     {product.category === "poeles"
-                      ? "Performances & Conseils Chauffage"
-                      : "Performances Énergétiques & Rendement"}
+                      ? "Rendimiento y Consejos de Calefacción"
+                      : "Rendimiento Energético y Eficiencia"}
                   </div>
                   <div className="p-5 space-y-4 text-xs text-stone-300 leading-relaxed">
                     {product.category === "poeles" ? (
@@ -264,19 +264,19 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Rendement Énergétique Supérieur (&gt; 80%) :</strong> La double combustion réinjecte l&apos;air préchauffé pour brûler les gaz résiduels, réduisant la consommation de bois de près de 30%.
+                            <strong>Rendimiento Energético Superior (&gt; 80%):</strong> La doble combustión reinyecta aire precalentado para quemar los gases residuales, reduciendo el consumo de leña cerca de un 30%.
                           </div>
                         </div>
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Système Vitre Propre &amp; Étanche :</strong> Un flux d&apos;air continu balaie la face interne de la vitre en vitrocéramique pour empêcher les dépôts de suie et garantir une vision nette du feu.
+                            <strong>Sistema Cristal Limpio y Estanco:</strong> Un flujo de aire continuo barre la cara interna del vidrio vitrocerámico para evitar depósitos de hollín y garantizar una visión nítida del fuego.
                           </div>
                         </div>
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Four de Cuisson Intégré (selon modèle) :</strong> Le four supérieur en acier inoxydable ou émaillé monte rapidement en température avec un contrôle thermique précis au thermomètre pour toutes vos cuissons au feu de bois.
+                            <strong>Horno de Cocción Integrado (según modelo):</strong> El horno superior de acero inoxidable o esmaltado alcanza temperatura rápidamente con un control térmico preciso mediante termómetro para todas sus recetas a la leña.
                           </div>
                         </div>
                       </>
@@ -285,19 +285,19 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Pouvoir Calorifique Inférieur (PCI) :</strong> Fournit environ <strong>2 000 kWh</strong> par stère de bois dur fendu sec, soit un rendement énergétique supérieur de 30% par rapport à un bois mi-sec à 30% d&apos;humidité.
+                            <strong>Poder Calorífico Inferior (PCI):</strong> Aporta aproximadamente <strong>2.000 kWh</strong> por estéreo de madera dura astillada seca, un rendimiento energético un 30% superior frente a la leña semiseca al 30% de humedad.
                           </div>
                         </div>
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Protection du Foyer &amp; Vitre Propre :</strong> Grâce au faible taux d&apos;humidité, la combustion est complète et ne dépose presque aucune suie ni goudron dans les tuyaux de fumisterie.
+                            <strong>Protección del Hogar y Cristal Limpio:</strong> Gracias al bajo porcentaje de humedad, la combustión es completa y apenas deposita hollín ni alquitrán en los conductos de humos.
                           </div>
                         </div>
                         <div className="flex items-start gap-3">
                           <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                           <div>
-                            <strong>Méthode d&apos;Allumage Recommandée :</strong> Utilisez la méthode d&apos;allumage par le haut (Top-Down) : placez les grosses bûches en bas et le petit bois d&apos;allumage avec l&apos;allume-feu sur le dessus pour diviser les fumées par 4.
+                            <strong>Método de Encendido Recomendado:</strong> Utilice el método de encendido superior (Top-Down): coloque los troncos grandes abajo y la madera fina de encendido con la pastilla arriba para reducir los humos a una cuarta parte.
                           </div>
                         </div>
                       </>
@@ -309,8 +309,8 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   <Info className="w-4 h-4 text-amber-500 shrink-0" />
                   <span>
                     {product.category === "poeles"
-                      ? "Installation par un professionnel qualifié RGE recommandée pour bénéficier des aides de l'État (MaPrimeRénov')."
-                      : "Stockage conseillé : sous abri ventilé ou garage, surélevé du sol par des tasseaux."}
+                      ? "Se recomienda la instalación por un profesional cualificado para garantizar el máximo rendimiento y seguridad."
+                      : "Almacenamiento recomendado: bajo cubierta ventilada o garaje, elevado del suelo sobre listones."}
                   </span>
                 </div>
               </div>
@@ -318,15 +318,15 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
           </div>
         </section>
 
-        {/* SECTION PRODUITS COMPLÉMENTAIRES */}
+        {/* SECCIÓN PRODUCTOS COMPLEMENTARIOS */}
         {relatedProducts && relatedProducts.length > 0 && (
           <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
             <div className="mb-8">
               <h3 className="text-xl sm:text-2xl font-black text-stone-100">
-                Produits Complémentaires Indispensables
+                Productos Complementarios Imprescindibles
               </h3>
               <p className="text-xs text-stone-400 mt-1">
-                Complétez votre commande pour rentabiliser la livraison et réussir vos flambées
+                Complete su pedido para rentabilizar el envío y disfrutar de un fuego perfecto
               </p>
             </div>
 

@@ -6,19 +6,19 @@ import { createAdminClient } from "@/lib/supabase/admin"
 import { sendContactEmails } from "@/lib/email/mailer"
 
 const SUBJECT_LABELS: Record<string, string> = {
-  conseil: "Conseil de cubage / Choix de combustible",
-  livraison: "Question sur la livraison et l'accès camion 19T",
-  virement: "Information sur le paiement par Virement Bancaire (RIB)",
-  devis: "Demande de devis gros volume (copropriété, pro)",
-  autre: "Autre demande",
+  conseil: "Asesoramiento de volumen / Elección de combustible",
+  livraison: "Consulta sobre entrega y acceso de camión 19T",
+  virement: "Información sobre el pago por Transferencia Bancaria",
+  devis: "Solicitud de presupuesto gran volumen (comunidad, profesional)",
+  autre: "Otra consulta",
 }
 
 const contactSchema = z.object({
-  fullName: z.string().trim().min(2, "Veuillez indiquer votre nom complet (minimum 2 caractères)."),
-  phone: z.string().trim().min(8, "Veuillez indiquer un numéro de téléphone valide."),
-  email: z.string().trim().email("Veuillez indiquer une adresse email valide."),
-  subject: z.string().trim().min(2, "Veuillez sélectionner l'objet de votre demande."),
-  message: z.string().trim().min(10, "Votre message doit contenir au moins 10 caractères."),
+  fullName: z.string().trim().min(2, "Por favor, indica tu nombre completo (mínimo 2 caracteres)."),
+  phone: z.string().trim().min(8, "Por favor, indica un número de teléfono válido."),
+  email: z.string().trim().email("Por favor, indica una dirección de correo electrónico válida."),
+  subject: z.string().trim().min(2, "Por favor, selecciona el motivo de tu consulta."),
+  message: z.string().trim().min(10, "Tu mensaje debe contener al menos 10 caracteres."),
 })
 
 export async function submitContactMessageAction(formData: {
@@ -33,7 +33,7 @@ export async function submitContactMessageAction(formData: {
     if (!parsed.success) {
       return {
         success: false,
-        error: parsed.error.issues[0]?.message || "Formulaire invalide.",
+        error: parsed.error.issues[0]?.message || "Formulario no válido.",
       }
     }
 
@@ -60,7 +60,7 @@ export async function submitContactMessageAction(formData: {
       console.error("Erreur insertion message contact:", insertErr)
       return {
         success: false,
-        error: "Impossible d'enregistrer votre message pour le moment. Réessayez ou contactez-nous sur WhatsApp.",
+        error: "No es posible registrar tu mensaje en este momento. Inténtalo de nuevo o contáctanos por WhatsApp.",
       }
     }
 
@@ -90,7 +90,7 @@ export async function submitContactMessageAction(formData: {
     console.error("submitContactMessageAction error:", err)
     return {
       success: false,
-      error: "Une erreur inattendue est survenue lors de l'envoi.",
+      error: "Se ha producido un error inesperado durante el envío.",
     }
   }
 }

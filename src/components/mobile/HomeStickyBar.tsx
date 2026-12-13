@@ -16,10 +16,10 @@ export function HomeStickyBar() {
     >
       <div>
         <span className="block text-[10px] text-stone-500 dark:text-stone-400 uppercase tracking-wider font-semibold">
-          Bois de chauffe H1
+          Leña seca H1
         </span>
         <span className="text-sm font-bold text-amber-600 dark:text-amber-500">
-          Dès 399 € / palette
+          Desde 399 € / palé
         </span>
       </div>
 
@@ -29,7 +29,7 @@ export function HomeStickyBar() {
           target="_blank"
           rel="noopener noreferrer"
           className="w-11 h-11 rounded-lg bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-500 shrink-0 transition-colors"
-          aria-label="Discuter sur WhatsApp (+34 633 52 23 45)"
+          aria-label="Chatear por WhatsApp (+34 633 52 23 45)"
         >
           <WhatsAppIcon className="w-5 h-5 text-emerald-500" />
         </a>
@@ -38,7 +38,7 @@ export function HomeStickyBar() {
           href="/catalogue"
           className="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-4 py-2.5 rounded-lg text-xs uppercase tracking-wider flex items-center gap-1.5 transition-colors min-h-[44px] shadow-sm"
         >
-          <span>Commander</span>
+          <span>Pedir</span>
           <ChevronRight className="w-4 h-4" />
         </Link>
       </div>

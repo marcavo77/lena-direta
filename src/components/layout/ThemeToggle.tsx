@@ -50,13 +50,13 @@ export function ThemeToggle() {
       onClick={toggleTheme}
       aria-label={
         theme === "dark"
-          ? "Activer le mode clair"
-          : "Activer le mode sombre"
+          ? "Activar el modo claro"
+          : "Activar el modo oscuro"
       }
       title={
         theme === "dark"
-          ? "Passer en mode clair"
-          : "Passer en mode sombre"
+          ? "Cambiar a modo claro"
+          : "Cambiar a modo oscuro"
       }
       className="theme-toggle-btn inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-stone-800/90 hover:bg-stone-700 text-amber-400 hover:text-amber-300 border border-stone-700/80 transition-all shadow-sm active:scale-95 shrink-0"
     >

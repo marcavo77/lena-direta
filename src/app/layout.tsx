@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
+import Script from "next/script"
 import NextTopLoader from "nextjs-toploader"
 import { RealtimeProductsSync } from "@/components/realtime/RealtimeProductsSync"
 import "./globals.css"
@@ -73,9 +74,21 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.add('light');document.documentElement.classList.remove('dark')}else{document.documentElement.classList.add('dark');document.documentElement.classList.remove('light')}if(!localStorage.getItem('preferred_lang')&&document.cookie.indexOf('googtrans=')===-1){document.cookie='googtrans=/fr/es; path=/;';localStorage.setItem('preferred_lang','es')}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.add('light');document.documentElement.classList.remove('dark')}else{document.documentElement.classList.add('dark');document.documentElement.classList.remove('light')}}catch(e){}})();`,
           }}
         />
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-11092720445"
+          strategy="afterInteractive"
+        />
+        <Script id="google-ads-gtag" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-11092720445');
+          `}
+        </Script>
       </head>
       <body className="min-h-full flex flex-col bg-stone-950 text-stone-100 transition-colors duration-150">
         <NextTopLoader

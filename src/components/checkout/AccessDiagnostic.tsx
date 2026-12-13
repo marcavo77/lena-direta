@@ -66,13 +66,13 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
       <div>
         <div className="flex items-center gap-2 text-amber-500 font-bold text-xs uppercase tracking-wider mb-1">
           <Truck className="w-4 h-4" />
-          <span>Diagnostic d'Accessibilité Logistique</span>
+          <span>Diagnóstico de Accesibilidad Logística</span>
         </div>
         <h3 className="text-lg sm:text-xl font-bold text-stone-100">
-          Vérification de l'accès pour camion porteur 19 Tonnes
+          Verificación de acceso para camión rígido de 19 Toneladas
         </h3>
         <p className="text-xs text-stone-400 mt-1.5 leading-relaxed">
-          Nos palettes de bois et granulés pèsent jusqu'à 1 200 kg. La livraison s'effectue par camion porteur 19 tonnes (dimensions : 10m de long, 2,50m de large, 3,80m de haut). Répondez à ces 5 points pour garantir une dépose sans encombre.
+          Nuestros palés de leña y pellets pesan hasta 1.200 kg. La entrega se realiza con camión rígido de 19 toneladas (dimensiones: 10 m de largo, 2,50 m de ancho, 3,80 m de alto). Responda a estos 5 puntos para garantizar una descarga sin contratiempos.
         </p>
       </div>
 
@@ -81,7 +81,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
         {/* Q1: Largeur de voie */}
         <div>
           <label className="block text-xs font-bold text-stone-200 mb-2">
-            1. Largeur de la rue ou de l'allée d'accès
+            1. Anchura de la calle o del camino de acceso
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
             <button
@@ -93,8 +93,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Plus de 3,00 m</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Accès camion 19T fluide</div>
+              <div className="font-bold text-stone-100">Más de 3,00 m</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Acceso fluido para camión 19T</div>
             </button>
 
             <button
@@ -106,8 +106,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Entre 2,50 m et 3,00 m</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Passage étroit mais praticable</div>
+              <div className="font-bold text-stone-100">Entre 2,50 m y 3,00 m</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Paso estrecho pero transitable</div>
             </button>
 
             <button
@@ -119,8 +119,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Moins de 2,50 m</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Camionnette porteur requis</div>
+              <div className="font-bold text-stone-100">Menos de 2,50 m</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Requiere camión ligero</div>
             </button>
           </div>
         </div>
@@ -128,7 +128,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
         {/* Q2: Hauteur libre */}
         <div>
           <label className="block text-xs font-bold text-stone-200 mb-2">
-            2. Hauteur libre sous câbles, porches et branchages
+            2. Altura libre bajo cables, porches y ramas
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <button
@@ -140,8 +140,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Dégagée (&gt; 3,80 m)</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Aucun fil ou branche basse</div>
+              <div className="font-bold text-stone-100">Despejada (&gt; 3,80 m)</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Sin cables ni ramas bajas</div>
             </button>
 
             <button
@@ -153,8 +153,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Obstacle bas (&lt; 3,80 m)</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Porche, câbles téléphoniques ou arbres</div>
+              <div className="font-bold text-stone-100">Obstáculo bajo (&lt; 3,80 m)</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Porche, cables telefónicos o árboles</div>
             </button>
           </div>
         </div>
@@ -162,7 +162,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
         {/* Q3: Aire de retournement */}
         <div>
           <label className="block text-xs font-bold text-stone-200 mb-2">
-            3. Possibilité de demi-tour ou voie traversante
+            3. Posibilidad de giro o calle con salida
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             <button
@@ -174,8 +174,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Voie traversante ou rond-point</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Le camion peut repartir en marche avant</div>
+              <div className="font-bold text-stone-100">Calle con salida o rotonda</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">El camión puede salir hacia delante</div>
             </button>
 
             <button
@@ -187,8 +187,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Impasse sans demi-tour</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Marche arrière sur plus de 50 mètres</div>
+              <div className="font-bold text-stone-100">Calle sin salida ni zona de giro</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Marcha atrás de más de 50 metros</div>
             </button>
           </div>
         </div>
@@ -196,7 +196,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
         {/* Q4: Type de sol au point de dépose */}
         <div>
           <label className="block text-xs font-bold text-stone-200 mb-2">
-            4. Type de sol au point de dépose de la palette
+            4. Tipo de firme en el punto de descarga del palé
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
             <button
@@ -208,8 +208,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Goudron / Enrobé</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Surface lisse et dure</div>
+              <div className="font-bold text-stone-100">Asfalto / Alquitrán</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Superficie lisa y dura</div>
             </button>
 
             <button
@@ -221,8 +221,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Béton / Pavés</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Sol rigide adapté</div>
+              <div className="font-bold text-stone-100">Hormigón / Adoquines</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Suelo rígido adecuado</div>
             </button>
 
             <button
@@ -234,8 +234,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Gravier compacté</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Chariot tout-terrain requis</div>
+              <div className="font-bold text-stone-100">Grava compactada</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Requiere carretilla todoterreno</div>
             </button>
 
             <button
@@ -247,8 +247,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Pelouse / Terre</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Transpalette standard exclu</div>
+              <div className="font-bold text-stone-100">Césped / Tierra</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Transpaleta estándar excluida</div>
             </button>
           </div>
         </div>
@@ -256,7 +256,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
         {/* Q5: Pente du terrain */}
         <div>
           <label className="block text-xs font-bold text-stone-200 mb-2">
-            5. Pente du terrain d'accès et du lieu de dépose
+            5. Pendiente del terreno de acceso y del punto de descarga
           </label>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
             <button
@@ -268,8 +268,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Plat (&lt; 5%)</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Condition idéale</div>
+              <div className="font-bold text-stone-100">Llano (&lt; 5%)</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Condición ideal</div>
             </button>
 
             <button
@@ -281,8 +281,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Pente modérée (5 à 12%)</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Freinage renforcé requis</div>
+              <div className="font-bold text-stone-100">Pendiente moderada (5 a 12%)</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Requiere frenado reforzado</div>
             </button>
 
             <button
@@ -294,8 +294,8 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
                   : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
               }`}
             >
-              <div className="font-bold text-stone-100">Forte pente (&gt; 12%)</div>
-              <div className="text-[11px] text-stone-400 mt-0.5">Dépose en bas de pente</div>
+              <div className="font-bold text-stone-100">Pendiente pronunciada (&gt; 12%)</div>
+              <div className="text-[11px] text-stone-400 mt-0.5">Descarga al pie de la cuesta</div>
             </button>
           </div>
         </div>
@@ -304,39 +304,39 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
       {/* Résultat du Diagnostic Automatique */}
       <div className="p-4 rounded-xl border border-stone-800 bg-stone-900/80 space-y-2">
         <div className="text-xs font-bold uppercase tracking-wider text-stone-400">
-          Résultat de l'analyse logistique
+          Resultado del análisis logístico
         </div>
 
         {isOptimal ? (
           <div className="flex items-start gap-2.5 text-xs text-stone-200">
             <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
             <div>
-              <span className="font-bold text-emerald-400">Accès Optimal Validé : </span>
-              Votre adresse est parfaitement accessible pour notre camion porteur 19 tonnes avec hayon. Dépose rapide et sans contrainte sur votre allée ou devant votre garage.
+              <span className="font-bold text-emerald-400">Acceso Óptimo Validado: </span>
+              Su dirección es perfectamente accesible para nuestro camión rígido de 19 toneladas con plataforma elevadora. Descarga rápida y sin contratiempos en su entrada o delante de su garaje.
             </div>
           </div>
         ) : needsAllTerrain ? (
           <div className="flex items-start gap-2.5 text-xs text-stone-200">
             <Truck className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
             <div>
-              <span className="font-bold text-amber-400">Chariot Tout-Terrain Affecté : </span>
-              En raison de la nature de votre sol (gravier/pelouse) ou de la pente, nous affectons un camion équipé d'un chariot élévateur tout-terrain à roues motrices (type Manitou/Moffett) pour rouler sans vous enliser.
+              <span className="font-bold text-amber-400">Carretilla Todoterreno Asignada: </span>
+              Debido al tipo de firme (grava/césped) o a la pendiente, asignamos un camión equipado con carretilla elevadora todoterreno de ruedas motrices (tipo Manitou/Moffett) para desplazarse sin atascarse.
             </div>
           </div>
         ) : isNarrowStreet ? (
           <div className="flex items-start gap-2.5 text-xs text-stone-200">
             <AlertTriangle className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
             <div>
-              <span className="font-bold text-amber-400">Rue étroite signalée : </span>
-              La mention sera transmise au chauffeur-livreur. Si nécessaire, un véhicule porteur court (12T) sera programmé lors de la prise de rendez-vous.
+              <span className="font-bold text-amber-400">Calle estrecha indicada: </span>
+              Se transmitirá el aviso al conductor-repartidor. Si es necesario, se programará un vehículo rígido compacto (12T) al concertar la cita.
             </div>
           </div>
         ) : (
           <div className="flex items-start gap-2.5 text-xs text-stone-200">
             <ShieldAlert className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
             <div>
-              <span className="font-bold text-amber-400">Accès particulier : </span>
-              Le chauffeur vous appellera 24h avant pour affiner le protocole de dépose selon les contraintes signalées.
+              <span className="font-bold text-amber-400">Acceso especial: </span>
+              El conductor le llamará 24 h antes para ajustar el protocolo de descarga según las limitaciones indicadas.
             </div>
           </div>
         )}
@@ -352,7 +352,7 @@ export function AccessDiagnostic({ value, onChange }: AccessDiagnosticProps) {
             className="w-5 h-5 mt-0.5 rounded bg-stone-900 border-stone-700 text-amber-500 focus:ring-amber-500 shrink-0 cursor-pointer"
           />
           <span className="text-xs text-stone-300 leading-relaxed group-hover:text-stone-100 transition-colors">
-            Je certifie sur l'honneur l'exactitude de ces informations d'accessibilité. J'ai vérifié que le camion de 19 tonnes peut accéder sans danger jusqu'à l'adresse indiquée.
+            Declaro bajo mi responsabilidad la exactitud de estos datos de accesibilidad. He verificado que el camión de 19 toneladas puede acceder sin peligro hasta la dirección indicada.
           </span>
         </label>
       </div>

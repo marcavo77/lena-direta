@@ -36,76 +36,76 @@ const SLIDES: SlideData[] = [
   {
     id: "bois-de-chauffage",
     image: "/images/hero/hero-bois-chauffage.jpg",
-    badgeText: "Bois Sec H1 Garanti • < 20% Humidité",
+    badgeText: "Leña Seca H1 Garantizada • < 20% Humedad",
     badgeIcon: Trees,
-    titlePrefix: "Bois de Chauffage Sec",
-    titleHighlight: "Chêne, Charme & Hêtre",
+    titlePrefix: "Leña Seca",
+    titleHighlight: "Roble, Carpe y Haya",
     titleSuffix: "",
     description:
-      "Bûches dures de première qualité fendues en 25, 33 ou 50 cm. Séchage certifié sous hangar ventilé pour un rendement calorifique maximal.",
+      "Troncos de madera dura de primera calidad partidos en 25, 33 o 50 cm. Secado certificado bajo cobertizo ventilado para un rendimiento calorífico máximo.",
     primaryCta: {
-      label: "Commander mon bois",
+      label: "Pedir mi leña",
       href: "/bois-de-chauffage",
     },
     secondaryCta: {
-      label: "Calculateur de stères",
+      label: "Calculadora de estéreos",
       href: "/#simulateur",
     },
   },
   {
     id: "buches-compressees",
     image: "/images/hero/hero-buches-compressees.jpg",
-    badgeText: "Biomasse Compressée • Pouvoir Calorifique x3",
+    badgeText: "Biomasa Comprimida • Poder Calorífico x3",
     badgeIcon: Flame,
-    titlePrefix: "Bûches Compressées",
-    titleHighlight: "Chaleur Intense Jour & Nuit",
+    titlePrefix: "Briquetas Comprimidas",
+    titleHighlight: "Calor Intenso Día y Noche",
     titleSuffix: "",
     description:
-      "Sciures de bois dur densifiées sous très haute pression sans colle. 1h30 à 2h de flammes franches ou de braises lentes pour la nuit.",
+      "Serrín de madera dura densificado a muy alta presión sin colas. De 1h30 a 2h de llama viva o brasas lentas para toda la noche.",
     primaryCta: {
-      label: "Voir le bois compressé",
+      label: "Ver leña comprimida",
       href: "/bois-compresse",
     },
     secondaryCta: {
-      label: "Calculer mes besoins",
+      label: "Calcular mis necesidades",
       href: "/#simulateur",
     },
   },
   {
     id: "pellets-granules",
     image: "/images/hero/hero-pellets-granules.jpg",
-    badgeText: "Certifié Din+ & ENplus A1 • 100% Résineux",
+    badgeText: "Certificado Din+ y ENplus A1 • 100% Coníferas",
     badgeIcon: Award,
-    titlePrefix: "Granulés de Bois Din+",
-    titleHighlight: "Haute Performance",
+    titlePrefix: "Pellets de Madera Din+",
+    titleHighlight: "Alto Rendimiento",
     titleSuffix: "",
     description:
-      "Rendement calorifique supérieur (> 5 kWh/kg) et taux de cendre ultra-faible (< 0,5%). Combustion propre pour tous poêles et chaudières.",
+      "Poder calorífico superior (> 5 kWh/kg) y tasa de cenizas ultrabaja (< 0,5%). Combustión limpia para todo tipo de estufas y calderas.",
     primaryCta: {
-      label: "Découvrir les granulés",
+      label: "Descubrir los pellets",
       href: "/granules-de-bois",
     },
     secondaryCta: {
-      label: "Retrait Dépôt (-40€)",
+      label: "Recogida en Almacén (-40€)",
       href: "/nos-depots",
     },
   },
   {
     id: "charbon-de-bois",
     image: "/images/hero/hero-charbon-bois.jpg",
-    badgeText: "Qualité Restauration • Braise 4h+",
+    badgeText: "Calidad Hostelería • Brasa 4h+",
     badgeIcon: Sparkles,
-    titlePrefix: "Charbon de Bois Artisanal",
-    titleHighlight: "Gros Calibre Feuillus Durs",
+    titlePrefix: "Carbón Vegetal Artesanal",
+    titleHighlight: "Calibre Grueso de Maderas Duras",
     titleSuffix: "",
     description:
-      "Morceaux purs sélectionnés sans brisures ni poussière. Allumage rapide et tenue de braise vive longue durée.",
+      "Trozos puros seleccionados sin roturas ni polvo. Encendido rápido y brasa viva de larga duración.",
     primaryCta: {
-      label: "Voir le catalogue",
+      label: "Ver el catálogo",
       href: "/catalogue",
     },
     secondaryCta: {
-      label: "Nos 4 dépôts drive",
+      label: "Nuestros 4 almacenes",
       href: "/nos-depots",
     },
   },
@@ -175,7 +175,7 @@ export function HeroCarousel() {
       onTouchStart={handleTouchStart}
       onTouchEnd={handleTouchEnd}
       role="region"
-      aria-label="Carrousel des combustibles LeñaDirecta"
+      aria-label="Carrusel de combustibles LeñaDirecta"
     >
       {/* 
         Conteneur avec EXACTEMENT la même taille et proportions que l'ancienne bannière :
@@ -251,7 +251,7 @@ export function HeroCarousel() {
         <button
           type="button"
           onClick={goToPrev}
-          aria-label="Diapositive précédente"
+          aria-label="Diapositiva anterior"
           className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-30 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-stone-950/60 hover:bg-stone-900 text-stone-200 hover:text-amber-400 border border-stone-700/60 flex items-center justify-center transition-all"
         >
           <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -260,7 +260,7 @@ export function HeroCarousel() {
         <button
           type="button"
           onClick={goToNext}
-          aria-label="Diapositive suivante"
+          aria-label="Diapositiva siguiente"
           className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-30 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-stone-950/60 hover:bg-stone-900 text-stone-200 hover:text-amber-400 border border-stone-700/60 flex items-center justify-center transition-all"
         >
           <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -275,7 +275,7 @@ export function HeroCarousel() {
                 key={slide.id}
                 type="button"
                 onClick={() => goToSlide(idx)}
-                aria-label={`Aller à la diapositive ${idx + 1}`}
+                aria-label={`Ir a la diapositiva ${idx + 1}`}
                 className={`relative h-1.5 sm:h-2 rounded-full transition-all duration-300 ${
                   isActive
                     ? "w-6 sm:w-9 bg-amber-500"

@@ -43,7 +43,7 @@ export default function ContactPage() {
     setSubmitting(false)
 
     if (!res.success) {
-      setError(res.error || "Une erreur est survenue lors de la transmission.")
+      setError(res.error || "Se ha producido un error durante el envío.")
       return
     }
 
@@ -60,10 +60,10 @@ export default function ContactPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Contact &amp; Assistance Scierie</span>
+              <span className="text-stone-200">Contacto y Asistencia de Aserradero</span>
             </nav>
           </div>
         </div>
@@ -74,15 +74,15 @@ export default function ContactPage() {
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
                 <Phone className="w-4 h-4 text-amber-500" />
-                <span>Exploitation Forestière &amp; Service Logistique</span>
+                <span>Explotación Forestal y Servicio Logístico</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                Contactez Notre <span className="text-amber-500">Équipe Terroir</span>
+                Contacta con Nuestro <span className="text-amber-500">Equipo Local</span>
               </h1>
 
               <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
-                Une question sur le cubage de votre bois, un passage étroit pour notre camion ou les modalités de votre virement bancaire ? Nos conseillers basés à la scierie vous répondent directement sans passer par un centre d&apos;appel délocalisé.
+                ¿Tienes alguna duda sobre la cubicación de tu leña, un paso estrecho para nuestro camión o los detalles de tu transferencia bancaria? Nuestros asesores en el aserradero te responden directamente sin pasar por ningún centro de llamadas externo.
               </p>
             </div>
           </div>
@@ -95,10 +95,10 @@ export default function ContactPage() {
             <div className="lg:col-span-7 bg-[#1c1917] border border-stone-800 rounded-2xl p-6 sm:p-8 space-y-6">
               <div>
                 <h2 className="text-xl sm:text-2xl font-black text-stone-100">
-                  Envoyer un message à l&apos;exploitation
+                  Enviar un mensaje a la explotación
                 </h2>
                 <p className="text-xs text-stone-400 mt-1">
-                  Réponse garantie sous 24h ouvrées par un spécialiste forestier.
+                  Respuesta garantizada en menos de 24h laborables por un especialista forestal.
                 </p>
               </div>
 
@@ -106,17 +106,17 @@ export default function ContactPage() {
                 <div className="p-6 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm space-y-3 text-center">
                   <CheckCircle2 className="w-12 h-12 text-emerald-400 mx-auto" />
                   <div className="font-bold text-base text-stone-100">
-                    Message transmis avec succès !
+                    ¡Mensaje enviado con éxito!
                   </div>
                   <p className="text-stone-300 leading-relaxed max-w-md mx-auto">
-                    Merci pour votre prise de contact. Notre équipe à <strong className="text-amber-400">contact@lena-directa.company</strong> a bien reçu votre demande et vous répondra sous 24h ouvrées.
+                    Gracias por contactar con nosotros. Nuestro equipo en <strong className="text-amber-400">contact@lena-directa.company</strong> ha recibido tu consulta y te responderá en menos de 24h laborables.
                   </p>
                   <button
                     type="button"
                     onClick={() => setSuccess(false)}
                     className="mt-2 inline-flex items-center justify-center px-4 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-700 text-stone-200 font-bold text-xs transition-colors min-h-[40px]"
                   >
-                    Envoyer un autre message
+                    Enviar otro mensaje
                   </button>
                 </div>
               ) : (
@@ -131,26 +131,26 @@ export default function ContactPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="font-bold text-stone-300 block mb-1.5">
-                        Nom complet *
+                        Nombre completo *
                       </label>
                       <input
                         type="text"
                         name="fullName"
                         required
-                        placeholder="Ex: Jean Dupont"
+                        placeholder="Ej: Juan García"
                         className="w-full bg-stone-900 border border-stone-800 rounded-xl px-4 py-3 text-stone-100 text-xs focus:outline-none focus:border-amber-500 transition-colors"
                       />
                     </div>
 
                     <div>
                       <label className="font-bold text-stone-300 block mb-1.5">
-                        Numéro de téléphone *
+                        Número de teléfono *
                       </label>
                       <input
                         type="tel"
                         name="phone"
                         required
-                        placeholder="Ex: 06 12 34 56 78"
+                        placeholder="Ej: +34 612 34 56 78"
                         className="w-full bg-stone-900 border border-stone-800 rounded-xl px-4 py-3 text-stone-100 text-xs focus:outline-none focus:border-amber-500 transition-colors"
                       />
                     </div>
@@ -158,43 +158,43 @@ export default function ContactPage() {
 
                   <div>
                     <label className="font-bold text-stone-300 block mb-1.5">
-                      Adresse email *
+                      Correo electrónico *
                     </label>
                     <input
                       type="email"
                       name="email"
                       required
-                      placeholder="Ex: jean.dupont@email.fr"
+                      placeholder="Ej: juan.garcia@email.es"
                       className="w-full bg-stone-900 border border-stone-800 rounded-xl px-4 py-3 text-stone-100 text-xs focus:outline-none focus:border-amber-500 transition-colors"
                     />
                   </div>
 
                   <div>
                     <label className="font-bold text-stone-300 block mb-1.5">
-                      Objet de votre demande *
+                      Asunto de tu consulta *
                     </label>
                     <select
                       name="subject"
                       required
                       className="w-full bg-stone-900 border border-stone-800 rounded-xl px-4 py-3 text-stone-100 text-xs focus:outline-none focus:border-amber-500 transition-colors"
                     >
-                      <option value="conseil">Conseil de cubage / Choix de combustible</option>
-                      <option value="livraison">Question sur la livraison et l&apos;accès camion 19T</option>
-                      <option value="virement">Information sur le paiement par Virement Bancaire (RIB)</option>
-                      <option value="devis">Demande de devis gros volume (copropriété, pro)</option>
-                      <option value="autre">Autre demande</option>
+                      <option value="conseil">Asesoramiento de cubicación / Elección de combustible</option>
+                      <option value="livraison">Consulta sobre entrega y acceso de camión 19T</option>
+                      <option value="virement">Información sobre pago por Transferencia Bancaria (IBAN)</option>
+                      <option value="devis">Solicitud de presupuesto gran volumen (comunidad, profesional)</option>
+                      <option value="autre">Otra consulta</option>
                     </select>
                   </div>
 
                   <div>
                     <label className="font-bold text-stone-300 block mb-1.5">
-                      Votre message ou précision sur votre lieu de dépose *
+                      Tu mensaje o detalles sobre el lugar de descarga *
                     </label>
                     <textarea
                       name="message"
                       rows={5}
                       required
-                      placeholder="Décrivez votre projet de chauffage, votre commune ou vos contraintes d'accès (allée, graviers, pente)..."
+                      placeholder="Describe tu proyecto de calefacción, tu municipio o tus condiciones de acceso (camino, grava, pendiente)..."
                       className="w-full bg-stone-900 border border-stone-800 rounded-xl p-4 text-stone-100 text-xs focus:outline-none focus:border-amber-500 transition-colors leading-relaxed"
                     />
                   </div>
@@ -205,7 +205,7 @@ export default function ContactPage() {
                     className="w-full bg-amber-500 hover:bg-amber-400 text-stone-950 font-black py-3.5 px-6 rounded-xl text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 min-h-[46px] disabled:opacity-50"
                   >
                     <Send className="w-4 h-4" />
-                    <span>{submitting ? "Envoi en cours..." : "Envoyer ma demande"}</span>
+                    <span>{submitting ? "Enviando..." : "Enviar mi consulta"}</span>
                   </button>
                 </form>
               )}
@@ -221,7 +221,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-400">
-                      Discussion WhatsApp Directe
+                      Chat Directo por WhatsApp
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
                       +34 633 52 23 45
@@ -229,7 +229,7 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Discussion instantanée sans attente. Nos conseillers répondent à vos messages du <strong>lundi au samedi de 8h00 à 19h00</strong>.
+                  Atención instantánea sin esperas. Nuestros asesores responden a tus mensajes de <strong>lunes a sábado de 8:00 a 19:00</strong>.
                 </p>
                 <a
                   href="https://wa.me/34633522345"
@@ -238,7 +238,7 @@ export default function ContactPage() {
                   className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs transition-colors"
                 >
                   <WhatsAppIcon className="w-4 h-4" />
-                  <span>Démarrer une discussion WhatsApp</span>
+                  <span>Iniciar un chat por WhatsApp</span>
                 </a>
               </div>
 
@@ -250,19 +250,19 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-amber-500">
-                      Exploitation &amp; Scierie
+                      Explotación y Aserradero
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
-                      LeñaDirecta SAS
+                      LeñaDirecta
                     </h3>
                   </div>
                 </div>
 
                 <div className="space-y-1 text-stone-300">
                   <p>Carretera de Vilanova a l&apos;Arboç, Km. 2</p>
-                  <p>08800 Vilanova i la Geltrú, Barcelone, Espagne</p>
+                  <p>08800 Vilanova i la Geltrú, Barcelona, España</p>
                   <p className="text-stone-400 pt-1">
-                    Exploitation &amp; Scierie Forestière
+                    Explotación y Aserradero Forestal
                   </p>
                 </div>
               </div>
@@ -275,7 +275,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-amber-500">
-                      Messagerie Officielle Scierie
+                      Correo Oficial del Aserradero
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
                       contact@lena-directa.company
@@ -283,14 +283,14 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <p className="text-stone-400 leading-relaxed">
-                  Pour vos demandes de devis personnalisés, factures ou justificatifs de virement.
+                  Para solicitudes de presupuesto personalizado, facturas o justificantes de transferencia.
                 </p>
                 <a
                   href="mailto:contact@lena-directa.company"
                   className="flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-700 hover:border-amber-500/40 text-amber-400 font-bold text-xs transition-colors min-h-[44px]"
                 >
                   <Mail className="w-4 h-4" />
-                  <span>Écrire à contact@lena-directa.company</span>
+                  <span>Escribir a contact@lena-directa.company</span>
                 </a>
               </div>
 
@@ -302,16 +302,16 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold uppercase tracking-wider text-amber-500">
-                      Service Comptabilité &amp; Virements
+                      Departamento de Contabilidad y Transferencias
                     </span>
                     <h3 className="font-bold text-base text-stone-100">
-                      Virements Bancaires SEPA
+                      Transferencias Bancarias SEPA
                     </h3>
                   </div>
                 </div>
 
                 <p className="text-stone-400 leading-relaxed text-[11px]">
-                  Pour tout justificatif de virement, transmettez l&apos;avis bancaire avec votre numéro de commande à{" "}
+                  Para enviar cualquier justificante de transferencia, remite el resguardo bancario indicando tu número de pedido a{" "}
                   <a href="mailto:contact@lena-directa.company" className="text-amber-400 font-bold hover:underline">
                     contact@lena-directa.company
                   </a>.

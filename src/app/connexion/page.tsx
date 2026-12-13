@@ -52,7 +52,7 @@ function AuthContent() {
       setErrorMessage(res.error)
       setLoading(false)
     } else {
-      setSuccessMessage("Connexion réussie ! Redirection...")
+      setSuccessMessage("¡Sesión iniciada correctamente! Redirigiendo...")
       setTimeout(() => {
         router.push(redirectTarget)
         router.refresh()
@@ -71,7 +71,7 @@ function AuthContent() {
     const confirmPassword = formData.get("confirmPassword") as string
 
     if (password !== confirmPassword) {
-      setErrorMessage("Les mots de passe ne correspondent pas.")
+      setErrorMessage("Las contraseñas no coinciden.")
       setLoading(false)
       return
     }
@@ -83,7 +83,7 @@ function AuthContent() {
       setLoading(false)
     } else {
       setSuccessMessage(
-        "Compte créé avec succès ! Synchronisation avec votre espace..."
+        "¡Cuenta creada con éxito! Sincronizando con tu espacio..."
       )
       setTimeout(() => {
         router.push(redirectTarget)
@@ -101,10 +101,10 @@ function AuthContent() {
         {/* Fil d'Ariane */}
         <nav className="flex items-center gap-2 text-xs text-stone-400 mb-6 font-medium">
           <Link href="/" className="hover:text-amber-400 transition-colors">
-            Accueil
+            Inicio
           </Link>
           <span>/</span>
-          <span className="text-stone-200">Espace Client &amp; Connexion</span>
+          <span className="text-stone-200">Área de Cliente e Inicio de Sesión</span>
         </nav>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -124,7 +124,7 @@ function AuthContent() {
                     : "text-stone-400 hover:text-stone-200"
                 }`}
               >
-                <span>Se connecter</span>
+                <span>Iniciar sesión</span>
                 {tab === "login" && (
                   <span className="absolute bottom-[-13px] left-0 right-0 h-0.5 bg-amber-500 rounded-full" />
                 )}
@@ -142,7 +142,7 @@ function AuthContent() {
                     : "text-stone-400 hover:text-stone-200"
                 }`}
               >
-                <span>Créer un compte</span>
+                <span>Crear una cuenta</span>
                 {tab === "signup" && (
                   <span className="absolute bottom-[-13px] left-0 right-0 h-0.5 bg-amber-500 rounded-full" />
                 )}
@@ -169,7 +169,7 @@ function AuthContent() {
               <form onSubmit={handleLogin} className="space-y-4">
                 <div>
                   <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                    Adresse Email *
+                    Correo electrónico *
                   </label>
                   <div className="relative">
                     <input
@@ -177,7 +177,7 @@ function AuthContent() {
                       name="email"
                       required
                       autoComplete="email"
-                      placeholder="votre.email@exemple.fr"
+                      placeholder="tu.email@ejemplo.es"
                       className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 pl-10 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                     />
                     <Mail className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" />
@@ -187,19 +187,19 @@ function AuthContent() {
                 <div>
                   <div className="flex items-center justify-between mb-1.5">
                     <label className="text-xs font-bold text-stone-300">
-                      Mot de passe *
+                      Contraseña *
                     </label>
                     <a
                       href="#"
                       onClick={(e) => {
                         e.preventDefault()
                         alert(
-                          "Pour réinitialiser votre mot de passe, contactez notre support à contact@lenadireta.com ou sur WhatsApp au +34 633 52 23 45."
+                          "Para restablecer tu contraseña, contacta con nuestro soporte en contact@lena-directa.company o por WhatsApp al +34 633 52 23 45."
                         )
                       }}
                       className="text-[11px] text-stone-400 hover:text-amber-400 transition-colors"
                     >
-                      Mot de passe oublié ?
+                      ¿Olvidaste tu contraseña?
                     </a>
                   </div>
                   <div className="relative">
@@ -216,8 +216,8 @@ function AuthContent() {
                       type="button"
                       onClick={() => setShowLoginPassword((prev) => !prev)}
                       className="absolute right-1.5 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center text-stone-400 hover:text-amber-400 transition-colors rounded-lg focus:outline-none"
-                      aria-label={showLoginPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
-                      title={showLoginPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
+                      aria-label={showLoginPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
+                      title={showLoginPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
                     >
                       {showLoginPassword ? (
                         <EyeOff className="w-4 h-4 text-amber-400" />
@@ -234,10 +234,10 @@ function AuthContent() {
                   className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-6 rounded-xl transition-all min-h-[48px] shadow-lg shadow-amber-500/10 text-sm"
                 >
                   {loading ? (
-                    <span>Connexion en cours...</span>
+                    <span>Iniciando sesión...</span>
                   ) : (
                     <>
-                      <span>Me connecter à mon espace</span>
+                      <span>Acceder a mi cuenta</span>
                       <ArrowRight className="w-4 h-4" />
                     </>
                   )}
@@ -248,14 +248,14 @@ function AuthContent() {
               <form onSubmit={handleSignup} className="space-y-4">
                 <div>
                   <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                    Nom et Prénom *
+                    Nombre y Apellidos *
                   </label>
                   <div className="relative">
                     <input
                       type="text"
                       name="fullName"
                       required
-                      placeholder="Jean Dupont"
+                      placeholder="Carlos García"
                       className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 pl-10 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                     />
                     <User className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" />
@@ -264,7 +264,7 @@ function AuthContent() {
 
                 <div>
                   <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                    Adresse Email *
+                    Correo electrónico *
                   </label>
                   <div className="relative">
                     <input
@@ -272,7 +272,7 @@ function AuthContent() {
                       name="email"
                       required
                       autoComplete="email"
-                      placeholder="jean.dupont@exemple.fr"
+                      placeholder="carlos.garcia@ejemplo.es"
                       className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 pl-10 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                     />
                     <Mail className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" />
@@ -281,7 +281,7 @@ function AuthContent() {
 
                 <div>
                   <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                    Téléphone Mobile (Prise de RDV livraison) *
+                    Teléfono móvil (para concertar la entrega) *
                   </label>
                   <div className="relative">
                     <input
@@ -289,7 +289,7 @@ function AuthContent() {
                       name="phone"
                       required
                       autoComplete="tel"
-                      placeholder="06 12 34 56 78"
+                      placeholder="612 34 56 78"
                       className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 pl-10 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                     />
                     <Phone className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5" />
@@ -299,14 +299,14 @@ function AuthContent() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                      Mot de passe *
+                      Contraseña *
                     </label>
                     <div className="relative">
                       <input
                         type={showSignupPassword ? "text" : "password"}
                         name="password"
                         required
-                        placeholder="Min. 6 caractères"
+                        placeholder="Mín. 6 caracteres"
                         className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 pl-10 pr-11 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                       />
                       <Lock className="w-4 h-4 text-stone-400 absolute left-3.5 top-3.5 pointer-events-none" />
@@ -314,8 +314,8 @@ function AuthContent() {
                         type="button"
                         onClick={() => setShowSignupPassword((prev) => !prev)}
                         className="absolute right-1.5 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center text-stone-400 hover:text-amber-400 transition-colors rounded-lg focus:outline-none"
-                        aria-label={showSignupPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
-                        title={showSignupPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
+                        aria-label={showSignupPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
+                        title={showSignupPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
                       >
                         {showSignupPassword ? (
                           <EyeOff className="w-4 h-4 text-amber-400" />
@@ -328,7 +328,7 @@ function AuthContent() {
 
                   <div>
                     <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                      Confirmer mot de passe *
+                      Confirmar contraseña *
                     </label>
                     <div className="relative">
                       <input
@@ -343,8 +343,8 @@ function AuthContent() {
                         type="button"
                         onClick={() => setShowConfirmPassword((prev) => !prev)}
                         className="absolute right-1.5 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center text-stone-400 hover:text-amber-400 transition-colors rounded-lg focus:outline-none"
-                        aria-label={showConfirmPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
-                        title={showConfirmPassword ? "Masquer le mot de passe" : "Afficher le mot de passe"}
+                        aria-label={showConfirmPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
+                        title={showConfirmPassword ? "Ocultar contraseña" : "Mostrar contraseña"}
                       >
                         {showConfirmPassword ? (
                           <EyeOff className="w-4 h-4 text-amber-400" />
@@ -362,10 +362,10 @@ function AuthContent() {
                   className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-6 rounded-xl transition-all min-h-[48px] shadow-lg shadow-amber-500/10 text-sm"
                 >
                   {loading ? (
-                    <span>Création du compte...</span>
+                    <span>Creando cuenta...</span>
                   ) : (
                     <>
-                      <span>Créer mon compte client</span>
+                      <span>Crear mi cuenta de cliente</span>
                       <ArrowRight className="w-4 h-4" />
                     </>
                   )}
@@ -379,7 +379,7 @@ function AuthContent() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 sm:p-7 space-y-5">
               <h3 className="font-bold text-base text-stone-100 flex items-center gap-2">
                 <Flame className="w-5 h-5 text-amber-500" />
-                <span>Pourquoi créer un compte LeñaDirecta ?</span>
+                <span>¿Por qué crear una cuenta en LeñaDirecta?</span>
               </h3>
 
               <div className="space-y-4 text-xs text-stone-300">
@@ -388,9 +388,9 @@ function AuthContent() {
                     <Truck className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="font-bold text-stone-100">Suivi direct de livraison</div>
+                    <div className="font-bold text-stone-100">Seguimiento directo de entrega</div>
                     <p className="text-stone-400 text-[11px] mt-0.5">
-                      Statut de préparation en scierie et créneau fixé avec le transporteur.
+                      Estado de preparación en el aserradero y franja acordada con el transportista.
                     </p>
                   </div>
                 </div>
@@ -400,9 +400,9 @@ function AuthContent() {
                     <FileText className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="font-bold text-stone-100">Factures conformes téléchargeables</div>
+                    <div className="font-bold text-stone-100">Facturas descargables</div>
                     <p className="text-stone-400 text-[11px] mt-0.5">
-                      Téléchargez vos attestations d'achat et justificatifs TVA 10% en PDF.
+                      Descarga tus comprobantes de compra y justificantes de IVA (10 %) en PDF.
                     </p>
                   </div>
                 </div>
@@ -412,9 +412,9 @@ function AuthContent() {
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="font-bold text-stone-100">Historique de vos stères</div>
+                    <div className="font-bold text-stone-100">Historial de tus estéreos</div>
                     <p className="text-stone-400 text-[11px] mt-0.5">
-                      Retrouvez votre volume consommé l'hiver dernier et recommandez en 1 clic.
+                      Consulta el volumen consumido el invierno pasado y repite tu pedido en 1 clic.
                     </p>
                   </div>
                 </div>
@@ -422,15 +422,15 @@ function AuthContent() {
 
               <div className="pt-4 border-t border-stone-800 text-xs text-stone-400 flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Vos données sont protégées et hébergées en France (RGPD).</span>
+                <span>Tus datos están protegidos y alojados en Europa (RGPD).</span>
               </div>
             </div>
 
-            {/* Aide par WhatsApp */}
+            {/* Ayuda por WhatsApp */}
             <div className="bg-stone-900/60 border border-stone-800 rounded-2xl p-5 text-xs text-stone-300 flex items-center justify-between gap-4">
               <div>
-                <div className="font-bold text-stone-100">Besoin d'aide pour commander ?</div>
-                <div className="text-stone-400 text-[11px] mt-0.5">Discussion directe sur WhatsApp du lundi au samedi.</div>
+                <div className="font-bold text-stone-100">¿Necesitas ayuda para hacer tu pedido?</div>
+                <div className="text-stone-400 text-[11px] mt-0.5">Atención directa por WhatsApp de lunes a sábado.</div>
               </div>
               <a
                 href="https://wa.me/34633522345"
@@ -454,7 +454,7 @@ function AuthContent() {
 
 export default function AuthPage() {
   return (
-    <Suspense fallback={<div className="bg-[#121110] min-h-screen text-stone-100 flex items-center justify-center p-6 text-xs text-stone-400">Chargement de votre espace...</div>}>
+    <Suspense fallback={<div className="bg-[#121110] min-h-screen text-stone-100 flex items-center justify-center p-6 text-xs text-stone-400">Cargando tu espacio...</div>}>
       <AuthContent />
     </Suspense>
   )

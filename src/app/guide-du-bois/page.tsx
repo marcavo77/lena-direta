@@ -13,9 +13,9 @@ import {
 } from "lucide-react"
 
 export const metadata = {
-  title: "Guide Expert du Bois de Chauffage & Allumage Top-Down | LeñaDirecta",
+  title: "Guía Experta de la Leña y Encendido Top-Down | LeñaDirecta",
   description:
-    "Maîtrisez l'art du chauffage au bois : méthode d'allumage inversé Top-Down, table de conversion stère en m³, guide des essences et astuces pour reconnaître un bois sec.",
+    "Domina el arte de la calefacción con leña: método de encendido invertido Top-Down, tabla de conversión estéreo a m³, guía de especies y trucos para reconocer una madera seca.",
 }
 
 export default function WoodGuidePage() {
@@ -25,23 +25,23 @@ export default function WoodGuidePage() {
         {/* Fil d'Ariane */}
         <nav className="flex items-center gap-2 text-xs text-stone-400 mb-6 font-medium">
           <Link href="/" className="hover:text-amber-400 transition-colors">
-            Accueil
+            Inicio
           </Link>
           <span>/</span>
-          <span className="text-stone-200">Guide du bois de chauffage</span>
+          <span className="text-stone-200">Guía de la leña</span>
         </nav>
 
         {/* Hero Section */}
         <div className="mb-12">
           <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
             <BookOpen className="w-4 h-4" />
-            <span>Conseils Pratiques de Scierie</span>
+            <span>Consejos Prácticos de Aserradero</span>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-stone-100 tracking-tight">
-            Le Guide Expert du Bois de Chauffage
+            La Guía Experta de la Leña de Calefacción
           </h1>
           <p className="text-sm sm:text-base text-stone-300 mt-4 leading-relaxed max-w-3xl">
-            Tirer le meilleur rendement de son poêle ou de son insert ne dépend pas seulement du bois : la méthode d'allumage, le taux d'humidité et la compréhension des stères sont capitaux. Retrouvez ici les conseils techniques de nos exploitants forestiers.
+            Sacar el máximo rendimiento de tu estufa o insert no depende solo de la leña: el método de encendido, el grado de humedad y la comprensión de los estéreos son fundamentales. Aquí tienes los consejos técnicos de nuestros profesionales forestales.
           </p>
         </div>
 
@@ -53,10 +53,10 @@ export default function WoodGuidePage() {
             </div>
             <div>
               <h2 className="text-xl font-bold text-stone-100">
-                1. La Méthode d'Allumage Inversé (Top-Down)
+                1. El Método de Encendido Invertido (Top-Down)
               </h2>
               <p className="text-xs text-stone-400">
-                Moins de fumée, zéro encrassement du conduit et 20% d'économie de combustible
+                Menos humo, cero suciedad en el conducto y un 20% de ahorro en combustible
               </p>
             </div>
           </div>
@@ -64,33 +64,33 @@ export default function WoodGuidePage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-stone-300 leading-relaxed">
             <div className="space-y-3">
               <p>
-                L'erreur la plus courante consiste à allumer son feu par le bas (papier journal sous de grosses bûches). Cette méthode étouffe la flamme, dégage d'épaisses fumées toxiques et produit du bistre qui goudronne votre conduit de cheminée.
+                El error más habitual consiste en encender el fuego desde abajo (papel de periódico bajo troncos grandes). Este método ahoga la llama, genera humos densos y produce hollín que ensucia el conducto de la chimenea.
               </p>
               <p>
-                L'allumage <strong>inversé par le haut (Top-Down)</strong> fonctionne comme une bougie : le feu brûle progressivement du sommet vers la base. Les gaz de combustion libérés par les bûches inférieures traversent le lit de braises supérieures et sont immédiatement consumés.
+                El encendido <strong>invertido desde arriba (Top-Down)</strong> funciona como una vela: el fuego arde progresivamente desde la parte superior hacia la base. Los gases de combustión liberados por los troncos inferiores atraviesan el lecho de brasas superiores y se consumen de inmediato.
               </p>
             </div>
 
             <div className="bg-stone-900/80 p-5 rounded-xl border border-stone-800 space-y-3">
               <h3 className="font-bold text-stone-100 text-xs uppercase tracking-wider text-amber-400">
-                Comment monter un foyer Top-Down en 4 étapes :
+                Cómo montar un fuego Top-Down en 4 pasos:
               </h3>
               <ol className="space-y-2 text-stone-400 text-xs">
                 <li className="flex items-start gap-2">
                   <span className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 font-bold flex items-center justify-center shrink-0 text-[11px]">1</span>
-                  <span><strong>À la base :</strong> Disposez 2 grosses bûches fendues de chêne ou charme, espacées de 2 cm.</span>
+                  <span><strong>En la base:</strong> Coloca 2 troncos grandes partidos de roble o carpe, separados por 2 cm.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 font-bold flex items-center justify-center shrink-0 text-[11px]">2</span>
-                  <span><strong>Étage intermédiaire :</strong> Placez 2 à 3 bûches plus fines en croix perpendiculaire.</span>
+                  <span><strong>Nivel intermedio:</strong> Coloca 2 o 3 troncos más finos cruzados en perpendicular.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 font-bold flex items-center justify-center shrink-0 text-[11px]">3</span>
-                  <span><strong>Au sommet :</strong> Empilez du petit bois sec d'allumage (brindilles ou résineux).</span>
+                  <span><strong>En la cima:</strong> Apila leña fina seca de encendido (astillas o coníferas).</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="w-5 h-5 rounded-full bg-amber-500 text-stone-950 font-bold flex items-center justify-center shrink-0 text-[11px]">4</span>
-                  <span><strong>Mise à feu :</strong> Posez un allume-feu en laine de bois au sommet et allumez-le. Laissez l'arrivée d'air ouverte à 100%.</span>
+                  <span><strong>Encendido:</strong> Pon un encendedor de lana de madera arriba del todo y préndelo. Deja la entrada de aire abierta al 100%.</span>
                 </li>
               </ol>
             </div>
@@ -105,54 +105,54 @@ export default function WoodGuidePage() {
             </div>
             <div>
               <h2 className="text-xl font-bold text-stone-100">
-                2. Pourquoi 1 Stère coupé en 33 cm n'occupe plus 1 m³ ?
+                2. ¿Por qué 1 Estéreo cortado a 33 cm ya no ocupa 1 m³?
               </h2>
               <p className="text-xs text-stone-400">
-                Comprendre le coefficient d'empilement officiel de la norme NF Bois de Chauffage
+                Entender el coeficiente oficial de apilado de la norma NF de Leña
               </p>
             </div>
           </div>
 
           <p className="text-xs text-stone-300 leading-relaxed">
-            C'est la question numéro 1 posée par les nouveaux utilisateurs de bois : <em>« J'ai commandé 3 stères coupés en 33 cm, mais une fois rangés, ils n'occupent que 2,1 m³, s'est-on trompé ? »</em>
+            Es la pregunta número 1 de quienes empiezan a usar leña: <em>«He pedido 3 estéreos cortados a 33 cm, pero una vez apilados solo ocupan 2,1 m³, ¿ha habido un error?»</em>
           </p>
 
           <p className="text-xs text-stone-400 leading-relaxed">
-            La réponse est <strong>non, le compte est parfait</strong> ! Par définition historique, 1 stère correspond à un empilement de 1 m de côté composé de bûches longues de 1 mètre (soit 1 m³ avec de gros vides d'air entre les troncs).
-            Lorsque ces mêmes bûches sont recoupées en 33 cm ou en 50 cm, les morceaux s'emboîtent plus serrés les uns dans les autres, comblant les espaces vides. La quantité de matière de bois reste strictement la même, mais le volume apparent diminue.
+            La respuesta es <strong>no, la cuenta es exacta</strong>. Por definición histórica, 1 estéreo corresponde a una pila de 1 m de lado formada por troncos de 1 metro de longitud (es decir, 1 m³ con grandes huecos de aire entre las piezas).
+            Cuando esos mismos troncos se cortan a 33 cm o 50 cm, las piezas encajan mucho más juntas entre sí, rellenando los espacios vacíos. La cantidad de madera sigue siendo exactamente la misma, pero el volumen aparente disminuye.
           </p>
 
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs border border-stone-800 rounded-xl overflow-hidden">
               <thead className="bg-stone-900 text-stone-200 font-bold uppercase tracking-wider text-[11px]">
                 <tr>
-                  <th className="p-3 border-b border-stone-800">Longueur de la bûche</th>
-                  <th className="p-3 border-b border-stone-800">Coefficient NF</th>
-                  <th className="p-3 border-b border-stone-800">Volume rangé équivalent (1 stère)</th>
-                  <th className="p-3 border-b border-stone-800">Exemple pour 3 stères</th>
+                  <th className="p-3 border-b border-stone-800">Longitud del tronco</th>
+                  <th className="p-3 border-b border-stone-800">Coeficiente NF</th>
+                  <th className="p-3 border-b border-stone-800">Volumen apilado equivalente (1 estéreo)</th>
+                  <th className="p-3 border-b border-stone-800">Ejemplo para 3 estéreos</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-stone-800 text-stone-300">
                 <tr className="bg-stone-950/40">
-                  <td className="p-3 font-semibold text-stone-100">Bûches de 100 cm</td>
+                  <td className="p-3 font-semibold text-stone-100">Troncos de 100 cm</td>
                   <td className="p-3 font-mono">1,00</td>
                   <td className="p-3 font-bold text-amber-400">1,00 m³</td>
                   <td className="p-3">3,00 m³</td>
                 </tr>
                 <tr className="bg-stone-950/40">
-                  <td className="p-3 font-semibold text-stone-100">Bûches de 50 cm</td>
+                  <td className="p-3 font-semibold text-stone-100">Troncos de 50 cm</td>
                   <td className="p-3 font-mono">0,80</td>
                   <td className="p-3 font-bold text-amber-400">0,80 m³</td>
                   <td className="p-3">2,40 m³</td>
                 </tr>
                 <tr className="bg-stone-950/40">
-                  <td className="p-3 font-semibold text-stone-100">Bûches de 33 cm</td>
+                  <td className="p-3 font-semibold text-stone-100">Troncos de 33 cm</td>
                   <td className="p-3 font-mono">0,70</td>
                   <td className="p-3 font-bold text-amber-400">0,70 m³</td>
                   <td className="p-3 font-bold text-emerald-400">2,10 m³</td>
                 </tr>
                 <tr className="bg-stone-950/40">
-                  <td className="p-3 font-semibold text-stone-100">Bûches de 25 cm</td>
+                  <td className="p-3 font-semibold text-stone-100">Troncos de 25 cm</td>
                   <td className="p-3 font-mono">0,60</td>
                   <td className="p-3 font-bold text-amber-400">0,60 m³</td>
                   <td className="p-3">1,80 m³</td>
@@ -170,33 +170,33 @@ export default function WoodGuidePage() {
             </div>
             <div>
               <h2 className="text-xl font-bold text-stone-100">
-                3. Les 3 tests pour vérifier qu'un bois est sec (&lt; 20% H1)
+                3. Las 3 pruebas para comprobar que la leña está seca (&lt; 20% H1)
               </h2>
               <p className="text-xs text-stone-400">
-                Ne brûlez jamais de bois vert : vous perdriez 50% de calories et détérioreriez votre appareil
+                Nunca quemes madera verde: perderías el 50% de las calorías y dañarías tu equipo
               </p>
             </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
-              <div className="font-bold text-amber-400 text-sm">Le Test Visuel</div>
+              <div className="font-bold text-amber-400 text-sm">La Prueba Visual</div>
               <p className="text-stone-400 leading-relaxed">
-                Un bois sec présente des fentes d'éclatement radiales bien nettes sur les tranches coupées. L'écorce se détache facilement sous la pression des doigts.
+                Una madera seca presenta grietas radiales bien definidas en los extremos cortados. La corteza se desprende con facilidad al presionar con los dedos.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
-              <div className="font-bold text-amber-400 text-sm">Le Test Acoustique</div>
+              <div className="font-bold text-amber-400 text-sm">La Prueba Acústica</div>
               <p className="text-stone-400 leading-relaxed">
-                Frappez deux bûches l'une contre l'autre. Si le son produit est sec et cristallin, le bois est prêt. Un son mat et sourd indique la présence d'eau interne.
+                Golpea dos troncos entre sí. Si el sonido es seco y cristalino, la leña está lista. Un sonido apagado y sordo indica presencia de agua interna.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
-              <div className="font-bold text-amber-400 text-sm">L'Humidimètre à Pointes</div>
+              <div className="font-bold text-amber-400 text-sm">El Higrómetro de Puntas</div>
               <p className="text-stone-400 leading-relaxed">
-                C'est le test officiel. Fendez une bûche en deux et plantez les deux broches au cœur de la tranche fraîche. Le taux doit impérativement afficher moins de 20%.
+                Es la prueba oficial. Parte un tronco por la mitad y clava las dos puntas en el centro del corte reciente. El porcentaje debe marcar obligatoriamente menos del 20%.
               </p>
             </div>
           </div>
@@ -210,10 +210,10 @@ export default function WoodGuidePage() {
             </div>
             <div>
               <h2 className="text-xl font-bold text-stone-100">
-                4. Guide comparatif des essences de feuillus durs
+                4. Guía comparativa de especies de frondosas duras
               </h2>
               <p className="text-xs text-stone-400">
-                Chêne, Charme, Hêtre et Frêne : le quatuor royal des scieries françaises
+                Roble, Carpe, Haya y Fresno: el cuarteto rey de nuestros aserraderos
               </p>
             </div>
           </div>
@@ -221,41 +221,41 @@ export default function WoodGuidePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-stone-300">
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
               <div className="flex items-center justify-between">
-                <h3 className="font-bold text-stone-100 text-sm">Le Chêne (Quercus)</h3>
-                <span className="text-amber-400 font-bold text-[11px]">Braise Très Durable</span>
+                <h3 className="font-bold text-stone-100 text-sm">El Roble (Quercus)</h3>
+                <span className="text-amber-400 font-bold text-[11px]">Brasa Muy Duradera</span>
               </div>
               <p className="text-stone-400 leading-relaxed">
-                Le roi des forêts. Bois très lourd, à combustion lente et régulière. Ses braises intenses maintiennent la chaleur pendant des heures. Parfait pour les inserts et les nuits d'hiver.
+                El rey de los bosques. Madera muy pesada, de combustión lenta y regular. Sus brasas intensas mantienen el calor durante horas. Perfecta para inserts y noches de invierno.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
               <div className="flex items-center justify-between">
-                <h3 className="font-bold text-stone-100 text-sm">Le Charme (Carpinus)</h3>
-                <span className="text-amber-400 font-bold text-[11px]">Rendement Maximal</span>
+                <h3 className="font-bold text-stone-100 text-sm">El Carpe (Carpinus)</h3>
+                <span className="text-amber-400 font-bold text-[11px]">Máximo Rendimiento</span>
               </div>
               <p className="text-stone-400 leading-relaxed">
-                Le bois de chauffe au pouvoir calorifique le plus élevé de nos régions. Il donne une flamme vive, claire et très chaude, sans jamais projeter d'étincelles.
+                La leña con mayor poder calorífico de nuestras regiones. Produce una llama viva, clara y muy cálida, sin proyectar chispas.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
               <div className="flex items-center justify-between">
-                <h3 className="font-bold text-stone-100 text-sm">Le Hêtre (Fagus)</h3>
-                <span className="text-amber-400 font-bold text-[11px]">Flamme Chaude &amp; Régulière</span>
+                <h3 className="font-bold text-stone-100 text-sm">El Haya (Fagus)</h3>
+                <span className="text-amber-400 font-bold text-[11px]">Llama Cálida y Regular</span>
               </div>
               <p className="text-stone-400 leading-relaxed">
-                S'allume facilement et brûle avec une magnifique flamme constante. Il dégage une odeur agréable très appréciée et produit peu de cendres résiduelles.
+                Se enciende con facilidad y arde con una llama magnífica y constante. Desprende un aroma agradable muy apreciado y genera pocas cenizas residuales.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-stone-900/60 border border-stone-800 space-y-2">
               <div className="flex items-center justify-between">
-                <h3 className="font-bold text-stone-100 text-sm">Le Frêne (Fraxinus)</h3>
-                <span className="text-amber-400 font-bold text-[11px]">Combustion Douce</span>
+                <h3 className="font-bold text-stone-100 text-sm">El Fresno (Fraxinus)</h3>
+                <span className="text-amber-400 font-bold text-[11px]">Combustión Suave</span>
               </div>
               <p className="text-stone-400 leading-relaxed">
-                Excellent bois fendu facile à manipuler, qui offre un démarrage rapide et un lit de braises dense sans encrasser les vitres de poêle.
+                Excelente madera partida fácil de manejar, que ofrece un arranque rápido y un lecho de brasas denso sin ensuciar el cristal de la estufa.
               </p>
             </div>
           </div>
@@ -264,17 +264,17 @@ export default function WoodGuidePage() {
         {/* CTA Vers Catalogue */}
         <div className="bg-stone-900 border border-stone-800 rounded-2xl p-6 sm:p-8 text-center space-y-4">
           <h2 className="text-xl font-bold text-stone-100">
-            Besoin de commander votre bois sec prêt à l'emploi ?
+            ¿Necesitas pedir tu leña seca lista para usar?
           </h2>
           <p className="text-xs text-stone-400 max-w-lg mx-auto leading-relaxed">
-            Toutes nos palettes de chêne, charme et hêtre sont garanties à moins de 20% d'humidité. Livraison avec chariot tout-terrain directement à votre domicile.
+            Todos nuestros palés de roble, carpe y haya están garantizados con menos del 20% de humedad. Entrega con carretilla todoterreno directamente en tu domicilio.
           </p>
           <div className="pt-2">
             <Link
               href="/catalogue"
               className="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition-all min-h-[44px]"
             >
-              <span>Accéder au catalogue de bois</span>
+              <span>Acceder al catálogo de leña</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

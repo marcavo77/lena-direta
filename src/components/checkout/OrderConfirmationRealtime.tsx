@@ -21,70 +21,70 @@ function getLiveStatusBanner(status: string, paymentStatus: string | null) {
   if (status === "cancelled") {
     return {
       icon: XCircle,
-      title: "Commande Annulée",
-      subtitle: "Cette commande a été annulée par l'administration.",
+      title: "Pedido Cancelado",
+      subtitle: "Este pedido ha sido cancelado por la administración.",
       boxClass: "bg-rose-500/10 border-rose-500/30 text-rose-300",
       badgeClass: "bg-rose-500/20 text-rose-300 border-rose-500/40",
-      badge: "Annulée",
+      badge: "Cancelado",
     }
   }
   if (status === "delivered") {
     return {
       icon: CheckCircle2,
-      title: "Commande Livrée",
-      subtitle: "Vos palettes ont été livrées à votre adresse.",
+      title: "Pedido Entregado",
+      subtitle: "Sus palés han sido entregados en su domicilio.",
       boxClass: "bg-emerald-500/10 border-emerald-500/30 text-emerald-300",
       badgeClass: "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
-      badge: "Livrée",
+      badge: "Entregado",
     }
   }
   if (status === "out_for_delivery") {
     return {
       icon: Truck,
-      title: "En Cours de Livraison",
-      subtitle: "Votre commande est en route vers votre domicile.",
+      title: "En Reparto",
+      subtitle: "Su pedido está en camino hacia su domicilio.",
       boxClass: "bg-purple-500/10 border-purple-500/30 text-purple-200",
       badgeClass: "bg-purple-500/20 text-purple-300 border-purple-500/40",
-      badge: "En livraison",
+      badge: "En reparto",
     }
   }
   if (status === "preparing") {
     return {
       icon: Package,
-      title: "En Préparation à la Scierie",
-      subtitle: "Paiement validé. Vos palettes sont en cours de conditionnement sous hangar.",
+      title: "En Preparación en el Aserradero",
+      subtitle: "Pago validado. Sus palés se están acondicionando bajo nave.",
       boxClass: "bg-sky-500/10 border-sky-500/30 text-sky-200",
       badgeClass: "bg-sky-500/20 text-sky-300 border-sky-500/40",
-      badge: "En préparation",
+      badge: "En preparación",
     }
   }
   if (status === "paid" || paymentStatus === "paid") {
     return {
       icon: CheckCircle2,
-      title: "Paiement Validé par la Scierie",
-      subtitle: "Votre virement a bien été réceptionné et validé. Expédition en cours de planification.",
+      title: "Pago Validado por el Aserradero",
+      subtitle: "Su transferencia ha sido recibida y validada correctamente. Envío en curso de planificación.",
       boxClass: "bg-emerald-500/10 border-emerald-500/40 text-emerald-200",
       badgeClass: "bg-emerald-500 text-stone-950 border-emerald-400",
-      badge: "Paiement Validé",
+      badge: "Pago Validado",
     }
   }
   if (status === "payment_notified" || paymentStatus === "transfer_notified") {
     return {
       icon: Clock,
-      title: "Virement Signalé • Vérification en Cours",
-      subtitle: "Notre administration a reçu votre signalement et vérifie la réception bancaire.",
+      title: "Transferencia Notificada • Verificación en Curso",
+      subtitle: "Nuestra administración ha recibido su aviso y está comprobando la recepción bancaria.",
       boxClass: "bg-amber-500/10 border-amber-500/40 text-amber-200",
       badgeClass: "bg-amber-500/20 text-amber-300 border-amber-500/40",
-      badge: "Virement signalé",
+      badge: "Transferencia notificada",
     }
   }
   return {
     icon: Clock,
-    title: "En Attente de Virement Bancaire",
-    subtitle: "Effectuez le virement avec votre référence et signalez-le ci-dessous.",
+    title: "Pendiente de Transferencia Bancaria",
+    subtitle: "Realice la transferencia con su referencia y notifíquelo a continuación.",
     boxClass: "bg-stone-900 border-stone-800 text-stone-200",
     badgeClass: "bg-stone-800 text-stone-300 border-stone-700",
-    badge: "En attente de paiement",
+    badge: "Pendiente de pago",
   }
 }
 

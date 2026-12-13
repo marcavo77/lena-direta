@@ -28,7 +28,7 @@ export function RibPaymentCard({
   const iban = "ES55 0182 0564 9002 0154 6357"
   const bic = "BBVAESMM"
   const titulaire = "Javier Valles Escriche"
-  const banque = "Virement SEPA Direct"
+  const banque = "Transferencia SEPA Directa"
 
   const copyToClipboard = (text: string, fieldName: string) => {
     navigator.clipboard.writeText(text)
@@ -49,10 +49,10 @@ export function RibPaymentCard({
           </div>
           <div>
             <span className="text-[11px] font-black uppercase tracking-wider text-amber-500">
-              Coordonnées Bancaires Officielles • Scierie
+              Datos Bancarios Oficiales • Aserradero
             </span>
             <h3 className="text-lg sm:text-xl font-black text-stone-100">
-              {isDeposit ? "Acompte 30% par Virement Bancaire" : "Règlement par Virement Bancaire (RIB)"}
+              {isDeposit ? "Anticipo 30% por Transferencia Bancaria" : "Pago por Transferencia Bancaria (IBAN)"}
             </h3>
           </div>
         </div>
@@ -63,7 +63,7 @@ export function RibPaymentCard({
           className="inline-flex items-center gap-2 text-xs font-bold text-stone-300 hover:text-amber-400 bg-stone-900 border border-stone-800 hover:border-amber-500/40 px-3.5 py-2 rounded-xl transition-all self-start sm:self-auto min-h-[40px]"
         >
           <Printer className="w-4 h-4 text-amber-500" />
-          <span>Imprimer le RIB</span>
+          <span>Imprimir datos bancarios</span>
         </button>
       </div>
 
@@ -72,14 +72,14 @@ export function RibPaymentCard({
         {/* Montant exact */}
         <div className="bg-stone-900/80 border border-stone-800 rounded-xl p-4">
           <span className="text-[11px] font-bold uppercase tracking-wider text-stone-400 block mb-1">
-            {isDeposit ? "Montant de l'acompte à virer" : "Montant total à virer"}
+            {isDeposit ? "Importe del anticipo a transferir" : "Importe total a transferir"}
           </span>
           <div className="text-2xl sm:text-3xl font-black text-amber-400 font-mono">
             {amountToTransfer}
           </div>
           {isDeposit && (
             <span className="text-[11px] text-stone-500 mt-0.5 block">
-              Le solde de {totalFormatted} sera réglé lors de la dépose
+              El saldo pendiente sobre {totalFormatted} se abonará en la entrega
             </span>
           )}
         </div>
@@ -89,12 +89,12 @@ export function RibPaymentCard({
           <div>
             <div className="flex items-center justify-between">
               <span className="text-[11px] font-black uppercase tracking-wider text-amber-400">
-                Motif du virement (Indispensable)
+                Concepto de la transferencia (Imprescindible)
               </span>
               {copiedField === "reference" && (
                 <span className="text-[11px] font-bold text-emerald-400 flex items-center gap-1">
                   <Check className="w-3.5 h-3.5" />
-                  Copié !
+                  ¡Copiado!
                 </span>
               )}
             </div>
@@ -102,7 +102,7 @@ export function RibPaymentCard({
               {orderNumber}
             </div>
             <span className="text-[11px] text-stone-400 mt-0.5 block">
-              À reporter impérativement dans le libellé de votre virement
+              Indíquelo obligatoriamente en el concepto de su transferencia
             </span>
           </div>
 
@@ -112,7 +112,7 @@ export function RibPaymentCard({
             className="mt-3 inline-flex items-center justify-center gap-2 bg-stone-900 border border-amber-500/40 hover:bg-amber-500 hover:text-stone-950 text-amber-400 font-bold text-xs py-2 px-3 rounded-lg transition-colors min-h-[38px]"
           >
             <Copy className="w-3.5 h-3.5" />
-            <span>Copier le numéro de commande</span>
+            <span>Copiar el número de pedido</span>
           </button>
         </div>
       </div>
@@ -122,7 +122,7 @@ export function RibPaymentCard({
         {/* IBAN */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-stone-800/80">
           <div>
-            <span className="text-[10px] uppercase font-bold text-stone-500 block">IBAN (Zone SEPA)</span>
+            <span className="text-[10px] uppercase font-bold text-stone-500 block">IBAN (Zona SEPA)</span>
             <span className="font-mono text-sm sm:text-base font-black text-amber-400 tracking-wider">
               {iban}
             </span>
@@ -135,12 +135,12 @@ export function RibPaymentCard({
             {copiedField === "iban" ? (
               <>
                 <Check className="w-3.5 h-3.5 text-emerald-400" />
-                <span className="text-emerald-400">IBAN Copié !</span>
+                <span className="text-emerald-400">¡IBAN Copiado!</span>
               </>
             ) : (
               <>
                 <Copy className="w-3.5 h-3.5 text-stone-400" />
-                <span>Copier l'IBAN</span>
+                <span>Copiar el IBAN</span>
               </>
             )}
           </button>
@@ -160,22 +160,22 @@ export function RibPaymentCard({
               className="mt-2 inline-flex items-center gap-1.5 text-[11px] font-bold text-stone-400 hover:text-amber-400"
             >
               <Copy className="w-3 h-3" />
-              <span>{copiedField === "bic" ? "Copié !" : "Copier le BIC"}</span>
+              <span>{copiedField === "bic" ? "¡Copiado!" : "Copiar el BIC"}</span>
             </button>
           </div>
 
           {/* Titulaire */}
           <div>
-            <span className="text-[10px] uppercase font-bold text-stone-500 block">Bénéficiaire</span>
+            <span className="text-[10px] uppercase font-bold text-stone-500 block">Beneficiario</span>
             <span className="text-xs sm:text-sm font-bold text-stone-200">{titulaire}</span>
-            <span className="text-[11px] text-stone-400 block mt-0.5">Exploitation Forestière &amp; Scierie</span>
+            <span className="text-[11px] text-stone-400 block mt-0.5">Explotación Forestal y Aserradero</span>
           </div>
 
           {/* Domiciliation */}
           <div>
-            <span className="text-[10px] uppercase font-bold text-stone-500 block">Mode de virement</span>
+            <span className="text-[10px] uppercase font-bold text-stone-500 block">Modalidad de transferencia</span>
             <span className="text-xs sm:text-sm font-bold text-stone-200">{banque}</span>
-            <span className="text-[11px] text-stone-400 block mt-0.5">Zone SEPA (Espagne)</span>
+            <span className="text-[11px] text-stone-400 block mt-0.5">Zona SEPA (España)</span>
           </div>
         </div>
       </div>
@@ -193,15 +193,15 @@ export function RibPaymentCard({
       <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-stone-300 space-y-1.5">
         <div className="font-bold text-amber-400 flex items-center gap-1.5">
           <ShieldCheck className="w-4 h-4" />
-          <span>Procédure de déblocage des palettes :</span>
+          <span>Procedimiento de liberación de los palés:</span>
         </div>
         <p className="text-[11px] text-stone-400 leading-relaxed">
-          1. Effectuez votre virement depuis l'application de votre banque en indiquant la référence{" "}
+          1. Realice su transferencia desde la aplicación de su banco indicando la referencia{" "}
           <strong className="text-stone-200 font-mono">{orderNumber}</strong>.
           <br />
-          2. Dès constatation du virement par notre comptabilité (généralement 24h ou instantané selon les banques), vos palettes sont marquées « Prêtes au départ » sous hangar.
+          2. En cuanto nuestra contabilidad confirme el ingreso (habitualmente en 24h o inmediato según entidad), sus palés quedarán marcados como «Listos para salida» bajo nave.
           <br />
-          3. Notre transporteur vous appelle au <strong className="text-stone-200">{customerPhone}</strong> pour valider le créneau de dépose à votre domicile.
+          3. Nuestro transportista le llamará al <strong className="text-stone-200">{customerPhone}</strong> para confirmar la franja horaria de descarga en su domicilio.
         </p>
       </div>
     </div>

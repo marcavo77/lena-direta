@@ -105,10 +105,10 @@ export function Header() {
               >
                 <Warehouse className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
                 <span className="hidden sm:inline">
-                  {fulfillmentMethod === "drive" ? "Dépôt Drive Sélectionné" : "Choisir mon entrepôt"}
+                  {fulfillmentMethod === "drive" ? "Almacén Drive Seleccionado" : "Elegir mi almacén"}
                 </span>
                 <span className="sm:hidden inline">
-                  {fulfillmentMethod === "drive" ? "Drive Choisi" : "Mon entrepôt"}
+                  {fulfillmentMethod === "drive" ? "Drive Elegido" : "Mi almacén"}
                 </span>
               </button>
 
@@ -127,8 +127,8 @@ export function Header() {
                   <Star className="w-3 h-3 fill-amber-400" />
                   <Star className="w-3 h-3 fill-amber-400" />
                 </span>
-                <span className="font-bold text-stone-200">Avis Vérifiés</span>
-                <span className="text-stone-400">4.8 sur 5 (1 420 avis)</span>
+                <span className="font-bold text-stone-200">Opiniones Verificadas</span>
+                <span className="text-stone-400">4.8 de 5 (1.420 opiniones)</span>
               </div>
             </div>
 
@@ -137,10 +137,10 @@ export function Header() {
               <Link
                 href="/contact"
                 className="hidden md:flex items-center gap-1.5 text-stone-300 hover:text-amber-400 font-bold transition-colors"
-                title="Page de Contact & Assistance"
+                title="Página de Contacto y Asistencia"
               >
                 <Mail className="w-3.5 h-3.5 text-amber-500" />
-                <span>Contact &amp; Assistance</span>
+                <span>Contacto y Asistencia</span>
               </Link>
 
               <a
@@ -148,7 +148,7 @@ export function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hidden sm:flex items-center gap-1.5 text-stone-300 hover:text-emerald-400 font-bold transition-colors"
-                title="Discuter sur WhatsApp"
+                title="Chatear por WhatsApp"
               >
                 <WhatsAppIcon className="w-3.5 h-3.5 text-emerald-500" />
                 <span>+34 633 52 23 45</span>
@@ -177,7 +177,7 @@ export function Header() {
                       setUserMenuOpen((prev) => !prev)
                     }}
                     aria-expanded={userMenuOpen}
-                    aria-label="Menu compte utilisateur"
+                    aria-label="Menú de cuenta de usuario"
                     className="flex items-center gap-1.5 text-stone-200 hover:text-amber-400 text-xs font-bold transition-colors py-1 px-1.5 rounded-lg active:bg-stone-800/40 select-none cursor-pointer"
                   >
                     <User className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
@@ -194,7 +194,7 @@ export function Header() {
                       <div className="bg-[#1c1917] border border-stone-800 rounded-xl p-2 w-52 sm:w-56 shadow-2xl space-y-1 text-xs">
                         <div className="px-3 py-2 text-[11px] text-stone-400 border-b border-stone-800 truncate">
                           <span className="block text-[9px] text-stone-500 uppercase tracking-wider font-extrabold">
-                            {user.email === "admin@lena-directa.company" ? "Administrateur Scierie" : "Compte Client"}
+                            {user.email === "admin@lena-directa.company" ? "Administrador Aserradero" : "Cuenta de Cliente"}
                           </span>
                           <span className="font-semibold text-stone-200 truncate block mt-0.5">
                             {user.email}
@@ -211,7 +211,7 @@ export function Header() {
                             >
                               <span className="flex items-center gap-1.5">
                                 <Flame className="w-3.5 h-3.5 text-amber-400" />
-                                <span>Administration Scierie</span>
+                                <span>Administración Aserradero</span>
                               </span>
                               <span className="text-[10px] bg-amber-500 text-stone-950 px-1.5 py-0.2 rounded font-black">Admin</span>
                             </Link>
@@ -222,7 +222,7 @@ export function Header() {
                               onClick={() => setUserMenuOpen(false)}
                               className="flex items-center justify-between px-3 py-2 text-stone-200 hover:bg-stone-800 rounded-lg font-medium hover:text-amber-400 transition-colors"
                             >
-                              <span>Commandes &amp; Virements</span>
+                              <span>Pedidos y Transferencias</span>
                               <span className="text-amber-400 text-[11px]">→</span>
                             </Link>
 
@@ -232,7 +232,7 @@ export function Header() {
                               onClick={() => setUserMenuOpen(false)}
                               className="flex items-center justify-between px-3 py-2 text-stone-200 hover:bg-stone-800 rounded-lg font-medium hover:text-amber-400 transition-colors"
                             >
-                              <span>Clients Inscrits</span>
+                              <span>Clientes Registrados</span>
                               <span className="text-amber-400 text-[11px]">→</span>
                             </Link>
 
@@ -242,7 +242,7 @@ export function Header() {
                               onClick={() => setUserMenuOpen(false)}
                               className="flex items-center justify-between px-3 py-2 text-stone-200 hover:bg-stone-800 rounded-lg font-medium hover:text-amber-400 transition-colors"
                             >
-                              <span>Messages Contact</span>
+                              <span>Mensajes de Contacto</span>
                               <span className="text-amber-400 text-[11px]">→</span>
                             </Link>
                           </>
@@ -254,7 +254,7 @@ export function Header() {
                               onClick={() => setUserMenuOpen(false)}
                               className="flex items-center justify-between px-3 py-2.5 text-stone-200 hover:bg-stone-800 rounded-lg font-bold hover:text-amber-400 transition-colors"
                             >
-                              <span>Mon Tableau de Bord</span>
+                              <span>Mi Panel de Control</span>
                               <span className="text-amber-400 text-[11px]">→</span>
                             </Link>
                             <Link
@@ -263,7 +263,7 @@ export function Header() {
                               onClick={() => setUserMenuOpen(false)}
                               className="flex items-center justify-between px-3 py-2.5 text-stone-300 hover:bg-stone-800 rounded-lg transition-colors"
                             >
-                              <span>Mon Panier</span>
+                              <span>Mi Carrito</span>
                             </Link>
                           </>
                         )}
@@ -277,7 +277,7 @@ export function Header() {
                             className="w-full text-left flex items-center gap-2 px-3 py-2 text-rose-400 hover:bg-stone-800 rounded-lg transition-colors font-medium"
                           >
                             <LogOut className="w-3.5 h-3.5" />
-                            <span>Se déconnecter</span>
+                            <span>Cerrar sesión</span>
                           </button>
                         </div>
                       </div>
@@ -291,7 +291,7 @@ export function Header() {
                   className="flex items-center gap-1.5 text-stone-200 hover:text-amber-400 text-xs font-bold transition-colors py-1 px-2.5 rounded-lg border border-stone-800 hover:border-amber-500/40"
                 >
                   <User className="w-3.5 h-3.5 text-amber-500" />
-                  <span>Se connecter</span>
+                  <span>Iniciar sesión</span>
                 </Link>
               )}
             </div>
@@ -311,7 +311,7 @@ export function Header() {
                 <span className="text-amber-500">Directa</span>
               </span>
               <span className="block text-[10px] text-stone-500 dark:text-stone-400 uppercase tracking-widest font-bold">
-                Exploitation &amp; Scierie
+                Explotación y Aserradero
               </span>
             </div>
           </Link>
@@ -327,7 +327,7 @@ export function Header() {
               prefetch={true}
               className="hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
             >
-              Boutique
+              Tienda
             </Link>
 
             {/* BOIS COMPRESSÉ ▾ */}
@@ -341,7 +341,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Bois Compressé</span>
+                <span>Leña Comprimida</span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -353,24 +353,24 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Bûches densifiées de jour</div>
-                      <div className="text-[11px] text-stone-400">Chaleur vive immédiate</div>
+                      <div className="font-bold text-stone-100">Briquetas densificadas de día</div>
+                      <div className="text-[11px] text-stone-400">Calor vivo inmediato</div>
                     </Link>
                     <Link
                       href="/bois-compresse"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Bûches de nuit longue durée</div>
-                      <div className="text-[11px] text-stone-400">Braise continue jusqu&apos;à 8 heures</div>
+                      <div className="font-bold text-stone-100">Briquetas de noche larga duración</div>
+                      <div className="text-[11px] text-stone-400">Brasa continua hasta 8 horas</div>
                     </Link>
                     <Link
                       href="/bois-compresse"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Pavés compressés 100% chêne</div>
-                      <div className="text-[11px] text-stone-400">Rendement thermique scierie</div>
+                      <div className="font-bold text-stone-100">Bloques comprimidos 100% roble</div>
+                      <div className="text-[11px] text-stone-400">Rendimiento térmico de aserradero</div>
                     </Link>
                   </div>
                 </div>
@@ -388,7 +388,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Bois de Chauffage</span>
+                <span>Leña</span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -400,24 +400,24 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Bûches en 33 cm</div>
-                      <div className="text-[11px] text-stone-400">Palettes de 2 à 4 stères rangés</div>
+                      <div className="font-bold text-stone-100">Troncos de 33 cm</div>
+                      <div className="text-[11px] text-stone-400">Palés de 2 a 4 estéreos apilados</div>
                     </Link>
                     <Link
                       href="/bois-de-chauffage"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Bûches en 50 cm</div>
-                      <div className="text-[11px] text-stone-400">Pour inserts et foyers ouverts</div>
+                      <div className="font-bold text-stone-100">Troncos de 50 cm</div>
+                      <div className="text-[11px] text-stone-400">Para insertables y chimeneas abiertas</div>
                     </Link>
                     <Link
                       href="/bois-de-chauffage"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Bois H1 séché sous abri</div>
-                      <div className="text-[11px] text-stone-400">&lt; 20% humidité garantie scierie</div>
+                      <div className="font-bold text-stone-100">Leña H1 secada bajo cobertizo</div>
+                      <div className="text-[11px] text-stone-400">&lt; 20% humedad garantizada de aserradero</div>
                     </Link>
                   </div>
                 </div>
@@ -435,7 +435,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Granulés<span className="hidden 2xl:inline"> de Bois</span></span>
+                <span>Pellets<span className="hidden 2xl:inline"> de Madera</span></span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -447,24 +447,24 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Palette 66 sacs de 15 kg</div>
-                      <div className="text-[11px] text-stone-400">Certifié Din+ / EnPlus A1 (990 kg)</div>
+                      <div className="font-bold text-stone-100">Palé 66 sacos de 15 kg</div>
+                      <div className="text-[11px] text-stone-400">Certificado Din+ / EnPlus A1 (990 kg)</div>
                     </Link>
                     <Link
                       href="/granules-de-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">100% Résineux haute performance</div>
-                      <div className="text-[11px] text-stone-400">Faible taux de cendres (&lt; 0.5%)</div>
+                      <div className="font-bold text-stone-100">100% Coníferas alto rendimiento</div>
+                      <div className="text-[11px] text-stone-400">Baja tasa de cenizas (&lt; 0.5%)</div>
                     </Link>
                     <Link
                       href="/granules-de-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Livraison en vrac souffleur</div>
-                      <div className="text-[11px] text-stone-400">Pour silos de chaudière</div>
+                      <div className="font-bold text-stone-100">Entrega a granel con camión cisterna</div>
+                      <div className="text-[11px] text-stone-400">Para silos de caldera</div>
                     </Link>
                   </div>
                 </div>
@@ -482,7 +482,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Charbon<span className="hidden 2xl:inline"> de Bois</span></span>
+                <span>Carbón<span className="hidden 2xl:inline"> Vegetal</span></span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -494,32 +494,32 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Charbon Hexagonal Resto 10 kg</div>
-                      <div className="text-[11px] text-stone-400">Trou central effet cheminée, 5h+ braises</div>
+                      <div className="font-bold text-stone-100">Carbón Hexagonal Hostelería 10 kg</div>
+                      <div className="text-[11px] text-stone-400">Orificio central efecto chimenea, 5h+ de brasa</div>
                     </Link>
                     <Link
                       href="/charbon-de-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Pack Duo 20 kg (Éco)</div>
-                      <div className="text-[11px] text-stone-400">Zéro fumée ni projections pour Kamado</div>
+                      <div className="font-bold text-stone-100">Pack Dúo 20 kg (Ahorro)</div>
+                      <div className="text-[11px] text-stone-400">Cero humo ni chispas para Kamado</div>
                     </Link>
                     <Link
                       href="/charbon-de-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Palette Pro 1 Tonne / Demi-palette</div>
-                      <div className="text-[11px] text-stone-400">Tarif grossiste direct pour restaurateurs</div>
+                      <div className="font-bold text-stone-100">Palé Pro 1 Tonelada / Medio palé</div>
+                      <div className="text-[11px] text-stone-400">Tarifa mayorista directa para restaurantes</div>
                     </Link>
                     <Link
                       href="/charbon-de-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Charbon Artisanal Français 50L</div>
-                      <div className="text-[11px] text-stone-400">Gros morceaux de chêne et charme épurés</div>
+                      <div className="font-bold text-stone-100">Carbón Artesanal 50L</div>
+                      <div className="text-[11px] text-stone-400">Trozos gruesos de roble y carpe seleccionados</div>
                     </Link>
                   </div>
                 </div>
@@ -537,7 +537,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Poêles<span className="hidden 2xl:inline"> à Bois</span></span>
+                <span>Estufas<span className="hidden 2xl:inline"> de Leña</span></span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -549,32 +549,32 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Poêle avec Four de Cuisson 9 kW</div>
-                      <div className="text-[11px] text-stone-400">Chauffage + Four vitré supérieur (1 290 €)</div>
+                      <div className="font-bold text-stone-100">Estufa con Horno de Cocción 9 kW</div>
+                      <div className="text-[11px] text-stone-400">Calefacción + Horno acristalado superior (1.290 €)</div>
                     </Link>
                     <Link
                       href="/poeles-a-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Cuisinière Grand Four 11 kW</div>
-                      <div className="text-[11px] text-stone-400">Bûches 50 cm &amp; four inox panoramique</div>
+                      <div className="font-bold text-stone-100">Cocina de Leña Gran Horno 11 kW</div>
+                      <div className="text-[11px] text-stone-400">Troncos 50 cm y horno inox panorámico</div>
                     </Link>
                     <Link
                       href="/poeles-a-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Poêle Scandinave Fonte 7 kW</div>
-                      <div className="text-[11px] text-stone-400">Rendement 82% &amp; forte inertie thermique</div>
+                      <div className="font-bold text-stone-100">Estufa Escandinava Fundición 7 kW</div>
+                      <div className="text-[11px] text-stone-400">Rendimiento 82% y gran inercia térmica</div>
                     </Link>
                     <Link
                       href="/poeles-a-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Poêle à Granulés Connecté WiFi 9 kW</div>
-                      <div className="text-[11px] text-stone-400">Programmable smartphone &amp; silence 24h</div>
+                      <div className="font-bold text-stone-100">Estufa de Pellets Conectada WiFi 9 kW</div>
+                      <div className="text-[11px] text-stone-400">Programable desde el móvil y silenciosa 24h</div>
                     </Link>
                   </div>
                 </div>
@@ -592,7 +592,7 @@ export function Header() {
                 prefetch={true}
                 className="flex items-center gap-1 hover:text-amber-400 transition-colors py-2 whitespace-nowrap"
               >
-                <span>Infos<span className="hidden xl:inline"> Pratiques</span></span>
+                <span>Info<span className="hidden xl:inline"> Práctica</span></span>
                 <ChevronDown className="w-3.5 h-3.5 text-stone-400 shrink-0" />
               </Link>
 
@@ -604,32 +604,32 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Centre d&apos;aide &amp; FAQ</div>
-                      <div className="text-[11px] text-stone-400">Livraison, accès et virement bancaire</div>
+                      <div className="font-bold text-stone-100">Centro de ayuda y FAQ</div>
+                      <div className="text-[11px] text-stone-400">Entrega, acceso y transferencia bancaria</div>
                     </Link>
                     <Link
                       href="/#simulateur"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Calculateur de stères</div>
-                      <div className="text-[11px] text-stone-400">Estimez votre consommation selon surface</div>
+                      <div className="font-bold text-stone-100">Calculadora de estéreos</div>
+                      <div className="text-[11px] text-stone-400">Estima tu consumo según la superficie</div>
                     </Link>
                     <Link
                       href="/livraison-et-acces"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Livraison &amp; Accès camion 19T</div>
-                      <div className="text-[11px] text-stone-400">Gabarit et chariot tout-terrain</div>
+                      <div className="font-bold text-stone-100">Entrega y Acceso camión 19T</div>
+                      <div className="text-[11px] text-stone-400">Dimensiones y carretilla todoterreno</div>
                     </Link>
                     <Link
                       href="/guide-du-bois"
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">Guide d&apos;allumage Top-Down</div>
-                      <div className="text-[11px] text-stone-400">Méthode inversée sans fumée</div>
+                      <div className="font-bold text-stone-100">Guía de encendido Top-Down</div>
+                      <div className="text-[11px] text-stone-400">Método invertido sin humo</div>
                     </Link>
                   </div>
                 </div>
@@ -663,8 +663,8 @@ export function Header() {
                       onClick={() => setActiveDropdown(null)}
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
-                      <div className="font-bold text-stone-100">L&apos;Exploitation &amp; Scierie</div>
-                      <div className="text-[11px] text-stone-400">Notre histoire et valeurs terroir</div>
+                      <div className="font-bold text-stone-100">Explotación y Aserradero</div>
+                      <div className="text-[11px] text-stone-400">Nuestra historia y valores</div>
                     </Link>
                     <Link
                       href="/nos-depots"
@@ -672,12 +672,12 @@ export function Header() {
                       className="block p-2.5 rounded-lg hover:bg-stone-800 hover:text-amber-400"
                     >
                       <div className="font-bold text-stone-100 flex items-center justify-between">
-                        <span>Nos 4 Dépôts Drive</span>
+                        <span>Nuestros 4 Almacenes Drive</span>
                         <span className="text-[10px] bg-amber-500 text-stone-950 font-bold px-1.5 py-0.2 rounded">
                           -40€
                         </span>
                       </div>
-                      <div className="text-[11px] text-stone-400">Nangis, Melun, Meaux, Évry</div>
+                      <div className="text-[11px] text-stone-400">Vilanova, Melun, Meaux, Évry</div>
                     </Link>
                     <Link
                       href="/contact"
@@ -686,9 +686,9 @@ export function Header() {
                     >
                       <div className="font-bold text-stone-100 flex items-center gap-1.5">
                         <Mail className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                        <span>Contact &amp; Assistance</span>
+                        <span>Contacto y Asistencia</span>
                       </div>
-                      <div className="text-[11px] text-stone-400">Envoyer un email ou faire une demande</div>
+                      <div className="text-[11px] text-stone-400">Enviar un email o hacer una consulta</div>
                     </Link>
                   </div>
                 </div>

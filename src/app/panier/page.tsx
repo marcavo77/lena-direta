@@ -55,7 +55,7 @@ export default function CartPage() {
   const [promoInput, setPromoInput] = useState(promoCode || "")
   const [promoError, setPromoError] = useState<string | null>(null)
   const [promoSuccess, setPromoSuccess] = useState<string | null>(
-    promoCode ? `Code ${promoCode} appliqué (-${formatPrice(promoDiscountCents)})` : null
+    promoCode ? `Código ${promoCode} aplicado (-${formatPrice(promoDiscountCents)})` : null
   )
 
   const itemCount = getItemCount()
@@ -68,10 +68,10 @@ export default function CartPage() {
   // Calcul du palier de volume pour la barre de progression
   const nextVolumeTier =
     itemCount === 1
-      ? { needed: 1, nextDiscount: 2500, label: "Ajoutez 1 palette pour économiser 25 €" }
+      ? { needed: 1, nextDiscount: 2500, label: "Añada 1 palé para ahorrar 25 €" }
       : itemCount === 2
-      ? { needed: 1, nextDiscount: 6000, label: "Ajoutez 1 palette supplémentaire pour passer à 60 € de remise !" }
-      : { needed: 0, nextDiscount: 6000, label: "Remise volume maximale atteinte (-60 €)" }
+      ? { needed: 1, nextDiscount: 6000, label: "¡Añada 1 palé más para alcanzar los 60 € de descuento!" }
+      : { needed: 0, nextDiscount: 6000, label: "Descuento máximo por volumen alcanzado (-60 €)" }
 
   const handlePostalCodeCheck = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -95,16 +95,16 @@ export default function CartPage() {
         })
         setPcMessage(
           fee === 0
-            ? `Livraison GRATUITE (Franco atteint) pour le département ${res.department} !`
-            : `Frais de livraison calculés : ${formatPrice(fee)} pour le département ${res.department}.`
+            ? `¡Envío GRATUITO (porte franco alcanzado) para ${res.department}!`
+            : `Gastos de envío calculados: ${formatPrice(fee)} para ${res.department}.`
         )
       } else {
         setPcMessage(
-          res.message || "Zone hors couverture directe. Contactez notre service logistique sur WhatsApp au +34 633 52 23 45."
+          res.message || "Zona fuera de cobertura directa. Contacte con nuestro servicio logístico por WhatsApp en el +34 633 52 23 45."
         )
       }
     } catch {
-      setPcMessage("Erreur lors de la vérification. Réessayez.")
+      setPcMessage("Error al realizar la comprobación. Inténtelo de nuevo.")
     } finally {
       setPcLoading(false)
     }
@@ -119,9 +119,9 @@ export default function CartPage() {
 
     const success = setPromoCode(promoInput.trim(), 1500)
     if (success) {
-      setPromoSuccess(`Code ${promoInput.trim().toUpperCase()} activé : -15,00 € offerts !`)
+      setPromoSuccess(`Código ${promoInput.trim().toUpperCase()} activado: ¡-15,00 € de descuento!`)
     } else {
-      setPromoError("Code invalide ou expiré. Essayez 'LENA15' ou 'BIENVENUE'.")
+      setPromoError("Código no válido o caducado. Pruebe con 'LENA15' o 'BIENVENUE'.")
     }
   }
 
@@ -140,11 +140,11 @@ export default function CartPage() {
             <ShieldCheck className="w-8 h-8" />
           </div>
           <h1 className="text-2xl sm:text-3xl font-black text-stone-100">
-            Espace Administrateur Scierie
+            Área de Administración del Aserradero
           </h1>
           <p className="text-sm text-stone-400 leading-relaxed">
-            Le panier d'achat et le passage de commandes sont strictement réservés aux comptes clients.
-            En tant qu'administrateur, vos prérogatives se situent dans la gestion des produits, la supervision des clients et le traitement des commandes.
+            El carrito de compra y la realización de pedidos están reservados exclusivamente a cuentas de clientes.
+            Como administrador, sus funciones se encuentran en la gestión de productos, la supervisión de clientes y el tratamiento de pedidos.
           </p>
           <div className="pt-3">
             <Link
@@ -152,7 +152,7 @@ export default function CartPage() {
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs px-6 py-3.5 rounded-xl uppercase tracking-wider transition-all shadow-md min-h-[44px]"
             >
               <ShieldCheck className="w-4 h-4" />
-              <span>Accéder au Tableau de Bord Administrateur</span>
+              <span>Acceder al Panel de Administración</span>
             </Link>
           </div>
         </div>
@@ -167,25 +167,25 @@ export default function CartPage() {
         <div className="mb-8">
           <nav className="flex items-center gap-2 text-xs text-stone-400 mb-3 font-medium">
             <Link href="/" className="hover:text-amber-400 transition-colors">
-              Accueil
+              Inicio
             </Link>
             <span>/</span>
             <Link href="/catalogue" className="hover:text-amber-400 transition-colors">
-              Catalogue
+              Catálogo
             </Link>
             <span>/</span>
-            <span className="text-stone-200">Panier</span>
+            <span className="text-stone-200">Carrito</span>
           </nav>
 
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-stone-100">
-                Mon Panier d'Achat
+                Mi Carrito de Compra
               </h1>
               <p className="text-sm text-stone-400 mt-1">
                 {itemCount > 0
-                  ? `${itemCount} palette${itemCount > 1 ? "s" : ""} sélectionnée${itemCount > 1 ? "s" : ""}`
-                  : "Votre panier est actuellement vide."}
+                  ? `${itemCount} palé${itemCount > 1 ? "s" : ""} seleccionado${itemCount > 1 ? "s" : ""}`
+                  : "Su carrito está vacío en este momento."}
               </p>
             </div>
 
@@ -195,7 +195,7 @@ export default function CartPage() {
                 className="inline-flex items-center gap-2 text-xs font-bold text-stone-400 hover:text-amber-400 transition-colors self-start sm:self-auto"
               >
                 <ArrowLeft className="w-4 h-4" />
-                <span>Continuer mes achats de bois</span>
+                <span>Seguir comprando leña</span>
               </Link>
             )}
           </div>
@@ -207,23 +207,23 @@ export default function CartPage() {
             <div className="w-20 h-20 rounded-2xl bg-stone-900 border border-stone-800 flex items-center justify-center mx-auto mb-6 text-stone-500">
               <ShoppingBag className="w-10 h-10" />
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-stone-100">Votre panier est vide</h2>
+            <h2 className="text-xl sm:text-2xl font-bold text-stone-100">Su carrito está vacío</h2>
             <p className="text-sm text-stone-400 mt-2 max-w-md mx-auto leading-relaxed">
-              Explorez nos stères de bois dur fendu (chêne, charme, hêtre séchés sous abri) et nos granulés certifiés Din+ pour équiper votre foyer.
+              Explore nuestros estéreos de leña dura partida (encina, carpe, haya secados a cubierto) y nuestros pellets certificados ENplus A1 / DINplus para su hogar.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link
                 href="/catalogue"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3.5 rounded-xl text-sm transition-all"
               >
-                <span>Voir le catalogue de bois</span>
+                <span>Ver el catálogo de leña</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
                 href="/#simulateur"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 hover:border-amber-500 text-stone-200 font-bold px-6 py-3.5 rounded-xl text-sm transition-all"
               >
-                <span>Calculer mon besoin en stères</span>
+                <span>Calcular mi consumo en estéreos</span>
               </Link>
             </div>
           </div>
@@ -236,9 +236,9 @@ export default function CartPage() {
               <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 sm:p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="text-base font-bold text-stone-100 flex items-center gap-2">
-                    <span>1. Mode de réception</span>
+                    <span>1. Modalidad de recepción</span>
                   </h2>
-                  <span className="text-xs text-stone-400 font-medium">Choisissez votre formule</span>
+                  <span className="text-xs text-stone-400 font-medium">Elija su modalidad</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -263,15 +263,15 @@ export default function CartPage() {
                         <Truck className="w-5 h-5" />
                       </div>
                       <div>
-                        <div className="font-bold text-sm">Livraison à domicile</div>
+                        <div className="font-bold text-sm">Entrega a domicilio</div>
                         <div className="text-xs text-stone-400 mt-0.5">
-                          Déchargement par chariot tout-terrain au garage ou allée
+                          Descarga con carretilla todoterreno en su garaje o entrada
                         </div>
                       </div>
                     </div>
                     <div className="mt-3 pt-3 border-t border-stone-800/80 text-xs font-semibold flex items-center justify-between">
-                      <span className="text-stone-400">Délai indicatif</span>
-                      <span className="text-amber-400">J+3 à J+5 ouvrés</span>
+                      <span className="text-stone-400">Plazo orientativo</span>
+                      <span className="text-amber-400">3 a 5 días laborables</span>
                     </div>
                   </button>
 
@@ -286,7 +286,7 @@ export default function CartPage() {
                     }`}
                   >
                     <div className="absolute top-2 right-2 bg-emerald-500 text-stone-950 text-[10px] font-black uppercase px-2 py-0.5 rounded tracking-wider">
-                      -40 € / palette
+                      -40 € / palé
                     </div>
                     <div className="flex items-start gap-3">
                       <div
@@ -299,15 +299,15 @@ export default function CartPage() {
                         <Warehouse className="w-5 h-5" />
                       </div>
                       <div>
-                        <div className="font-bold text-sm">Retrait Drive Dépôt</div>
+                        <div className="font-bold text-sm">Recogida en Almacén</div>
                         <div className="text-xs text-stone-400 mt-0.5">
-                          Chargement gratuit sur remorque ou utilitaire
+                          Carga gratuita en remolque o furgoneta
                         </div>
                       </div>
                     </div>
                     <div className="mt-3 pt-3 border-t border-stone-800/80 text-xs font-semibold flex items-center justify-between">
-                      <span className="text-stone-400">Dépôt Central (77)</span>
-                      <span className="text-emerald-400 font-bold">Disponible sous 24h</span>
+                      <span className="text-stone-400">Almacén Central (Barcelona)</span>
+                      <span className="text-emerald-400 font-bold">Disponible en 24 h</span>
                     </div>
                   </button>
                 </div>
@@ -316,8 +316,8 @@ export default function CartPage() {
                   <div className="mt-4 p-3 bg-stone-900 border border-stone-800 rounded-xl text-xs text-stone-300 flex items-start gap-2.5">
                     <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <span className="font-bold text-stone-100">Adresse du Dépôt Central : </span>
-                      LeñaDirecta Exploitation — Carretera de Vilanova a l&apos;Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelone, Espagne. Du lundi au samedi de 8h à 18h sur présentation de votre confirmation.
+                      <span className="font-bold text-stone-100">Dirección del Almacén Central: </span>
+                      LeñaDirecta Explotación — Carretera de Vilanova a l&apos;Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelona, España. De lunes a sábado de 8:00 a 18:00 presentando su confirmación.
                     </div>
                   </div>
                 )}
@@ -328,7 +328,7 @@ export default function CartPage() {
                 <div className="flex items-center justify-between text-xs font-bold mb-2">
                   <div className="flex items-center gap-2 text-amber-400">
                     <Percent className="w-4 h-4" />
-                    <span>Remises quantitatives de scierie</span>
+                    <span>Descuentos por volumen de aserradero</span>
                   </div>
                   <span className="text-stone-300">{nextVolumeTier.label}</span>
                 </div>
@@ -348,17 +348,17 @@ export default function CartPage() {
                   />
                 </div>
                 <div className="grid grid-cols-3 gap-2 mt-2 text-[11px] text-stone-400 text-center font-medium">
-                  <span className={itemCount >= 1 ? "text-amber-400 font-bold" : ""}>1 palette (Standard)</span>
-                  <span className={itemCount >= 2 ? "text-amber-400 font-bold" : ""}>2 palettes (-25 €)</span>
-                  <span className={itemCount >= 3 ? "text-amber-400 font-bold" : ""}>3+ palettes (-60 €)</span>
+                  <span className={itemCount >= 1 ? "text-amber-400 font-bold" : ""}>1 palé (Estándar)</span>
+                  <span className={itemCount >= 2 ? "text-amber-400 font-bold" : ""}>2 palés (-25 €)</span>
+                  <span className={itemCount >= 3 ? "text-amber-400 font-bold" : ""}>3+ palés (-60 €)</span>
                 </div>
               </div>
 
               {/* Liste Détaillée des Articles du Panier */}
               <div className="bg-[#1c1917] border border-stone-800 rounded-2xl divide-y divide-stone-800 overflow-hidden">
                 <div className="p-4 sm:p-5 bg-stone-900/50 flex items-center justify-between text-xs font-bold text-stone-400 uppercase tracking-wider">
-                  <span>Désignation du combustible</span>
-                  <span className="hidden sm:inline">Quantité &amp; Total</span>
+                  <span>Descripción del combustible</span>
+                  <span className="hidden sm:inline">Cantidad y Total</span>
                 </div>
 
                 {items.map((item) => (
@@ -377,15 +377,15 @@ export default function CartPage() {
                     <div className="flex-1 min-w-0">
                       <div className="flex flex-wrap items-center gap-2 mb-1">
                         <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-stone-800 text-stone-300">
-                          {item.product.species ? item.product.species.join(", ") : "Bois de chauffe"}
+                          {item.product.species ? item.product.species.join(", ") : "Leña para calefacción"}
                         </span>
                         {item.product.wood_length_cm && (
                           <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-500/10 text-amber-400 border border-amber-500/20">
-                            Bûches {item.product.wood_length_cm} cm
+                            Troncos {item.product.wood_length_cm} cm
                           </span>
                         )}
                         <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                          &lt; 20% Humidité
+                          &lt; 20% Humedad
                         </span>
                       </div>
 
@@ -400,7 +400,7 @@ export default function CartPage() {
                       </p>
 
                       <div className="text-xs text-stone-400 mt-2 font-medium">
-                        Prix unitaire :{" "}
+                        Precio unitario:{" "}
                         <span className="text-stone-200 font-bold">
                           {formatPrice(item.product.unit_price_cents)}
                         </span>
@@ -420,7 +420,7 @@ export default function CartPage() {
                             type="button"
                             onClick={() => updateQuantity(item.product.id, item.quantity - 1)}
                             className="w-9 h-9 flex items-center justify-center text-stone-300 hover:text-white transition-colors"
-                            aria-label="Diminuer la quantité"
+                            aria-label="Reducir la cantidad"
                           >
                             <Minus className="w-3.5 h-3.5" />
                           </button>
@@ -431,7 +431,7 @@ export default function CartPage() {
                             type="button"
                             onClick={() => updateQuantity(item.product.id, item.quantity + 1)}
                             className="w-9 h-9 flex items-center justify-center text-stone-300 hover:text-white transition-colors"
-                            aria-label="Augmenter la quantité"
+                            aria-label="Aumentar la cantidad"
                           >
                             <Plus className="w-3.5 h-3.5" />
                           </button>
@@ -441,7 +441,7 @@ export default function CartPage() {
                           type="button"
                           onClick={() => removeItem(item.product.id)}
                           className="w-9 h-9 flex items-center justify-center rounded-lg bg-stone-900 border border-stone-800 text-stone-400 hover:text-rose-400 hover:border-rose-500/30 transition-colors"
-                          aria-label="Supprimer cet article"
+                          aria-label="Eliminar este artículo"
                         >
                           <Trash2 className="w-4 h-4" />
                         </button>
@@ -456,10 +456,10 @@ export default function CartPage() {
                 <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 sm:p-6">
                   <h3 className="text-sm font-bold text-stone-100 flex items-center gap-2 mb-2">
                     <MapPin className="w-4 h-4 text-amber-500" />
-                    <span>Estimer les frais de livraison pour votre commune</span>
+                    <span>Calcular los gastos de envío para su localidad</span>
                   </h3>
                   <p className="text-xs text-stone-400 mb-4">
-                    Saisissez votre code postal pour appliquer immédiatement les tarifs et vérifier le franco de port.
+                    Introduzca su código postal para aplicar de inmediato las tarifas y comprobar si alcanza el envío gratuito.
                   </p>
 
                   <form onSubmit={handlePostalCodeCheck} className="flex flex-col sm:flex-row gap-3">
@@ -467,7 +467,7 @@ export default function CartPage() {
                       type="text"
                       inputMode="numeric"
                       maxLength={5}
-                      placeholder="Ex: 77000, 75001, 91100..."
+                      placeholder="Ej.: 08800, 28001, 46001..."
                       value={pcInput}
                       onChange={(e) => setPcInput(e.target.value)}
                       className="flex-1 bg-stone-900 border border-stone-700 rounded-xl px-4 py-2.5 text-stone-100 text-sm focus:outline-none focus:border-amber-500 placeholder:text-stone-500 font-mono"
@@ -477,7 +477,7 @@ export default function CartPage() {
                       disabled={pcLoading}
                       className="bg-stone-800 hover:bg-stone-700 text-stone-100 font-bold px-5 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-colors min-h-[44px]"
                     >
-                      {pcLoading ? "Calcul..." : "Appliquer mon code postal"}
+                      {pcLoading ? "Calculando..." : "Aplicar código postal"}
                     </button>
                   </form>
 
@@ -495,20 +495,20 @@ export default function CartPage() {
             <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
               <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 sm:p-6 space-y-5">
                 <h2 className="text-base font-bold text-stone-100 pb-3 border-b border-stone-800">
-                  Récapitulatif de Commande
+                  Resumen del Pedido
                 </h2>
 
                 {/* Décomposition des prix */}
                 <div className="space-y-3 text-xs">
                   <div className="flex justify-between text-stone-300">
-                    <span>Sous-total articles ({itemCount} pal.)</span>
+                    <span>Subtotal artículos ({itemCount} pal.)</span>
                     <span className="font-bold text-stone-100">{formatPrice(subtotal)}</span>
                   </div>
 
                   {volumeDiscount > 0 && (
                     <div className="flex justify-between text-amber-400 font-bold">
                       <span className="flex items-center gap-1.5">
-                        <Tag className="w-3.5 h-3.5" /> Remise volume
+                        <Tag className="w-3.5 h-3.5" /> Descuento por volumen
                       </span>
                       <span>-{formatPrice(volumeDiscount)}</span>
                     </div>
@@ -517,7 +517,7 @@ export default function CartPage() {
                   {driveDiscount > 0 && (
                     <div className="flex justify-between text-emerald-400 font-bold">
                       <span className="flex items-center gap-1.5">
-                        <Warehouse className="w-3.5 h-3.5" /> Économie Retrait Drive
+                        <Warehouse className="w-3.5 h-3.5" /> Ahorro Recogida en Almacén
                       </span>
                       <span>-{formatPrice(driveDiscount)}</span>
                     </div>
@@ -526,7 +526,7 @@ export default function CartPage() {
                   {promoDiscountCents > 0 && (
                     <div className="flex justify-between text-emerald-400 font-bold">
                       <span className="flex items-center gap-1.5">
-                        <Percent className="w-3.5 h-3.5" /> Code {promoCode}
+                        <Percent className="w-3.5 h-3.5" /> Código {promoCode}
                       </span>
                       <span>-{formatPrice(promoDiscountCents)}</span>
                     </div>
@@ -534,13 +534,13 @@ export default function CartPage() {
 
                   <div className="flex justify-between text-stone-300">
                     <div>
-                      <span>Livraison</span>{" "}
+                      <span>Envío</span>{" "}
                       <span className="text-stone-500 text-[11px]">
                         {fulfillmentMethod === "drive"
-                          ? "(Retrait gratuit)"
+                          ? "(Recogida gratuita)"
                           : departmentName
                           ? `(${departmentName})`
-                          : "(Selon code postal)"}
+                          : "(Según código postal)"}
                       </span>
                     </div>
                     <span className="font-bold text-stone-100">
@@ -548,14 +548,14 @@ export default function CartPage() {
                         ? "0,00 €"
                         : deliveryFee > 0
                         ? formatPrice(deliveryFee)
-                        : "À définir"}
+                        : "Por definir"}
                     </span>
                   </div>
 
                   <div className="pt-3 border-t border-stone-800 flex justify-between items-baseline">
                     <div>
-                      <span className="text-sm font-bold text-stone-100">Total TTC</span>
-                      <span className="block text-[10px] text-stone-500">TVA 10% incluse (combustibles)</span>
+                      <span className="text-sm font-bold text-stone-100">Total (IVA incl.)</span>
+                      <span className="block text-[10px] text-stone-500">IVA incluido (combustibles)</span>
                     </div>
                     <span className="text-2xl font-black text-amber-400">{formatPrice(total)}</span>
                   </div>
@@ -566,14 +566,14 @@ export default function CartPage() {
                   {promoCode ? (
                     <div className="flex items-center justify-between p-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-xs">
                       <span className="text-emerald-400 font-bold flex items-center gap-1.5">
-                        <CheckCircle2 className="w-3.5 h-3.5" /> Code {promoCode} appliqué (-{formatPrice(promoDiscountCents)})
+                        <CheckCircle2 className="w-3.5 h-3.5" /> Código {promoCode} aplicado (-{formatPrice(promoDiscountCents)})
                       </span>
                       <button
                         type="button"
                         onClick={handleRemovePromo}
                         className="text-stone-400 hover:text-stone-100 text-[11px] underline"
                       >
-                        Retirer
+                        Quitar
                       </button>
                     </div>
                   ) : (
@@ -581,7 +581,7 @@ export default function CartPage() {
                       <div className="flex gap-2">
                         <input
                           type="text"
-                          placeholder="Code promo (ex: LENA15)"
+                          placeholder="Código promocional (ej.: LENA15)"
                           value={promoInput}
                           onChange={(e) => setPromoInput(e.target.value)}
                           className="flex-1 bg-stone-900 border border-stone-700 rounded-xl px-3 py-2 text-stone-100 text-xs uppercase tracking-wider focus:outline-none focus:border-amber-500 placeholder:text-stone-500"
@@ -590,7 +590,7 @@ export default function CartPage() {
                           type="submit"
                           className="bg-stone-800 hover:bg-stone-700 text-stone-200 text-xs font-bold px-3 py-2 rounded-xl transition-colors"
                         >
-                          Appliquer
+                          Aplicar
                         </button>
                       </div>
                       {promoError && <p className="text-[11px] text-rose-400">{promoError}</p>}
@@ -603,7 +603,7 @@ export default function CartPage() {
                   href="/tunnel"
                   className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 active:scale-95 text-stone-950 font-black py-4 px-6 rounded-xl transition-all shadow-lg shadow-amber-500/10 text-base min-h-[50px]"
                 >
-                  <span>Valider et passer commande</span>
+                  <span>Validar y realizar pedido</span>
                   <ArrowRight className="w-5 h-5" />
                 </Link>
 
@@ -611,15 +611,15 @@ export default function CartPage() {
                 <div className="space-y-2.5 pt-4 border-t border-stone-800 text-xs text-stone-400">
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Paiement 100% sécurisé (CB, Virement avec acompte)</span>
+                    <span>Pago 100% seguro (Tarjeta, Transferencia con anticipo)</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Clock className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Prise de rendez-vous téléphonique sous 24-48h</span>
+                    <span>Cita telefónica en 24-48 h</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Truck className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Chariot embarqué tout-terrain pour accès difficile</span>
+                    <span>Carretilla todoterreno embarcada para accesos difíciles</span>
                   </div>
                 </div>
               </div>

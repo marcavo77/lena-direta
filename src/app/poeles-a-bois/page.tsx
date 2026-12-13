@@ -19,9 +19,9 @@ import {
 } from "lucide-react"
 
 export const metadata = {
-  title: "Poêles à Bois avec Four de Cuisson & Granulés | LeñaDirecta",
+  title: "Estufas de Leña con Horno y Estufas de Pellets | LeñaDirecta",
   description:
-    "Découvrez nos poêles à bois avec four intégré, poêles scandinaves en fonte et poêles à granulés étanches WiFi. Haute efficacité Flamme Verte 7 étoiles et EcoDesign 2022. Livraison sur palette sécurisée.",
+    "Descubre nuestras estufas de leña con horno integrado, estufas nórdicas de hierro fundido y estufas de pellets estancas con WiFi. Alta eficiencia EcoDesign 2022 y Flamme Verte 7 estrellas. Entrega en palé protegido.",
 }
 
 // Rendu dynamique temps réel pour refléter immédiatement toute mise à jour catalogue
@@ -41,14 +41,14 @@ export default async function PoelesABoisPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
               <Link href="/catalogue" className="hover:text-amber-400 transition-colors">
-                Boutique
+                Tienda
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Poêles à Bois &amp; Cuisinières avec Four</span>
+              <span className="text-stone-200">Estufas de Leña y Cocinas con Horno</span>
             </nav>
           </div>
         </div>
@@ -61,36 +61,36 @@ export default async function PoelesABoisPage() {
               <div className="lg:col-span-7 space-y-4">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-stone-900 border border-amber-500/40 text-amber-400 text-xs font-bold uppercase tracking-wider">
                   <Utensils className="w-3.5 h-3.5 text-amber-500" />
-                  <span>Chauffage Haute Performance &amp; Four de Cuisson</span>
+                  <span>Calefacción de Alto Rendimiento y Horno de Cocción</span>
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                  Poêles à Bois avec Four &amp; Appareils de Chauffage
+                  Estufas de Leña con Horno y Equipos de Calefacción
                 </h1>
 
                 <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
-                  Alliez le plaisir d&apos;une flambée chaleureuse et la saveur inimitable de la cuisine au feu de bois.
-                  Nos poêles en fonte et acier réfractaire intègrent un four de cuisson supérieur vitré avec thermomètre de précision,
-                  assurant un chauffage autonome économique et des plats mijotés parfaits.
+                  Combina el placer de un fuego acogedor con el sabor inimitable de la cocina a la leña.
+                  Nuestras estufas de hierro fundido y acero refractario incorporan un horno superior acristalado con termómetro de precisión,
+                  ofreciendo una calefacción autónoma económica y asados perfectos.
                 </p>
 
                 {/* 4 Puces Métier Fortes */}
                 <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-bold text-stone-300">
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Thermometer className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Four supérieur vitré &amp; thermomètre</span>
+                    <span>Horno superior acristalado y termómetro</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Norme EcoDesign 2022 &amp; Flamme Verte</span>
+                    <span>Norma EcoDesign 2022 y Flamme Verte</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Flame className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Rendement certifié &gt; 80%</span>
+                    <span>Rendimiento certificado &gt; 80%</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Truck className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Livraison sur palette caissée</span>
+                    <span>Entrega en palé embalado</span>
                   </div>
                 </div>
               </div>
@@ -100,7 +100,7 @@ export default async function PoelesABoisPage() {
                 <div className="relative aspect-4/5 rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 shadow-2xl">
                   <Image
                     src="/images/products/poele-a-bois-avec-four-gourmet.jpg"
-                    alt="Poêle à bois avec four intégré en fonctionnement avec flammes vives"
+                    alt="Estufa de leña con horno integrado en funcionamiento con llamas vivas"
                     fill
                     priority
                     className="object-cover object-center"
@@ -108,11 +108,11 @@ export default async function PoelesABoisPage() {
                   />
                   <div className="absolute bottom-3 left-3 right-3 bg-stone-950/90 border border-stone-800 backdrop-blur-sm p-3.5 rounded-xl flex items-center justify-between text-xs">
                     <div>
-                      <div className="font-bold text-stone-100">Foyer Chauffage + Four Supérieur</div>
-                      <div className="text-[11px] text-stone-400">Pains, gratins, pizzas &amp; chaleur douce</div>
+                      <div className="font-bold text-stone-100">Hogar Calefactor + Horno Superior</div>
+                      <div className="text-[11px] text-stone-400">Pan, gratinados, pizzas y calor suave</div>
                     </div>
                     <span className="text-amber-400 font-extrabold shrink-0 bg-stone-900 border border-amber-500/30 px-2 py-1 rounded">
-                      9 à 11 kW
+                      9 a 11 kW
                     </span>
                   </div>
                 </div>
@@ -127,14 +127,14 @@ export default async function PoelesABoisPage() {
             <div>
               <div className="flex items-center gap-2 text-amber-500 text-xs font-bold uppercase tracking-wider mb-1.5">
                 <Award className="w-4 h-4" />
-                <span>Nos Modèles &amp; Tarifs Directs</span>
+                <span>Nuestros Modelos y Precios Directos</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight">
-                Gamme Poêles à Bois, Cuisinières &amp; Granulés
+                Gama de Estufas de Leña, Cocinas y Pellets
               </h2>
             </div>
             <span className="text-xs text-stone-400 font-medium">
-              {stoveProducts.length} modèles disponibles
+              {stoveProducts.length} modelos disponibles
             </span>
           </div>
 
@@ -150,13 +150,13 @@ export default async function PoelesABoisPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mx-auto text-center mb-10">
               <span className="text-amber-500 text-xs font-bold uppercase tracking-wider">
-                Confort &amp; Autonomie
+                Confort y Autonomía
               </span>
               <h3 className="text-2xl sm:text-3xl font-black text-stone-100 mt-1">
-                Pourquoi Choisir un Poêle à Bois avec Four Intégré ?
+                ¿Por Qué Elegir una Estufa de Leña con Horno Integrado?
               </h3>
               <p className="text-xs sm:text-sm text-stone-400 mt-2">
-                Le compromis parfait entre l&apos;indépendance énergétique et l&apos;art culinaire au feu de bois traditionnel.
+                El equilibrio perfecto entre la independencia energética y el arte culinario tradicional al fuego de leña.
               </p>
             </div>
 
@@ -165,9 +165,9 @@ export default async function PoelesABoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-4">
                   <Utensils className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Cuisine Économique 2-en-1</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Cocina Económica 2 en 1</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Profitez de la chaleur de vos bûches pour faire cuire vos plats sans dépenser un seul kilowatt d&apos;électricité. Idéal pour les cuissons lentes et savoureuses.
+                  Aprovecha el calor de tus troncos para cocinar tus platos sin gastar un solo kilovatio de electricidad. Ideal para guisos a fuego lento y asados sabrosos.
                 </p>
               </div>
 
@@ -175,9 +175,9 @@ export default async function PoelesABoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-4">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Double Combustion Écologique</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Doble Combustión Ecológica</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Les gaz issus du bois sont réinjectés et brûlés dans une seconde chambre, atteignant un rendement supérieur à 80% avec des rejets de particules ultra-faibles conformes EcoDesign 2022.
+                  Los gases procedentes de la madera se reinyectan y queman en una segunda cámara, alcanzando un rendimiento superior al 80% con emisiones mínimas conforme a EcoDesign 2022.
                 </p>
               </div>
 
@@ -185,9 +185,9 @@ export default async function PoelesABoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-4">
                   <Zap className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Inertie Thermique Fonte</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Inercia Térmica de Hierro Fundido</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Les composants en fonte massive et doublage vermiculite emmagasinent la chaleur pour la restituer doucement et régulièrement dans toute la maison.
+                  Los componentes de hierro fundido macizo y revestimiento de vermiculita acumulan el calor para liberarlo de forma suave y uniforme en toda la vivienda.
                 </p>
               </div>
             </div>
@@ -200,13 +200,13 @@ export default async function PoelesABoisPage() {
             <div className="space-y-2 max-w-xl">
               <div className="flex items-center gap-2 text-amber-500 text-xs font-bold uppercase tracking-wider">
                 <Truck className="w-4 h-4" />
-                <span>Commandez Votre Bois Sec avec Votre Poêle</span>
+                <span>Pide Tu Leña Seca Junto con Tu Estufa</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-stone-100">
-                Bûches 33cm et 50cm Séchées sous Abri (&lt; 20% H1)
+                Troncos de 33 cm y 50 cm Secados bajo Techo (&lt; 20% H1)
               </h3>
               <p className="text-xs sm:text-sm text-stone-400">
-                Alimentez votre nouvel appareil avec nos stères de chêne, charme et hêtre garantis prêts à l&apos;emploi pour un tirage parfait sans encrassement de vitre.
+                Alimenta tu nuevo equipo con nuestros estéreos de roble, carpe y haya garantizados listos para usar, logrando un tiro perfecto sin ensuciar el cristal.
               </p>
             </div>
 
@@ -215,13 +215,13 @@ export default async function PoelesABoisPage() {
                 href="/bois-de-chauffage"
                 className="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-5 py-3 rounded-xl text-xs sm:text-sm transition-all shadow-md"
               >
-                Voir nos bûches de bois
+                Ver nuestra leña en troncos
               </Link>
               <Link
                 href="/granules-de-bois"
                 className="bg-stone-900 hover:bg-stone-800 text-stone-200 border border-stone-700 font-bold px-4 py-3 rounded-xl text-xs sm:text-sm transition-all"
               >
-                Granulés Din+
+                Pellets Din+
               </Link>
             </div>
           </div>

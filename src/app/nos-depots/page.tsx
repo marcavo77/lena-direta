@@ -22,47 +22,47 @@ import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon"
 const DEPOTS = [
   {
     id: "depot-nangis",
-    name: "Dépôt Principal & Siège d'Exploitation",
-    badge: "Exploitation Forestière • Stock permanent",
+    name: "Almacén Principal y Sede de Explotación",
+    badge: "Explotación Forestal • Stock permanente",
     address: "Carretera de Vilanova a l'Arboç, Km. 2",
-    city: "08800 Vilanova i la Geltrú, Barcelone, Espagne",
+    city: "08800 Vilanova i la Geltrú, Barcelona, España",
     phone: "+34 633 52 23 45",
-    hours: "Lun - Ven : 8h00 - 18h30 • Sam : 8h00 - 16h00",
-    description: "Siège de l'exploitation. Tous nos produits sont stockés sous hangars ventilés. Pont-bascule et chariots gros tonnage.",
-    access: "Accès poids lourds, véhicules légers et remorques sans restriction.",
+    hours: "Lun - Vie : 8:00 - 18:30 • Sáb : 8:00 - 16:00",
+    description: "Sede de la explotación. Todos nuestros productos se almacenan bajo naves ventiladas. Báscula puente y carretillas de gran tonelaje.",
+    access: "Acceso para camiones pesados, turismos y remolques sin restricción.",
   },
   {
     id: "depot-melun",
-    name: "Dépôt Melun - Sud Seine-et-Marne (77)",
-    badge: "Hub Régional",
+    name: "Almacén Melun - Sur de Seine-et-Marne (77)",
+    badge: "Centro Logístico Regional",
     address: "14 Avenue des Artisans",
     city: "77000 Melun",
     phone: "+34 633 52 23 45",
-    hours: "Lun - Ven : 8h30 - 18h00 • Sam : 8h30 - 13h00",
-    description: "Plateforme logistique pour l'agglomération melunaise et Fontainebleau. Chargement rapide au chariot élévateur.",
-    access: "Proche N105 et A5. Accès facile remorques et utilitaires.",
+    hours: "Lun - Vie : 8:30 - 18:00 • Sáb : 8:30 - 13:00",
+    description: "Plataforma logística para el área de Melun y Fontainebleau. Carga rápida con carretilla elevadora.",
+    access: "Cerca de N105 y A5. Acceso sencillo para remolques y furgonetas.",
   },
   {
     id: "depot-meaux",
-    name: "Dépôt Meaux - Nord Seine-et-Marne (77)",
-    badge: "Hub Régional",
+    name: "Almacén Meaux - Norte de Seine-et-Marne (77)",
+    badge: "Centro Logístico Regional",
     address: "ZI des Saules, Rue des Scieurs",
     city: "77100 Meaux",
     phone: "+34 633 52 23 45",
-    hours: "Lun - Ven : 8h00 - 18h00 • Sam : 8h00 - 12h30",
-    description: "Dépôt desservant tout le nord 77, l'Oise et le Val-d'Oise. Bûches 33cm, 50cm et pellets Din+ en stock continu.",
-    access: "À 5 minutes de la RN3. Quai de chargement et cariste disponible.",
+    hours: "Lun - Vie : 8:00 - 18:00 • Sáb : 8:00 - 12:30",
+    description: "Almacén que da servicio a todo el norte 77, Oise y Val-d'Oise. Troncos de 33 cm, 50 cm y pellets Din+ en stock continuo.",
+    access: "A 5 minutos de la RN3. Muelle de carga y carretillero disponible.",
   },
   {
     id: "depot-evry",
-    name: "Dépôt Évry / Corbeil - Essonne (91)",
-    badge: "Plateforme Essonne",
+    name: "Almacén Évry / Corbeil - Essonne (91)",
+    badge: "Plataforma Essonne",
     address: "Plateforme Logistique des Bois, Route de Melun",
     city: "91100 Corbeil-Essonnes",
     phone: "+34 633 52 23 45",
-    hours: "Lun - Ven : 8h30 - 17h30 • Sam fermé",
-    description: "Centre logistique dédié à l'Essonne et au Sud Francilien. Chargement direct sur plateau ou dans véhicule utilitaire.",
-    access: "Sortie immédiate Francilienne N104 / A6.",
+    hours: "Lun - Vie : 8:30 - 17:30 • Sáb cerrado",
+    description: "Centro logístico dedicado a Essonne y el sur de la región. Carga directa en plataforma o en vehículo comercial.",
+    access: "Salida inmediata desde la N104 / A6.",
   },
 ]
 
@@ -74,7 +74,7 @@ export default function NosDepotsPage() {
   const handleSelectDepot = (depotId: string, depotName: string) => {
     setSelectedDepot(depotId)
     setFulfillmentMethod("drive")
-    setConfirmedMessage(`Dépôt « ${depotName} » sélectionné ! Remise de 40 € / palette activée.`)
+    setConfirmedMessage(`Almacén « ${depotName} » seleccionado. Descuento de 40 € / palé activado.`)
     setTimeout(() => setConfirmedMessage(null), 4000)
   }
 
@@ -88,10 +88,10 @@ export default function NosDepotsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Nos Dépôts Drive</span>
+              <span className="text-stone-200">Nuestros Almacenes Drive</span>
             </nav>
           </div>
         </div>
@@ -102,15 +102,15 @@ export default function NosDepotsPage() {
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
                 <Warehouse className="w-4 h-4 text-amber-500" />
-                <span>Retrait Drive Scierie • Économie Immédiate</span>
+                <span>Recogida Drive en Aserradero • Ahorro Inmediato</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                Nos 4 Dépôts &amp; <span className="text-amber-500">Retrait Drive</span>
+                Nuestros 4 Almacenes y <span className="text-amber-500">Recogida Drive</span>
               </h1>
 
               <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
-                Venez enlever directement vos stères de bois, bûches compressées ou palettes de granulés dans nos dépôts d&apos;Île-de-France. Vous économisez <strong>40 € par palette</strong> sur votre commande et nos caristes chargent l&apos;intégralité de vos palettes au chariot élévateur.
+                Ven a recoger directamente tus estéreos de leña, briquetas comprimidas o palés de pellets en nuestros almacenes. Ahorras <strong>40 € por palé</strong> en tu pedido y nuestros operarios cargan todos tus palés con carretilla elevadora.
               </p>
 
               {/* Message de confirmation interactif */}
@@ -150,7 +150,7 @@ export default function NosDepotsPage() {
                       </div>
                       <div className="text-right shrink-0">
                         <span className="inline-block bg-amber-500 text-stone-950 font-black text-xs px-2 py-0.5 rounded uppercase">
-                          -40 € / pal.
+                          -40 € / palé
                         </span>
                       </div>
                     </div>
@@ -179,12 +179,12 @@ export default function NosDepotsPage() {
                         className="flex items-center gap-2 text-stone-300 hover:text-emerald-400 transition-colors"
                       >
                         <WhatsAppIcon className="w-4 h-4 text-emerald-500 shrink-0" />
-                        <span>WhatsApp : {dep.phone}</span>
+                        <span>WhatsApp: {dep.phone}</span>
                       </a>
                     </div>
 
                     <div className="p-3 bg-stone-900/60 border border-stone-800/80 rounded-xl text-[11px] text-stone-400">
-                      <strong className="text-stone-300">Accès matériel : </strong>
+                      <strong className="text-stone-300">Acceso para vehículos: </strong>
                       {dep.access}
                     </div>
                   </div>
@@ -202,12 +202,12 @@ export default function NosDepotsPage() {
                       {isSelected ? (
                         <>
                           <CheckCircle2 className="w-4 h-4" />
-                          <span>Dépôt Drive Actif (-40 € / palette)</span>
+                          <span>Almacén Drive Activo (-40 € / palé)</span>
                         </>
                       ) : (
                         <>
                           <Warehouse className="w-4 h-4" />
-                          <span>Choisir ce Dépôt pour ma commande</span>
+                          <span>Elegir este Almacén para mi pedido</span>
                         </>
                       )}
                     </button>
@@ -223,13 +223,13 @@ export default function NosDepotsPage() {
           <div className="bg-[#181615] border border-stone-800 rounded-2xl p-6 sm:p-10 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-amber-500">
-                Protocole Sans Effort
+                Protocolo Sin Esfuerzo
               </span>
               <h2 className="text-2xl sm:text-3xl font-black text-stone-100 mt-1">
-                Le Retrait Drive en 4 Étapes Simples
+                La Recogida Drive en 4 Sencillos Pasos
               </h2>
               <p className="text-xs sm:text-sm text-stone-400 mt-1">
-                Aucune manutention manuelle à votre charge : nos engins placent la palette directement dans votre véhicule.
+                Sin carga manual por tu parte: nuestras máquinas colocan el palé directamente en tu vehículo.
               </p>
             </div>
 
@@ -238,9 +238,9 @@ export default function NosDepotsPage() {
                 <div className="w-8 h-8 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-sm">
                   1
                 </div>
-                <div className="font-bold text-stone-100">Commande en Ligne</div>
+                <div className="font-bold text-stone-100">Pedido Online</div>
                 <p className="text-stone-400 text-[11px] leading-relaxed">
-                  Choisissez vos produits en cochant « Retrait Drive » pour déduire immédiatement 40 € par palette.
+                  Elige tus productos marcando «Recogida Drive» para descontar al instante 40 € por palé.
                 </p>
               </div>
 
@@ -248,9 +248,9 @@ export default function NosDepotsPage() {
                 <div className="w-8 h-8 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-sm">
                   2
                 </div>
-                <div className="font-bold text-stone-100">Règlement par Virement ou CB</div>
+                <div className="font-bold text-stone-100">Pago por Transferencia o Tarjeta</div>
                 <p className="text-stone-400 text-[11px] leading-relaxed">
-                  Effectuez votre virement avec le numéro de référence reçu sur votre confirmation de commande.
+                  Realiza tu transferencia con el número de referencia recibido en tu confirmación de pedido.
                 </p>
               </div>
 
@@ -258,9 +258,9 @@ export default function NosDepotsPage() {
                 <div className="w-8 h-8 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-sm">
                   3
                 </div>
-                <div className="font-bold text-stone-100">Mise à Disposition</div>
+                <div className="font-bold text-stone-100">Puesta a Disposición</div>
                 <p className="text-stone-400 text-[11px] leading-relaxed">
-                  Vous recevez un SMS dès que vos palettes sont cerclées et prêtes au quai de chargement.
+                  Recibirás un SMS en cuanto tus palés estén flejados y listos en el muelle de carga.
                 </p>
               </div>
 
@@ -268,9 +268,9 @@ export default function NosDepotsPage() {
                 <div className="w-8 h-8 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-sm">
                   4
                 </div>
-                <div className="font-bold text-stone-100">Chargement au Chariot</div>
+                <div className="font-bold text-stone-100">Carga con Carretilla</div>
                 <p className="text-stone-400 text-[11px] leading-relaxed">
-                  Présentez-vous avec votre remorque ou utilitaire : notre cariste dépose la palette en 3 minutes chrono.
+                  Acude con tu remolque o furgoneta: nuestro carretillero deposita el palé en solo 3 minutos.
                 </p>
               </div>
             </div>
@@ -281,17 +281,17 @@ export default function NosDepotsPage() {
         <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-4 text-center">
           <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-8 max-w-2xl mx-auto space-y-4">
             <h3 className="text-xl font-black text-stone-100">
-              Prêt à passer votre commande en Drive ?
+              ¿Listo para hacer tu pedido con recogida Drive?
             </h3>
             <p className="text-xs text-stone-400">
-              Retrouvez nos stères de chêne 25, 33 et 50 cm ainsi que nos pellets Din+ immédiatement disponibles.
+              Encuentra nuestros estéreos de roble de 25, 33 y 50 cm así como nuestros pellets Din+ disponibles de inmediato.
             </p>
             <div className="pt-2">
               <Link
                 href="/catalogue"
                 className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition-all min-h-[44px]"
               >
-                <span>Accéder à la boutique</span>
+                <span>Acceder a la tienda</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

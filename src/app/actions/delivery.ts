@@ -20,7 +20,7 @@ export async function checkPostalCodeEligibility(postalCode: string): Promise<De
       baseFeeCents: 0,
       freeShippingThresholdCents: null,
       minOrderCents: 0,
-      message: "Format de code postal invalide (5 chiffres requis).",
+      message: "Formato de código postal no válido (se requieren 5 dígitos).",
     }
   }
 
@@ -40,7 +40,7 @@ export async function checkPostalCodeEligibility(postalCode: string): Promise<De
       baseFeeCents: 0,
       freeShippingThresholdCents: null,
       minOrderCents: 0,
-      message: `Nous ne livrons pas encore directement dans le département ${prefix}. Contactez-nous pour un devis spécifique.`,
+      message: `Todavía no realizamos entregas directas en la provincia ${prefix}. Contáctanos para un presupuesto personalizado.`,
     }
   }
 
@@ -50,6 +50,6 @@ export async function checkPostalCodeEligibility(postalCode: string): Promise<De
     baseFeeCents: data.base_delivery_fee_cents,
     freeShippingThresholdCents: data.free_shipping_threshold_cents,
     minOrderCents: data.min_order_cents,
-    message: `Livraison éligible pour ${data.department_name} (${cleanCode}).`,
+    message: `Entrega disponible para ${data.department_name} (${cleanCode}).`,
   }
 }

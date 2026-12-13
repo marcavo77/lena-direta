@@ -28,7 +28,7 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
     if (!/^\d{5}$/.test(code.trim())) {
       setStatus({
         eligible: false,
-        message: "Veuillez saisir un code postal français valide (5 chiffres).",
+        message: "Por favor, introduzca un código postal válido (5 dígitos).",
       })
       return
     }
@@ -64,10 +64,10 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
           </div>
           <div className="min-w-0 flex-1">
             <h4 className="text-sm font-bold text-stone-100">
-              Tester votre code postal
+              Comprobar código postal
             </h4>
             <p className="text-[11px] text-stone-400 leading-tight mt-0.5">
-              Livraison camion 19T &amp; chariot tout-terrain
+              Entrega con camión 19T y transpaleta todoterreno
             </p>
           </div>
         </div>
@@ -80,7 +80,7 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
               inputMode="numeric"
               pattern="[0-9]*"
               maxLength={5}
-              placeholder="Code postal (ex: 77100)"
+              placeholder="Código postal (ej: 28001)"
               value={code}
               onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
               className="w-full bg-stone-950 border border-stone-800 rounded-xl pl-9 pr-3 py-2.5 text-xs text-stone-100 placeholder-stone-500 focus:outline-none focus:border-amber-500 transition-colors min-h-[44px]"
@@ -96,7 +96,7 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
             ) : (
               <>
                 <Navigation className="w-3.5 h-3.5" />
-                <span>Vérifier</span>
+                <span>Verificar</span>
               </>
             )}
           </button>
@@ -121,10 +121,10 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
 
             {status.eligible && status.feeCents !== undefined && (
               <div className="text-xs font-bold text-stone-200 bg-stone-950 px-3 py-1.5 rounded-lg border border-stone-800 self-start">
-                Frais de port : {formatPrice(status.feeCents)}
+                Gastos de envío: {formatPrice(status.feeCents)}
                 {status.threshold ? (
                   <span className="text-amber-400 font-semibold ml-1.5">
-                    (Gratuit dès {formatPrice(status.threshold)})
+                    (Gratis desde {formatPrice(status.threshold)})
                   </span>
                 ) : (
                   ""
@@ -146,10 +146,10 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
           </div>
           <div className="min-w-0">
             <h4 className="text-base sm:text-lg font-bold text-stone-100">
-              Vérifiez la livraison à votre domicile
+              Compruebe la entrega en su domicilio
             </h4>
             <p className="text-xs sm:text-sm text-stone-400">
-              Livraison par camion 19T avec chariot tout-terrain pour accès difficile
+              Entrega con camión 19T y transpaleta todoterreno para accesos difíciles
             </p>
           </div>
         </div>
@@ -162,7 +162,7 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
               inputMode="numeric"
               pattern="[0-9]*"
               maxLength={5}
-              placeholder="Code postal (ex: 77100)"
+              placeholder="Código postal (ej: 28001)"
               value={code}
               onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
               className="w-full bg-stone-950 border border-stone-800 rounded-lg pl-10 pr-3.5 py-3 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-amber-500 transition-colors min-h-[48px]"
@@ -178,7 +178,7 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
             ) : (
               <>
                 <Navigation className="w-4 h-4" />
-                <span>Vérifier</span>
+                <span>Verificar</span>
               </>
             )}
           </button>
@@ -204,10 +204,10 @@ export function DeliveryChecker({ compact = false, className = "" }: DeliveryChe
 
           {status.eligible && status.feeCents !== undefined && (
             <div className="text-xs sm:text-sm font-bold text-stone-200 bg-stone-950 px-3 py-1.5 rounded border border-stone-800 self-start sm:self-auto">
-              Frais de port : {formatPrice(status.feeCents)}
+              Gastos de envío: {formatPrice(status.feeCents)}
               {status.threshold ? (
                 <span className="text-amber-400 font-semibold ml-1.5">
-                  (Gratuit dès {formatPrice(status.threshold)})
+                  (Gratis desde {formatPrice(status.threshold)})
                 </span>
               ) : (
                 ""

@@ -70,7 +70,7 @@ export default function CheckoutTunnelPage() {
   const [deliveryNotes, setDeliveryNotes] = useState("")
 
   // Étape 3 : Modalités
-  const [preferredWeek, setPreferredWeek] = useState("Semaine prochaine (J+3 à J+5)")
+  const [preferredWeek, setPreferredWeek] = useState("La próxima semana (3 a 5 días laborables)")
   const [preferredTimeSlot, setPreferredTimeSlot] = useState<"morning" | "afternoon" | "flexible">(
     "flexible"
   )
@@ -172,10 +172,10 @@ export default function CheckoutTunnelPage() {
             <ShieldCheck className="w-8 h-8" />
           </div>
           <h2 className="text-xl font-black text-stone-100">
-            Mode Administrateur Actif
+            Modo Administrador Activo
           </h2>
           <p className="text-xs text-stone-400 leading-relaxed">
-            Les commandes ne peuvent pas être passées avec un compte administrateur. Accédez à votre tableau de bord pour gérer le catalogue, les clients et les livraisons.
+            No se pueden realizar pedidos con una cuenta de administrador. Acceda a su panel para gestionar el catálogo, los clientes y las entregas.
           </p>
           <div className="pt-2">
             <Link
@@ -183,7 +183,7 @@ export default function CheckoutTunnelPage() {
               className="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs px-5 py-3 rounded-xl transition-all uppercase tracking-wider w-full shadow-md min-h-[44px]"
             >
               <ShieldCheck className="w-4 h-4" />
-              <span>Accéder au Tableau de Bord Admin</span>
+              <span>Acceder al Panel de Administración</span>
             </Link>
           </div>
         </div>
@@ -198,15 +198,15 @@ export default function CheckoutTunnelPage() {
           <div className="w-16 h-16 rounded-2xl bg-stone-900 border border-stone-800 flex items-center justify-center mx-auto mb-4 text-amber-500">
             <Truck className="w-8 h-8" />
           </div>
-          <h1 className="text-xl font-bold text-stone-100">Votre panier est vide</h1>
+          <h1 className="text-xl font-bold text-stone-100">Su carrito está vacío</h1>
           <p className="text-xs text-stone-400 mt-2 mb-6">
-            Sélectionnez vos palettes de bois de chauffage ou granulés pour démarrer votre commande.
+            Seleccione sus palés de leña o pellets para iniciar su pedido.
           </p>
           <Link
             href="/catalogue"
             className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-4 rounded-xl text-sm transition-all"
           >
-            Explorer le catalogue
+            Explorar el catálogo
           </Link>
         </div>
       </div>
@@ -219,28 +219,28 @@ export default function CheckoutTunnelPage() {
 
     if (step === 1) {
       if (!customerName.trim()) {
-        setErrorMessage("Veuillez renseigner votre nom complet.")
+        setErrorMessage("Por favor, indique su nombre completo.")
         return
       }
       if (!customerEmail.trim() || !customerEmail.includes("@")) {
-        setErrorMessage("Veuillez renseigner une adresse email valide.")
+        setErrorMessage("Por favor, indique una dirección de correo electrónico válida.")
         return
       }
-      if (!customerPhone.trim() || customerPhone.length < 10) {
-        setErrorMessage("Numéro de téléphone mobile indispensable pour la prise de RDV transporteur.")
+      if (!customerPhone.trim() || customerPhone.length < 9) {
+        setErrorMessage("El teléfono móvil es imprescindible para concertar la cita con el transportista.")
         return
       }
       if (fulfillmentMethod === "delivery") {
         if (!streetAddress.trim()) {
-          setErrorMessage("Veuillez indiquer l'adresse de livraison exacte.")
+          setErrorMessage("Por favor, indique la dirección exacta de entrega.")
           return
         }
         if (!postalCode.trim() || postalCode.length < 4) {
-          setErrorMessage("Veuillez renseigner le code postal.")
+          setErrorMessage("Por favor, indique el código postal.")
           return
         }
         if (!city.trim()) {
-          setErrorMessage("Veuillez indiquer la ville.")
+          setErrorMessage("Por favor, indique la localidad.")
           return
         }
       }
@@ -257,7 +257,7 @@ export default function CheckoutTunnelPage() {
 
     if (step === 2) {
       if (!accessDiagnostic?.confirmed) {
-        setErrorMessage("Veuillez valider l'engagement d'accessibilité camion avant de poursuivre.")
+        setErrorMessage("Por favor, valide el compromiso de accesibilidad para el camión antes de continuar.")
         return
       }
       setStep(3)
@@ -278,11 +278,11 @@ export default function CheckoutTunnelPage() {
     if (step === 4) {
       if (!currentUser) {
         if (!accountPassword || accountPassword.length < 6) {
-          setErrorMessage("Veuillez définir un mot de passe (au moins 6 caractères) pour créer votre compte client.")
+          setErrorMessage("Por favor, defina una contraseña (al menos 6 caracteres) para crear su cuenta de cliente.")
           return
         }
         if (!isExistingAccount && accountPassword !== confirmPassword) {
-          setErrorMessage("Les deux mots de passe saisis ne correspondent pas. Veuillez vérifier votre saisie.")
+          setErrorMessage("Las dos contraseñas introducidas no coinciden. Por favor, revíselas.")
           return
         }
       }
@@ -299,19 +299,19 @@ export default function CheckoutTunnelPage() {
     // Vérification de sécurité du compte si non connecté
     if (!currentUser) {
       if (!accountPassword || accountPassword.length < 6) {
-        setErrorMessage("Veuillez définir un mot de passe à l'étape Compte Client avant de finaliser.")
+        setErrorMessage("Por favor, defina una contraseña en el paso Cuenta de Cliente antes de finalizar.")
         setStep(4)
         return
       }
       if (!isExistingAccount && accountPassword !== confirmPassword) {
-        setErrorMessage("Les deux mots de passe saisis ne correspondent pas.")
+        setErrorMessage("Las dos contraseñas introducidas no coinciden.")
         setStep(4)
         return
       }
     }
 
     if (!cgvAccepted) {
-      setErrorMessage("Veuillez accepter les Conditions Générales de Vente pour finaliser.")
+      setErrorMessage("Por favor, acepte las Condiciones Generales de Venta para finalizar.")
       return
     }
 
@@ -322,7 +322,7 @@ export default function CheckoutTunnelPage() {
         customerName,
         customerEmail,
         customerPhone,
-        streetAddress: fulfillmentMethod === "drive" ? "Retrait Dépôt LeñaDirecta - Carretera de Vilanova a l'Arboç, Km. 2" : streetAddress,
+        streetAddress: fulfillmentMethod === "drive" ? "Recogida en Almacén LeñaDirecta - Carretera de Vilanova a l'Arboç, Km. 2" : streetAddress,
         postalCode: fulfillmentMethod === "drive" ? "08800" : postalCode,
         city: fulfillmentMethod === "drive" ? "Vilanova i la Geltrú" : city,
         deliveryNotes,
@@ -344,11 +344,11 @@ export default function CheckoutTunnelPage() {
         } catch {}
         router.push(`/confirmation/${res.orderId}`)
       } else {
-        setErrorMessage(res.error || "Une erreur est survenue lors de l'enregistrement.")
+        setErrorMessage(res.error || "Se ha producido un error al registrar el pedido.")
         setSubmitting(false)
       }
     } catch {
-      setErrorMessage("Erreur technique. Veuillez contacter notre service commercial sur WhatsApp au +34 633 52 23 45.")
+      setErrorMessage("Error técnico. Por favor, contacte con nuestro departamento comercial por WhatsApp en el +34 633 52 23 45.")
       setSubmitting(false)
     }
   }
@@ -363,12 +363,12 @@ export default function CheckoutTunnelPage() {
             className="inline-flex items-center gap-2 text-xs font-bold text-stone-400 hover:text-amber-400 transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Retour au panier</span>
+            <span>Volver al carrito</span>
           </Link>
 
           <div className="flex items-center gap-2 text-xs text-stone-400">
             <Lock className="w-4 h-4 text-emerald-400" />
-            <span>Tunnel 100% Sécurisé SSL 256-bit</span>
+            <span>Proceso 100% Seguro SSL 256-bit</span>
           </div>
         </div>
 
@@ -388,8 +388,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 1</div>
-                <div className="truncate">Coordonnées</div>
+                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 1</div>
+                <div className="truncate">Datos</div>
               </button>
 
               {/* Étape 2 (Accessible seulement si livraison) */}
@@ -407,8 +407,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 2</div>
-                <div className="truncate">{fulfillmentMethod === "drive" ? "Drive (Exempt)" : "Accès 19T"}</div>
+                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 2</div>
+                <div className="truncate">{fulfillmentMethod === "drive" ? "Almacén (Exento)" : "Acceso 19T"}</div>
               </button>
 
               {/* Étape 3 */}
@@ -424,8 +424,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 3</div>
-                <div className="truncate">Créneau</div>
+                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 3</div>
+                <div className="truncate">Franja</div>
               </button>
 
               {/* Étape 4 (Règlement direct pour client connecté) */}
@@ -439,8 +439,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 4</div>
-                <div className="truncate">Règlement</div>
+                <div className="text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 4</div>
+                <div className="truncate">Pago</div>
               </button>
             </div>
           ) : (
@@ -457,8 +457,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 1</div>
-                <div className="truncate text-[11px] sm:text-xs">Coordonnées</div>
+                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 1</div>
+                <div className="truncate text-[11px] sm:text-xs">Datos</div>
               </button>
 
               {/* Étape 2 (Accessible seulement si livraison) */}
@@ -476,8 +476,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 2</div>
-                <div className="truncate text-[11px] sm:text-xs">{fulfillmentMethod === "drive" ? "Drive" : "Accès 19T"}</div>
+                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 2</div>
+                <div className="truncate text-[11px] sm:text-xs">{fulfillmentMethod === "drive" ? "Almacén" : "Acceso 19T"}</div>
               </button>
 
               {/* Étape 3 */}
@@ -493,8 +493,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 3</div>
-                <div className="truncate text-[11px] sm:text-xs">Créneau</div>
+                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 3</div>
+                <div className="truncate text-[11px] sm:text-xs">Franja</div>
               </button>
 
               {/* Étape 4 : Compte Client */}
@@ -510,8 +510,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 4</div>
-                <div className="truncate text-[11px] sm:text-xs">Compte</div>
+                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 4</div>
+                <div className="truncate text-[11px] sm:text-xs">Cuenta</div>
               </button>
 
               {/* Étape 5 : Règlement */}
@@ -524,8 +524,8 @@ export default function CheckoutTunnelPage() {
                     : "border-stone-800 bg-stone-950/40 text-stone-600"
                 }`}
               >
-                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Étape 5</div>
-                <div className="truncate text-[11px] sm:text-xs">Règlement</div>
+                <div className="text-[9px] sm:text-[10px] uppercase font-bold tracking-wider mb-0.5">Paso 5</div>
+                <div className="truncate text-[11px] sm:text-xs">Pago</div>
               </button>
             </div>
           )}
@@ -548,22 +548,22 @@ export default function CheckoutTunnelPage() {
                 <div>
                   <h2 className="text-xl font-bold text-stone-100 flex items-center gap-2">
                     <User className="w-5 h-5 text-amber-500" />
-                    <span>Vos coordonnées de facturation &amp; contact</span>
+                    <span>Sus datos de facturación y contacto</span>
                   </h2>
                   <p className="text-xs text-stone-400 mt-1">
-                    Le numéro de téléphone mobile est indispensable : le transporteur vous appellera pour convenir du rendez-vous.
+                    El teléfono móvil es imprescindible: el transportista le llamará para concertar la cita de entrega.
                   </p>
                 </div>
 
                 <div className="space-y-4">
                   <div>
                     <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                      Nom et Prénom *
+                      Nombre y Apellidos *
                     </label>
                     <input
                       type="text"
                       required
-                      placeholder="Jean Dupont"
+                      placeholder="Carlos García"
                       value={customerName}
                       onChange={(e) => setCustomerName(e.target.value)}
                       className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -573,12 +573,12 @@ export default function CheckoutTunnelPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                        Adresse Email *
+                        Correo Electrónico *
                       </label>
                       <input
                         type="email"
                         required
-                        placeholder="jean.dupont@exemple.fr"
+                        placeholder="carlos.garcia@ejemplo.es"
                         value={customerEmail}
                         onChange={(e) => setCustomerEmail(e.target.value)}
                         className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -587,12 +587,12 @@ export default function CheckoutTunnelPage() {
 
                     <div>
                       <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                        Téléphone Mobile (RDV livreur) *
+                        Teléfono Móvil (Cita repartidor) *
                       </label>
                       <input
                         type="tel"
                         required
-                        placeholder="06 12 34 56 78"
+                        placeholder="612 34 56 78"
                         value={customerPhone}
                         onChange={(e) => setCustomerPhone(e.target.value)}
                         className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -605,17 +605,17 @@ export default function CheckoutTunnelPage() {
                     <div className="pt-4 border-t border-stone-800 space-y-4">
                       <h3 className="text-sm font-bold text-stone-200 flex items-center gap-2">
                         <MapPin className="w-4 h-4 text-amber-500" />
-                        <span>Adresse de livraison du combustible</span>
+                        <span>Dirección de entrega del combustible</span>
                       </h3>
 
                       <div>
                         <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                          Numéro et nom de rue / voie d'accès *
+                          Calle, número / vía de acceso *
                         </label>
                         <input
                           type="text"
                           required
-                          placeholder="14 chemin des Chênes"
+                          placeholder="Calle de los Robles, 14"
                           value={streetAddress}
                           onChange={(e) => setStreetAddress(e.target.value)}
                           className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -625,14 +625,14 @@ export default function CheckoutTunnelPage() {
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                           <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                            Code Postal *
+                            Código Postal *
                           </label>
                           <input
                             type="text"
                             inputMode="numeric"
                             maxLength={5}
                             required
-                            placeholder="77000"
+                            placeholder="08800"
                             value={postalCode}
                             onChange={(e) => setPostalCode(e.target.value)}
                             className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 font-mono focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -641,12 +641,12 @@ export default function CheckoutTunnelPage() {
 
                         <div>
                           <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                            Ville *
+                            Localidad *
                           </label>
                           <input
                             type="text"
                             required
-                            placeholder="Melun"
+                            placeholder="Vilanova i la Geltrú"
                             value={city}
                             onChange={(e) => setCity(e.target.value)}
                             className="w-full bg-stone-900 border border-stone-700 rounded-xl px-4 py-3 text-sm text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
@@ -656,11 +656,11 @@ export default function CheckoutTunnelPage() {
 
                       <div>
                         <label className="block text-xs font-bold text-stone-300 mb-1.5">
-                          Instructions particulières pour le portail / interphone (optionnel)
+                          Instrucciones específicas para el portal / telefonillo (opcional)
                         </label>
                         <textarea
                           rows={2}
-                          placeholder="Code portail, présence de chiens, portillon à gauche..."
+                          placeholder="Código del portal, presencia de perros, puerta lateral a la izquierda..."
                           value={deliveryNotes}
                           onChange={(e) => setDeliveryNotes(e.target.value)}
                           className="w-full bg-stone-900 border border-stone-700 rounded-xl p-3 text-xs text-stone-100 focus:outline-none focus:border-amber-500"
@@ -670,9 +670,9 @@ export default function CheckoutTunnelPage() {
                   ) : (
                     <div className="pt-4 border-t border-stone-800 p-4 rounded-xl bg-stone-900/60 border border-stone-800 text-xs text-stone-300">
                       <div className="font-bold text-amber-400 mb-1 flex items-center gap-1.5">
-                        <Warehouse className="w-4 h-4" /> Mode Retrait Drive Dépôt
+                        <Warehouse className="w-4 h-4" /> Modalidad Recogida en Almacén
                       </div>
-                      Vos palettes seront mises à disposition sous 24h ouvrées au Dépôt Central LeñaDirecta (Carretera de Vilanova a l'Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelone, Espagne). Munissez-vous de votre confirmation et d'un véhicule adapté.
+                      Sus palés estarán disponibles en 24 horas laborables en el Almacén Central LeñaDirecta (Carretera de Vilanova a l&apos;Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelona, España). Acuda con su confirmación y un vehículo adecuado.
                     </div>
                   )}
                 </div>
@@ -682,7 +682,7 @@ export default function CheckoutTunnelPage() {
                   onClick={handleNextStep}
                   className="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-4 px-6 rounded-xl transition-all min-h-[48px]"
                 >
-                  <span>Continuer vers {fulfillmentMethod === "drive" ? "le créneau de retrait" : "le diagnostic d'accès"}</span>
+                  <span>Continuar hacia {fulfillmentMethod === "drive" ? "la franja de recogida" : "el diagnóstico de acceso"}</span>
                   <ArrowRight className="w-5 h-5" />
                 </button>
               </div>
@@ -703,7 +703,7 @@ export default function CheckoutTunnelPage() {
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 text-stone-300 font-bold py-3.5 px-5 rounded-xl text-xs hover:border-stone-700 transition-colors min-h-[44px]"
                   >
                     <ArrowLeft className="w-4 h-4" />
-                    <span>Modifier mes coordonnées</span>
+                    <span>Modificar mis datos</span>
                   </button>
 
                   <button
@@ -711,7 +711,7 @@ export default function CheckoutTunnelPage() {
                     onClick={handleNextStep}
                     className="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-6 rounded-xl transition-all min-h-[44px]"
                   >
-                    <span>Valider l'accès et choisir le créneau</span>
+                    <span>Validar acceso y elegir franja</span>
                     <ArrowRight className="w-5 h-5" />
                   </button>
                 </div>
@@ -724,23 +724,23 @@ export default function CheckoutTunnelPage() {
                 <div>
                   <h2 className="text-xl font-bold text-stone-100 flex items-center gap-2">
                     <Calendar className="w-5 h-5 text-amber-500" />
-                    <span>Créneau &amp; Modalités de prise de rendez-vous</span>
+                    <span>Franja y Condiciones de Cita</span>
                   </h2>
                   <p className="text-xs text-stone-400 mt-1">
-                    Indiquez vos disponibilités prioritaires. Notre transporteur affine la demi-journée exacte par appel direct.
+                    Indique su disponibilidad preferente. Nuestro transportista confirmará la franja exacta mediante llamada directa.
                   </p>
                 </div>
 
                 <div className="space-y-4">
                   <div>
                     <label className="block text-xs font-bold text-stone-300 mb-2">
-                      Période de livraison souhaitée
+                      Periodo de entrega deseado
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                       {[
-                        "Semaine prochaine (J+3 à J+5)",
-                        "Dans 2 semaines",
-                        "Commande différée (Plus de 3 semaines)",
+                        "La próxima semana (3 a 5 días laborables)",
+                        "Dentro de 2 semanas",
+                        "Pedido diferido (Más de 3 semanas)",
                       ].map((week) => (
                         <button
                           key={week}
@@ -760,7 +760,7 @@ export default function CheckoutTunnelPage() {
 
                   <div>
                     <label className="block text-xs font-bold text-stone-300 mb-2">
-                      Plage horaire préférée
+                      Franja horaria preferida
                     </label>
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                       <button
@@ -772,8 +772,8 @@ export default function CheckoutTunnelPage() {
                             : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
                         }`}
                       >
-                        <div className="font-bold text-stone-100">Matinée (8h - 13h)</div>
-                        <div className="text-[11px] text-stone-400 mt-0.5">Premier tour de tournée</div>
+                        <div className="font-bold text-stone-100">Mañana (8:00 - 13:00)</div>
+                        <div className="text-[11px] text-stone-400 mt-0.5">Primer turno de ruta</div>
                       </button>
 
                       <button
@@ -785,8 +785,8 @@ export default function CheckoutTunnelPage() {
                             : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
                         }`}
                       >
-                        <div className="font-bold text-stone-100">Après-midi (13h - 18h)</div>
-                        <div className="text-[11px] text-stone-400 mt-0.5">Second tour</div>
+                        <div className="font-bold text-stone-100">Tarde (13:00 - 18:00)</div>
+                        <div className="text-[11px] text-stone-400 mt-0.5">Segundo turno</div>
                       </button>
 
                       <button
@@ -798,8 +798,8 @@ export default function CheckoutTunnelPage() {
                             : "border-stone-800 bg-stone-900/60 text-stone-300 hover:border-stone-700"
                         }`}
                       >
-                        <div className="font-bold text-stone-100">Toute la journée</div>
-                        <div className="text-[11px] text-stone-400 mt-0.5">Livraison prioritaire plus rapide</div>
+                        <div className="font-bold text-stone-100">Todo el día</div>
+                        <div className="text-[11px] text-stone-400 mt-0.5">Entrega prioritaria más rápida</div>
                       </button>
                     </div>
                   </div>
@@ -807,12 +807,12 @@ export default function CheckoutTunnelPage() {
                   {/* Rappel du protocole de livraison */}
                   <div className="p-4 bg-stone-900 border border-stone-800 rounded-xl text-xs text-stone-300 space-y-2">
                     <div className="font-bold text-amber-400 flex items-center gap-1.5">
-                      <Clock className="w-4 h-4" /> Protocole de livraison sécurisée :
+                      <Clock className="w-4 h-4" /> Protocolo de entrega segura:
                     </div>
                     <ul className="list-disc pl-4 space-y-1 text-stone-400 text-[11px]">
-                      <li>Le transporteur vous appelle 24 à 48h avant pour fixer l'heure de passage.</li>
-                      <li>Présence obligatoire d'un adulte pour signer le bordereau de conformité.</li>
-                      <li>Dépose au plus près de votre stockage selon l'accessibilité du chariot tout-terrain.</li>
+                      <li>El transportista le llamará con 24 a 48 h de antelación para fijar la hora de llegada.</li>
+                      <li>Presencia obligatoria de un adulto para firmar el albarán de conformidad.</li>
+                      <li>Descarga lo más cerca posible de su zona de almacenamiento según la accesibilidad de la carretilla todoterreno.</li>
                     </ul>
                   </div>
                 </div>
@@ -824,7 +824,7 @@ export default function CheckoutTunnelPage() {
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 text-stone-300 font-bold py-3.5 px-5 rounded-xl text-xs hover:border-stone-700 transition-colors min-h-[44px]"
                   >
                     <ArrowLeft className="w-4 h-4" />
-                    <span>Retour</span>
+                    <span>Volver</span>
                   </button>
 
                   <button
@@ -832,7 +832,7 @@ export default function CheckoutTunnelPage() {
                     onClick={handleNextStep}
                     className="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-6 rounded-xl transition-all min-h-[44px]"
                   >
-                    <span>{currentUser ? "Passer au mode de règlement" : "Continuer vers mon compte client"}</span>
+                    <span>{currentUser ? "Pasar a la forma de pago" : "Continuar hacia mi cuenta de cliente"}</span>
                     <ArrowRight className="w-5 h-5" />
                   </button>
                 </div>
@@ -845,10 +845,10 @@ export default function CheckoutTunnelPage() {
                 <div>
                   <h2 className="text-xl font-bold text-stone-100 flex items-center gap-2">
                     <UserCheck className="w-5 h-5 text-amber-500" />
-                    <span>Votre Compte Client LeñaDirecta</span>
+                    <span>Su Cuenta de Cliente LeñaDirecta</span>
                   </h2>
                   <p className="text-xs text-stone-400 mt-1">
-                    Votre compte est indispensable pour valider la commande, suivre l'acheminement de vos palettes et consulter vos factures.
+                    Su cuenta es indispensable para validar el pedido, hacer seguimiento del envío de sus palés y consultar sus facturas.
                   </p>
                 </div>
 
@@ -860,17 +860,17 @@ export default function CheckoutTunnelPage() {
                       </div>
                       <div className="flex-1">
                         <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-amber-500 text-stone-950 text-[10px] uppercase font-black tracking-wider mb-1">
-                          Étape Obligatoire
+                          Paso Obligatorio
                         </div>
                         <h3 className="text-base font-bold text-stone-100">
                           {isExistingAccount
-                            ? "Connexion à votre Compte Client existant"
-                            : "Création de votre Compte Client pour valider"}
+                            ? "Iniciar sesión en su Cuenta de Cliente"
+                            : "Creación de su Cuenta de Cliente para validar"}
                         </h3>
                         <p className="text-xs text-stone-400 mt-0.5 leading-relaxed">
                           {isExistingAccount
-                            ? "Votre compte existe déjà. Saisissez votre mot de passe pour rattacher votre commande et accéder à votre suivi en direct."
-                            : "Vos coordonnées sont déjà enregistrées ! Choisissez simplement votre mot de passe pour activer votre espace client sécurisé, suivre l'acheminement de votre commande et la valider."}
+                            ? "Su cuenta ya existe. Introduzca su contraseña para vincular su pedido y acceder al seguimiento en directo."
+                            : "¡Sus datos ya están guardados! Elija simplemente su contraseña para activar su área de cliente segura, seguir el envío de su pedido y validarlo."}
                         </p>
                       </div>
                     </div>
@@ -878,15 +878,15 @@ export default function CheckoutTunnelPage() {
                     {/* Rappel des données client déjà collectées */}
                     <div className="bg-[#1c1917] border border-stone-800 rounded-xl p-3.5 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                       <div>
-                        <span className="text-stone-500 text-[11px] block">Titulaire de la commande :</span>
+                        <span className="text-stone-500 text-[11px] block">Titular del pedido:</span>
                         <span className="text-stone-200 font-semibold truncate block mt-0.5">
-                          {customerName || "Client"}
+                          {customerName || "Cliente"}
                         </span>
                       </div>
                       <div>
-                        <span className="text-stone-500 text-[11px] block">Identifiant email :</span>
+                        <span className="text-stone-500 text-[11px] block">Correo de acceso:</span>
                         <span className="text-amber-400 font-mono font-semibold truncate block mt-0.5">
-                          {customerEmail || "Non renseigné"}
+                          {customerEmail || "No indicado"}
                         </span>
                       </div>
                     </div>
@@ -897,7 +897,7 @@ export default function CheckoutTunnelPage() {
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <div>
                             <label className="block text-xs font-bold text-stone-300 mb-1">
-                              Définissez votre mot de passe *
+                              Defina su contraseña *
                             </label>
                             <div className="relative">
                               <input
@@ -906,14 +906,14 @@ export default function CheckoutTunnelPage() {
                                 minLength={6}
                                 value={accountPassword}
                                 onChange={(e) => setAccountPassword(e.target.value)}
-                                placeholder="Au moins 6 caractères"
+                                placeholder="Al menos 6 caracteres"
                                 className="w-full bg-[#1c1917] border border-stone-700 rounded-xl px-3.5 py-3 pr-10 text-xs text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                               />
                               <button
                                 type="button"
                                 onClick={() => setShowPassword(!showPassword)}
                                 className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-200 p-1"
-                                aria-label="Afficher ou masquer le mot de passe"
+                                aria-label="Mostrar u ocultar la contraseña"
                               >
                                 {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                               </button>
@@ -922,7 +922,7 @@ export default function CheckoutTunnelPage() {
 
                           <div>
                             <label className="block text-xs font-bold text-stone-300 mb-1">
-                              Confirmez le mot de passe *
+                              Confirme la contraseña *
                             </label>
                             <div className="relative">
                               <input
@@ -931,7 +931,7 @@ export default function CheckoutTunnelPage() {
                                 minLength={6}
                                 value={confirmPassword}
                                 onChange={(e) => setConfirmPassword(e.target.value)}
-                                placeholder="Répétez le mot de passe"
+                                placeholder="Repita la contraseña"
                                 className={`w-full bg-[#1c1917] border rounded-xl px-3.5 py-3 pr-10 text-xs text-stone-100 focus:outline-none min-h-[44px] ${
                                   confirmPassword && confirmPassword !== accountPassword
                                     ? "border-rose-500 focus:border-rose-500"
@@ -942,7 +942,7 @@ export default function CheckoutTunnelPage() {
                                 type="button"
                                 onClick={() => setShowConfirmPassword(!showConfirmPassword)}
                                 className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-200 p-1"
-                                aria-label="Afficher ou masquer la confirmation du mot de passe"
+                                aria-label="Mostrar u ocultar la confirmación de contraseña"
                               >
                                 {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                               </button>
@@ -952,13 +952,13 @@ export default function CheckoutTunnelPage() {
 
                         {confirmPassword && confirmPassword !== accountPassword && (
                           <div className="text-[11px] text-rose-400 font-medium">
-                            Les deux mots de passe ne correspondent pas.
+                            Las dos contraseñas no coinciden.
                           </div>
                         )}
 
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-stone-800">
                           <span className="text-[11px] text-stone-400">
-                            Votre compte sera automatiquement créé et activé à la confirmation.
+                            Su cuenta se creará y activará automáticamente al confirmar.
                           </span>
                           <button
                             type="button"
@@ -968,7 +968,7 @@ export default function CheckoutTunnelPage() {
                             }}
                             className="text-xs text-amber-400 hover:text-amber-300 font-bold underline underline-offset-2 shrink-0 text-left sm:text-right"
                           >
-                            Déjà un compte ? Se connecter
+                            ¿Ya tiene cuenta? Iniciar sesión
                           </button>
                         </div>
                       </div>
@@ -976,7 +976,7 @@ export default function CheckoutTunnelPage() {
                       <div className="space-y-3 pt-1">
                         <div>
                           <label className="block text-xs font-bold text-stone-300 mb-1">
-                            Mot de passe de votre compte client *
+                            Contraseña de su cuenta de cliente *
                           </label>
                           <div className="relative">
                             <input
@@ -984,14 +984,14 @@ export default function CheckoutTunnelPage() {
                               required
                               value={accountPassword}
                               onChange={(e) => setAccountPassword(e.target.value)}
-                              placeholder="Saisissez votre mot de passe habituel"
+                              placeholder="Introduzca su contraseña habitual"
                               className="w-full bg-[#1c1917] border border-stone-700 rounded-xl px-3.5 py-3 pr-10 text-xs text-stone-100 focus:outline-none focus:border-amber-500 min-h-[44px]"
                             />
                             <button
                               type="button"
                               onClick={() => setShowPassword(!showPassword)}
                               className="absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-200 p-1"
-                              aria-label="Afficher ou masquer le mot de passe"
+                              aria-label="Mostrar u ocultar la contraseña"
                             >
                               {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                             </button>
@@ -1004,7 +1004,7 @@ export default function CheckoutTunnelPage() {
                             target="_blank"
                             className="text-[11px] text-stone-400 hover:text-stone-300 underline"
                           >
-                            Mot de passe oublié ?
+                            ¿Olvidó su contraseña?
                           </Link>
                           <button
                             type="button"
@@ -1014,7 +1014,7 @@ export default function CheckoutTunnelPage() {
                             }}
                             className="text-xs text-amber-400 hover:text-amber-300 font-bold underline underline-offset-2 shrink-0 text-left sm:text-right"
                           >
-                            Nouveau client ? Créer mon compte
+                            ¿Nuevo cliente? Crear mi cuenta
                           </button>
                         </div>
                       </div>
@@ -1030,7 +1030,7 @@ export default function CheckoutTunnelPage() {
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 text-stone-300 font-bold py-3.5 px-5 rounded-xl text-xs hover:border-stone-700 transition-colors min-h-[44px]"
                   >
                     <ArrowLeft className="w-4 h-4" />
-                    <span>Retour au créneau</span>
+                    <span>Volver a la franja</span>
                   </button>
 
                   <button
@@ -1038,7 +1038,7 @@ export default function CheckoutTunnelPage() {
                     onClick={handleNextStep}
                     className="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 px-6 rounded-xl transition-all min-h-[44px]"
                   >
-                    <span>Continuer vers le mode de règlement</span>
+                    <span>Continuar hacia la forma de pago</span>
                     <ArrowRight className="w-5 h-5" />
                   </button>
                 </div>
@@ -1051,10 +1051,10 @@ export default function CheckoutTunnelPage() {
                 <div>
                   <h2 className="text-xl font-bold text-stone-100 flex items-center gap-2">
                     <CreditCard className="w-5 h-5 text-amber-500" />
-                    <span>Mode de règlement sécurisé</span>
+                    <span>Forma de pago segura</span>
                   </h2>
                   <p className="text-xs text-stone-400 mt-1">
-                    Choisissez votre solution de paiement. Toutes les transactions sont cryptées et protégées par 3D-Secure.
+                    Elija su método de pago. Todas las operaciones están cifradas y protegidas mediante 3D-Secure.
                   </p>
                 </div>
 
@@ -1079,13 +1079,13 @@ export default function CheckoutTunnelPage() {
                         />
                         <div>
                           <div className="font-bold text-sm text-stone-100 flex items-center gap-2">
-                            <span>Virement Bancaire (RIB)</span>
+                            <span>Transferencia Bancaria (IBAN)</span>
                             <span className="text-[10px] uppercase font-black bg-amber-500 text-stone-950 px-2 py-0.5 rounded">
-                              Recommandé • Zéro Frais
+                              Recomendado • Sin Comisiones
                             </span>
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Paiement direct par virement bancaire SEPA. Coordonnées bancaires transmises à la confirmation avec référence unique.
+                            Pago directo por transferencia bancaria SEPA. Datos bancarios facilitados en la confirmación con referencia única.
                           </div>
                         </div>
                       </div>
@@ -1095,7 +1095,7 @@ export default function CheckoutTunnelPage() {
                     {paymentMethod === "transfer" && (
                       <div className="mt-3.5 pt-3 border-t border-amber-500/20 text-xs text-stone-300 grid grid-cols-1 sm:grid-cols-3 gap-2 bg-stone-950/60 p-3 rounded-lg font-mono">
                         <div>
-                          <span className="text-[10px] uppercase text-stone-500 font-sans block">Titulaire</span>
+                          <span className="text-[10px] uppercase text-stone-500 font-sans block">Titular</span>
                           <span className="font-bold text-stone-200">Javier Valles Escriche</span>
                         </div>
                         <div>
@@ -1103,7 +1103,7 @@ export default function CheckoutTunnelPage() {
                           <span className="text-stone-300">BBVAESMM</span>
                         </div>
                         <div>
-                          <span className="text-[10px] uppercase text-stone-500 font-sans block">IBAN Début</span>
+                          <span className="text-[10px] uppercase text-stone-500 font-sans block">Inicio IBAN</span>
                           <span className="text-amber-400 font-bold">ES55 0182 0564 ...</span>
                         </div>
                       </div>
@@ -1130,13 +1130,13 @@ export default function CheckoutTunnelPage() {
                         />
                         <div>
                           <div className="font-bold text-sm text-stone-100 flex items-center gap-2">
-                            <span>Acompte 30% par virement + Solde à livraison</span>
+                            <span>Anticipo 30% por transferencia + Saldo en entrega</span>
                             <span className="text-[10px] uppercase font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-2 py-0.5 rounded">
-                              Option Confort
+                              Opción Cómoda
                             </span>
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Acompte de {formatPrice(Math.round(total * 0.3))} par virement pour bloquer les stères, solde de {formatPrice(Math.round(total * 0.7))} au déchargement.
+                            Anticipo de {formatPrice(Math.round(total * 0.3))} por transferencia para reservar los estéreos, saldo de {formatPrice(Math.round(total * 0.7))} en la descarga.
                           </div>
                         </div>
                       </div>
@@ -1163,15 +1163,15 @@ export default function CheckoutTunnelPage() {
                         />
                         <div>
                           <div className="font-bold text-sm text-stone-100">
-                            Carte Bancaire (CB, Visa, Mastercard)
+                            Tarjeta Bancaria (Visa, Mastercard)
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Paiement immédiat 100% sécurisé via passerelle bancaire 3D-Secure
+                            Pago inmediato 100% seguro mediante pasarela bancaria 3D-Secure
                           </div>
                         </div>
                       </div>
                       <div className="hidden sm:flex items-center gap-2 text-stone-400 text-xs font-semibold">
-                        <span>CB</span> • <span>VISA</span> • <span>MASTERCARD</span>
+                        <span>TARJETA</span> • <span>VISA</span> • <span>MASTERCARD</span>
                       </div>
                     </div>
                   </label>
@@ -1183,7 +1183,7 @@ export default function CheckoutTunnelPage() {
                     <div className="flex items-center gap-2.5">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
                       <span className="text-stone-300">
-                        Connecté en tant que <strong className="text-emerald-400 font-mono font-medium">{currentUser.email}</strong> • Commande rattachée à votre espace client
+                        Conectado como <strong className="text-emerald-400 font-mono font-medium">{currentUser.email}</strong> • Pedido vinculado a su área de cliente
                       </span>
                     </div>
                   </div>
@@ -1192,7 +1192,7 @@ export default function CheckoutTunnelPage() {
                     <div className="flex items-center gap-2.5">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
                       <span className="text-stone-300">
-                        Compte client associé : <strong className="text-amber-400 font-mono font-medium">{customerEmail || "Non renseigné"}</strong>
+                        Cuenta de cliente asociada: <strong className="text-amber-400 font-mono font-medium">{customerEmail || "No indicado"}</strong>
                       </span>
                     </div>
                     <button
@@ -1200,7 +1200,7 @@ export default function CheckoutTunnelPage() {
                       onClick={() => setStep(4)}
                       className="text-stone-400 hover:text-amber-400 underline text-[11px] shrink-0"
                     >
-                      Modifier le compte
+                      Modificar cuenta
                     </button>
                   </div>
                 )}
@@ -1215,7 +1215,7 @@ export default function CheckoutTunnelPage() {
                       className="w-5 h-5 mt-0.5 rounded bg-stone-900 border-stone-700 text-amber-500 focus:ring-amber-500 shrink-0 cursor-pointer"
                     />
                     <span className="text-xs text-stone-300 leading-relaxed group-hover:text-stone-100 transition-colors">
-                      J'accepte sans réserve les Conditions Générales de Vente (CGV), les modalités de livraison par porteur 19T et je confirme être majeur(e).
+                      Acepto sin reservas las Condiciones Generales de Venta (CGV), las condiciones de entrega en camión rígido de 19T y confirmo ser mayor de edad.
                     </span>
                   </label>
                 </div>
@@ -1229,7 +1229,7 @@ export default function CheckoutTunnelPage() {
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-stone-900 border border-stone-800 text-stone-300 font-bold py-4 px-5 rounded-xl text-xs hover:border-stone-700 transition-colors min-h-[48px]"
                   >
                     <ArrowLeft className="w-4 h-4" />
-                    <span>{currentUser ? "Retour (Créneau)" : "Retour (Compte client)"}</span>
+                    <span>{currentUser ? "Volver (Franja)" : "Volver (Cuenta de cliente)"}</span>
                   </button>
 
                   <button
@@ -1239,11 +1239,11 @@ export default function CheckoutTunnelPage() {
                     className="flex-1 inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 disabled:opacity-50 disabled:cursor-not-allowed text-stone-950 font-black py-4 px-6 rounded-xl transition-all min-h-[48px] text-base shadow-lg shadow-amber-500/10"
                   >
                     {submitting ? (
-                      <span>Validation &amp; Enregistrement en cours...</span>
+                      <span>Validando y registrando pedido...</span>
                     ) : (
                       <>
                         <Lock className="w-5 h-5" />
-                        <span>Confirmer ma commande ({formatPrice(total)})</span>
+                        <span>Confirmar mi pedido ({formatPrice(total)})</span>
                       </>
                     )}
                   </button>
@@ -1256,9 +1256,9 @@ export default function CheckoutTunnelPage() {
           <div className="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-stone-800">
-                <h3 className="font-bold text-sm text-stone-100">Votre Sélection ({count})</h3>
+                <h3 className="font-bold text-sm text-stone-100">Su Selección ({count})</h3>
                 <span className="text-xs text-amber-500 font-bold">
-                  {fulfillmentMethod === "drive" ? "Retrait Dépôt" : "Livraison"}
+                  {fulfillmentMethod === "drive" ? "Recogida en Almacén" : "Entrega"}
                 </span>
               </div>
 
@@ -1276,7 +1276,7 @@ export default function CheckoutTunnelPage() {
                     </div>
                     <div className="flex-1 min-w-0 text-xs">
                       <div className="font-semibold text-stone-200 truncate">{item.product.name}</div>
-                      <div className="text-stone-400 text-[11px]">Qté : {item.quantity}</div>
+                      <div className="text-stone-400 text-[11px]">Cant.: {item.quantity}</div>
                     </div>
                     <div className="font-bold text-xs text-amber-400">
                       {formatPrice(item.product.unit_price_cents * item.quantity)}
@@ -1288,44 +1288,44 @@ export default function CheckoutTunnelPage() {
               {/* Lignes de calcul */}
               <div className="pt-3 border-t border-stone-800 space-y-2 text-xs">
                 <div className="flex justify-between text-stone-300">
-                  <span>Sous-total articles</span>
+                  <span>Subtotal de artículos</span>
                   <span className="font-bold text-stone-100">{formatPrice(subtotal)}</span>
                 </div>
 
                 {volumeDiscount > 0 && (
                   <div className="flex justify-between text-amber-400 font-bold">
-                    <span>Remise volume</span>
+                    <span>Descuento por volumen</span>
                     <span>-{formatPrice(volumeDiscount)}</span>
                   </div>
                 )}
 
                 {driveDiscount > 0 && (
                   <div className="flex justify-between text-emerald-400 font-bold">
-                    <span>Économie Retrait Drive</span>
+                    <span>Ahorro Recogida en Almacén</span>
                     <span>-{formatPrice(driveDiscount)}</span>
                   </div>
                 )}
 
                 {promoDiscountCents > 0 && (
                   <div className="flex justify-between text-emerald-400 font-bold">
-                    <span>Code {promoCode}</span>
+                    <span>Código {promoCode}</span>
                     <span>-{formatPrice(promoDiscountCents)}</span>
                   </div>
                 )}
 
                 <div className="flex justify-between text-stone-300">
-                  <span>Frais de transport</span>
+                  <span>Gastos de transporte</span>
                   <span className="font-bold text-stone-100">
                     {fulfillmentMethod === "drive"
-                      ? "Gratuit (Drive)"
+                      ? "Gratis (Almacén)"
                       : deliveryFee > 0
                       ? formatPrice(deliveryFee)
-                      : "Offerts"}
+                      : "Gratis"}
                   </span>
                 </div>
 
                 <div className="pt-2 border-t border-stone-800 flex justify-between items-baseline">
-                  <span className="text-sm font-bold text-stone-100">Total TTC</span>
+                  <span className="text-sm font-bold text-stone-100">Total (IVA incl.)</span>
                   <span className="text-xl font-black text-amber-400">{formatPrice(total)}</span>
                 </div>
               </div>
@@ -1334,15 +1334,15 @@ export default function CheckoutTunnelPage() {
               <div className="pt-3 border-t border-stone-800 text-[11px] text-stone-400 space-y-2">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Bois H1 certifié &lt; 20% d'humidité</span>
+                  <span>Leña H1 certificada &lt; 20% de humedad</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Truck className="w-4 h-4 text-amber-500 shrink-0" />
-                  <span>Camion porteur avec chariot élévateur</span>
+                  <span>Camión rígido con carretilla elevadora</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Phone className="w-4 h-4 text-amber-500 shrink-0" />
-                  <span>Prise de RDV téléphonique préalable</span>
+                  <span>Cita telefónica previa</span>
                 </div>
               </div>
             </div>

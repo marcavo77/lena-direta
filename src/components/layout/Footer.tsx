@@ -13,8 +13,8 @@ export function Footer() {
               <Award className="w-5 h-5" />
             </div>
             <div>
-              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Qualité H1 Certifiée</h5>
-              <p className="text-[11px] text-stone-400">Humidité &lt; 20% contrôlée</p>
+              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Calidad H1 Certificada</h5>
+              <p className="text-[11px] text-stone-400">Humedad &lt; 20% controlada</p>
             </div>
           </div>
 
@@ -23,8 +23,8 @@ export function Footer() {
               <Truck className="w-5 h-5" />
             </div>
             <div>
-              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Livraison Précise</h5>
-              <p className="text-[11px] text-stone-400">Chariot tout-terrain au garage</p>
+              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Entrega Precisa</h5>
+              <p className="text-[11px] text-stone-400">Carretilla todoterreno hasta tu garaje</p>
             </div>
           </div>
 
@@ -33,8 +33,8 @@ export function Footer() {
               <Clock className="w-5 h-5" />
             </div>
             <div>
-              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Créneau Fixé</h5>
-              <p className="text-[11px] text-stone-400">Rendez-vous téléphonique</p>
+              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Franja Acordada</h5>
+              <p className="text-[11px] text-stone-400">Cita previa telefónica</p>
             </div>
           </div>
 
@@ -43,8 +43,8 @@ export function Footer() {
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
-              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Règlement par Virement (RIB)</h5>
-              <p className="text-[11px] text-stone-400">Paiement sécurisé par Virement Bancaire (SEPA)</p>
+              <h5 className="font-semibold text-stone-200 text-xs sm:text-sm">Pago por Transferencia</h5>
+              <p className="text-[11px] text-stone-400">Pago seguro por Transferencia Bancaria (SEPA)</p>
             </div>
           </div>
         </div>
@@ -62,7 +62,7 @@ export function Footer() {
             </span>
           </div>
           <p className="text-xs text-stone-400 max-w-sm leading-relaxed">
-            Exploitant forestier et négoce en bois de chauffage dur (Chêne, Charme, Hêtre), granulés de bois certifiés Din+ et bûches densifiées. Livraison directe au garage par camion tout-terrain.
+            Explotación forestal y comercio de leña de maderas duras (Roble, Carpe, Haya), pellets de madera certificados Din+ y briquetas densificadas. Entrega directa en tu garaje con camión todoterreno.
           </p>
           <div className="mt-4 flex flex-col gap-2">
             <a
@@ -72,14 +72,14 @@ export function Footer() {
               className="inline-flex items-center gap-2 text-xs text-stone-300 hover:text-emerald-400 transition-colors"
             >
               <WhatsAppIcon className="w-4 h-4 text-emerald-500 shrink-0" />
-              <span>Discussion WhatsApp &amp; commandes : <strong>+34 633 52 23 45</strong></span>
+              <span>Atención por WhatsApp y pedidos: <strong>+34 633 52 23 45</strong></span>
             </a>
             <a
               href="mailto:contact@lena-directa.company"
               className="inline-flex items-center gap-2 text-xs text-stone-300 hover:text-amber-400 transition-colors"
             >
               <Mail className="w-4 h-4 text-amber-500 shrink-0" />
-              <span>Email pro : <strong>contact@lena-directa.company</strong></span>
+              <span>Email profesional: <strong>contact@lena-directa.company</strong></span>
             </a>
           </div>
         </div>
@@ -88,38 +88,38 @@ export function Footer() {
           <div>
             <h6 className="font-semibold text-stone-200 uppercase tracking-wider mb-3">Combustibles</h6>
             <ul className="space-y-2">
-              <li><Link href="/bois-de-chauffage" className="hover:text-amber-400 transition-colors">Bois de Chauffage (25, 33, 50cm)</Link></li>
-              <li><Link href="/bois-compresse" className="hover:text-amber-400 transition-colors">Bûches Compressées Jour &amp; Nuit</Link></li>
-              <li><Link href="/granules-de-bois" className="hover:text-amber-400 transition-colors">Granulés de Bois Din+ / EnPlus</Link></li>
-              <li><Link href="/catalogue" className="hover:text-amber-400 transition-colors">Toute la Boutique</Link></li>
+              <li><Link href="/bois-de-chauffage" className="hover:text-amber-400 transition-colors">Leña (25, 33, 50 cm)</Link></li>
+              <li><Link href="/bois-compresse" className="hover:text-amber-400 transition-colors">Briquetas Comprimidas Día y Noche</Link></li>
+              <li><Link href="/granules-de-bois" className="hover:text-amber-400 transition-colors">Pellets de Madera Din+ / EnPlus</Link></li>
+              <li><Link href="/catalogue" className="hover:text-amber-400 transition-colors">Toda la Tienda</Link></li>
             </ul>
           </div>
 
           <div>
-            <h6 className="font-semibold text-stone-200 uppercase tracking-wider mb-3">Services &amp; Outils</h6>
+            <h6 className="font-semibold text-stone-200 uppercase tracking-wider mb-3">Servicios y Herramientas</h6>
             <ul className="space-y-2">
-              <li><Link href="/nos-depots" className="hover:text-amber-400 transition-colors">Nos 4 Dépôts Drive (-40€)</Link></li>
-              <li><Link href="/infos-pratiques" className="hover:text-amber-400 transition-colors">Infos Pratiques &amp; FAQ</Link></li>
-              <li><Link href="/#simulateur" className="hover:text-amber-400 transition-colors">Calculateur de stères</Link></li>
-              <li><Link href="/livraison-et-acces" className="hover:text-amber-400 transition-colors">Conditions d&apos;accès 19T</Link></li>
-              <li><Link href="/panier" className="hover:text-amber-400 transition-colors">Mon Panier</Link></li>
+              <li><Link href="/nos-depots" className="hover:text-amber-400 transition-colors">Nuestros 4 Almacenes Drive (-40€)</Link></li>
+              <li><Link href="/infos-pratiques" className="hover:text-amber-400 transition-colors">Información Práctica y FAQ</Link></li>
+              <li><Link href="/#simulateur" className="hover:text-amber-400 transition-colors">Calculadora de estéreos</Link></li>
+              <li><Link href="/livraison-et-acces" className="hover:text-amber-400 transition-colors">Condiciones de acceso 19T</Link></li>
+              <li><Link href="/panier" className="hover:text-amber-400 transition-colors">Mi Carrito</Link></li>
             </ul>
           </div>
 
           <div>
-            <h6 className="font-semibold text-stone-200 uppercase tracking-wider mb-3">L&apos;Entreprise</h6>
+            <h6 className="font-semibold text-stone-200 uppercase tracking-wider mb-3">La Empresa</h6>
             <ul className="space-y-2">
-              <li><Link href="/qui-sommes-nous" className="hover:text-amber-400 transition-colors">L&apos;Exploitation &amp; Scierie</Link></li>
-              <li><Link href="/contact" className="hover:text-amber-400 transition-colors">Contact &amp; Devis</Link></li>
-              <li><Link href="/connexion" className="hover:text-amber-400 transition-colors">Espace Client / Connexion</Link></li>
-              <li><Link href="/guide-du-bois" className="hover:text-amber-400 transition-colors">Guide Allumage Top-Down</Link></li>
+              <li><Link href="/qui-sommes-nous" className="hover:text-amber-400 transition-colors">Explotación y Aserradero</Link></li>
+              <li><Link href="/contact" className="hover:text-amber-400 transition-colors">Contacto y Presupuestos</Link></li>
+              <li><Link href="/connexion" className="hover:text-amber-400 transition-colors">Área de Cliente / Acceso</Link></li>
+              <li><Link href="/guide-du-bois" className="hover:text-amber-400 transition-colors">Guía de Encendido Top-Down</Link></li>
             </ul>
           </div>
         </div>
       </div>
 
       <div className="border-t border-stone-800 py-6 text-center text-xs text-stone-500">
-        © {new Date().getFullYear()} LeñaDirecta Exploitation. Tous droits réservés. Bois de chauffage &amp; biocombustibles français.
+        © {new Date().getFullYear()} LeñaDirecta Explotación. Todos los derechos reservados. Leña y biocombustibles de calidad.
       </div>
     </footer>
   )

@@ -70,18 +70,18 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
           </div>
 
           <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-            Commande Enregistrée avec Succès
+            Pedido Registrado con Éxito
           </span>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-stone-100 mt-1">
-            Merci pour votre commande, {order.customer_name} !
+            ¡Gracias por su pedido, {order.customer_name}!
           </h1>
           <p className="text-xs sm:text-sm text-stone-400 mt-2 max-w-xl mx-auto leading-relaxed">
-            Un email de confirmation récapitulatif a été envoyé à{" "}
-            <span className="text-stone-200 font-semibold">{order.customer_email}</span>. Vos palettes sont en cours d'attribution à l'exploitation.
+            Se ha enviado un correo electrónico de confirmación con el resumen a{" "}
+            <span className="text-stone-200 font-semibold">{order.customer_email}</span>. Sus palés se están asignando en el aserradero.
           </p>
 
           <div className="mt-6 inline-flex items-center gap-3 bg-stone-900 border border-stone-800 px-5 py-2.5 rounded-xl text-xs sm:text-sm">
-            <span className="text-stone-400">Référence de Commande :</span>
+            <span className="text-stone-400">Referencia del Pedido:</span>
             <span className="font-mono font-black text-amber-400 text-sm sm:text-base">
               {order.order_number}
             </span>
@@ -105,9 +105,9 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
           <div className="flex items-center justify-between pb-4 border-b border-stone-800">
             <h2 className="text-base sm:text-lg font-bold text-stone-100 flex items-center gap-2">
               <Truck className="w-5 h-5 text-amber-500" />
-              <span>Prochaines étapes de votre livraison</span>
+              <span>Próximos pasos de su entrega</span>
             </h2>
-            <span className="text-xs text-amber-400 font-semibold">Suivi d'exploitation</span>
+            <span className="text-xs text-amber-400 font-semibold">Seguimiento del aserradero</span>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-xs">
@@ -115,9 +115,9 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
               <div className="w-7 h-7 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                 1
               </div>
-              <div className="font-bold text-stone-200">Mise en préparation</div>
+              <div className="font-bold text-stone-200">Preparación</div>
               <p className="text-stone-400 text-[11px] leading-relaxed">
-                Vos palettes de bois sont conditionnées sous hangar ventilé à la scierie.
+                Sus palés de leña se acondicionan bajo nave ventilada en el aserradero.
               </p>
             </div>
 
@@ -125,9 +125,9 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
               <div className="w-7 h-7 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                 2
               </div>
-              <div className="font-bold text-stone-200">Contrôle Humidité</div>
+              <div className="font-bold text-stone-200">Control de Humedad</div>
               <p className="text-stone-400 text-[11px] leading-relaxed">
-                Mesure à l'humidimètre à pointes avant chargement (&lt; 20% garanti).
+                Medición con higrómetro de puntas antes de la carga (&lt; 20% garantizado).
               </p>
             </div>
 
@@ -135,9 +135,9 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
               <div className="w-7 h-7 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                 3
               </div>
-              <div className="font-bold text-stone-200">Prise de RDV par Téléphone</div>
+              <div className="font-bold text-stone-200">Cita Telefónica</div>
               <p className="text-stone-400 text-[11px] leading-relaxed">
-                Le transporteur vous appelle au <span className="text-stone-200">{order.customer_phone}</span> pour convenir de la demi-journée.
+                El transportista le llamará al <span className="text-stone-200">{order.customer_phone}</span> para concertar la franja horaria.
               </p>
             </div>
 
@@ -145,9 +145,9 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
               <div className="w-7 h-7 rounded-lg bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">
                 4
               </div>
-              <div className="font-bold text-stone-200">Dépose Sécurisée</div>
+              <div className="font-bold text-stone-200">Descarga Segura</div>
               <p className="text-stone-400 text-[11px] leading-relaxed">
-                Camion porteur 19T avec hayon et chariot tout-terrain jusqu'à votre garage.
+                Camión rígido de 19T con plataforma elevadora y carretilla todoterreno hasta su garaje.
               </p>
             </div>
           </div>
@@ -157,7 +157,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
         <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 sm:p-8 space-y-6 mb-8">
           <h2 className="text-base sm:text-lg font-bold text-stone-100 flex items-center gap-2 pb-4 border-b border-stone-800">
             <Package className="w-5 h-5 text-amber-500" />
-            <span>Articles commandés</span>
+            <span>Artículos pedidos</span>
           </h2>
 
           <div className="divide-y divide-stone-800">
@@ -166,7 +166,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
                 <div>
                   <div className="font-bold text-stone-200">{it.name}</div>
                   <div className="text-stone-400 text-xs mt-0.5">
-                    Quantité : {it.quantity} {it.packaging ? `• ${it.packaging}` : ""}
+                    Cantidad: {it.quantity} {it.packaging ? `• ${it.packaging}` : ""}
                   </div>
                 </div>
                 <div className="font-bold text-amber-400 text-sm sm:text-base">
@@ -178,17 +178,17 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
 
           <div className="pt-4 border-t border-stone-800 space-y-2 text-xs">
             <div className="flex justify-between text-stone-400">
-              <span>Sous-total articles</span>
+              <span>Subtotal de artículos</span>
               <span className="text-stone-200 font-semibold">{formatPrice(order.subtotal_cents)}</span>
             </div>
             <div className="flex justify-between text-stone-400">
-              <span>Frais de livraison</span>
+              <span>Gastos de envío</span>
               <span className="text-stone-200 font-semibold">
-                {order.delivery_fee_cents > 0 ? formatPrice(order.delivery_fee_cents) : "Offerts / Inclus"}
+                {order.delivery_fee_cents > 0 ? formatPrice(order.delivery_fee_cents) : "Gratis / Incluidos"}
               </span>
             </div>
             <div className="flex justify-between text-base sm:text-lg font-black text-stone-100 pt-3 border-t border-stone-800">
-              <span>Total Réglé (TTC)</span>
+              <span>Total del Pedido (IVA incl.)</span>
               <span className="text-amber-400">{formatPrice(order.total_cents)}</span>
             </div>
           </div>
@@ -199,7 +199,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
           <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 space-y-2">
             <div className="font-bold text-stone-200 flex items-center gap-1.5">
               <MapPin className="w-4 h-4 text-amber-500" />
-              <span>Adresse de dépose</span>
+              <span>Dirección de entrega</span>
             </div>
             <p className="text-stone-300">
               {shipping.street}
@@ -208,7 +208,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
             </p>
             {shipping.delivery_notes && (
               <div className="pt-2 text-[11px] text-stone-400 border-t border-stone-800">
-                <span className="font-bold text-stone-300">Notes d'accès : </span>
+                <span className="font-bold text-stone-300">Notas de acceso: </span>
                 {shipping.delivery_notes}
               </div>
             )}
@@ -217,20 +217,20 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
           <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-5 space-y-2">
             <div className="font-bold text-stone-200 flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-amber-500" />
-              <span>Modalités convenues</span>
+              <span>Condiciones acordadas</span>
             </div>
             <p className="text-stone-300">
-              Période : {shipping.preferred_week || "Semaine prochaine"}
+              Periodo: {shipping.preferred_week || "La próxima semana"}
               <br />
-              Créneau :{" "}
+              Franja horaria:{" "}
               {shipping.preferred_time_slot === "morning"
-                ? "Matin (8h - 13h)"
+                ? "Mañana (8:00 - 13:00)"
                 : shipping.preferred_time_slot === "afternoon"
-                ? "Après-midi (13h - 18h)"
-                : "Journée entière"}
+                ? "Tarde (13:00 - 18:00)"
+                : "Todo el día"}
             </p>
             <div className="pt-2 text-[11px] text-stone-400 border-t border-stone-800">
-              Paiement : {shipping.payment_method === "deposit" ? "Acompte 30% + Solde à livraison" : "Carte Bancaire sécurisée"}
+              Pago: {shipping.payment_method === "deposit" ? "Anticipo 30% + Saldo en entrega" : shipping.payment_method === "transfer" ? "Transferencia bancaria SEPA" : "Tarjeta bancaria segura"}
             </div>
           </div>
         </div>
@@ -241,7 +241,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
             href="/"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition-all min-h-[44px]"
           >
-            <span>Retour à l'accueil LeñaDirecta</span>
+            <span>Volver al inicio de LeñaDirecta</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
 
@@ -252,7 +252,7 @@ export default async function OrderConfirmationPage({ params }: ConfirmationPage
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-600/10 border border-emerald-500/30 hover:border-emerald-500 text-emerald-400 font-bold px-5 py-3.5 rounded-xl text-xs transition-colors min-h-[44px]"
           >
             <WhatsAppIcon className="w-4 h-4 text-emerald-400" />
-            <span>WhatsApp Client : +34 633 52 23 45</span>
+            <span>WhatsApp Clientes: +34 633 52 23 45</span>
           </a>
         </div>
       </div>

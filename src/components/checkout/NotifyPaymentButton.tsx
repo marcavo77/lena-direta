@@ -37,7 +37,7 @@ export function NotifyPaymentButton({
     return (
       <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1.5 rounded-lg">
         <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-        <span>Paiement validé par la scierie</span>
+        <span>Pago validado por el aserradero</span>
       </span>
     )
   }
@@ -46,7 +46,7 @@ export function NotifyPaymentButton({
     return (
       <div className="inline-flex items-center gap-2 text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-500/30 px-3.5 py-2 rounded-lg">
         <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-        <span>Virement signalé • En attente de validation par la scierie</span>
+        <span>Transferencia notificada • Pendiente de validación del aserradero</span>
       </div>
     )
   }
@@ -61,10 +61,10 @@ export function NotifyPaymentButton({
         onNotified?.()
         router.refresh()
       } else {
-        setError(res.error || "Une erreur est survenue")
+        setError(res.error || "Se ha producido un error")
       }
     } catch {
-      setError("Erreur de connexion au serveur")
+      setError("Error de conexión con el servidor")
     } finally {
       setLoading(false)
     }
@@ -84,7 +84,7 @@ export function NotifyPaymentButton({
           ) : (
             <CheckCircle2 className="w-3.5 h-3.5" />
           )}
-          <span>Signaler mon virement fait</span>
+          <span>Notificar mi transferencia realizada</span>
         </button>
         {error && <span className="text-[11px] text-rose-400">{error}</span>}
       </div>
@@ -99,10 +99,10 @@ export function NotifyPaymentButton({
         </div>
         <div>
           <h4 className="font-bold text-stone-100 text-sm">
-            Vous avez effectué votre virement bancaire ?
+            ¿Ya ha realizado su transferencia bancaria?
           </h4>
           <p className="text-xs text-stone-400 leading-relaxed mt-0.5">
-            Signalez-le en un clic à notre administration pour que nous constations votre virement et passions vos palettes en préparation prioritaire.
+            Notifíquelo en un clic a nuestra administración para que verifiquemos su transferencia y pasemos sus palés a preparación prioritaria.
           </p>
         </div>
       </div>
@@ -112,7 +112,7 @@ export function NotifyPaymentButton({
           type="text"
           value={reference}
           onChange={(e) => setReference(e.target.value)}
-          placeholder={`Réf. ou nom émetteur (ex: ${orderNumber})`}
+          placeholder={`Ref. o titular emisor (ej.: ${orderNumber})`}
           className="bg-stone-950 border border-stone-800 focus:border-amber-500 rounded-lg px-3 py-2 text-xs text-stone-200 placeholder:text-stone-600 outline-none flex-1 min-h-[42px]"
         />
         <button
@@ -124,12 +124,12 @@ export function NotifyPaymentButton({
           {loading ? (
             <>
               <Loader2 className="w-4 h-4 animate-spin" />
-              <span>Transmission...</span>
+              <span>Enviando...</span>
             </>
           ) : (
             <>
               <CheckCircle2 className="w-4 h-4 stroke-[2.5]" />
-              <span>J'ai effectué mon virement bancaire</span>
+              <span>Ya he realizado mi transferencia bancaria</span>
             </>
           )}
         </button>

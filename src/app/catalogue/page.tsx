@@ -10,9 +10,9 @@ import Link from "next/link"
 export const dynamic = "force-dynamic"
 
 export const metadata = {
-  title: "Catalogue Combustibles Bois, Granulés & Charbon | LeñaDirecta",
+  title: "Catálogo de Leña, Pellets y Carbón | LeñaDirecta",
   description:
-    "Découvrez notre catalogue complet : bois de chauffage sec (<20% H1), charbon de bois hexagonal qualité restaurant 5h+, granulés Din+ et bûches compressées. Tarifs directs producteur avec livraison chariot tout-terrain.",
+    "Descubre nuestro catálogo completo: leña seca (<20% H1), carbón vegetal hexagonal calidad restaurante 5h+, pellets Din+ y briquetas densificadas. Precios directos de productor con entrega en carretilla todoterreno.",
 }
 
 export default async function CataloguePage() {
@@ -29,23 +29,23 @@ export default async function CataloguePage() {
             {/* Breadcrumb */}
             <nav className="flex items-center gap-2 text-xs text-stone-400 mb-4 font-medium">
               <Link href="/" className="hover:text-amber-400">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Catalogue Combustibles</span>
+              <span className="text-stone-200">Catálogo de Combustibles</span>
             </nav>
 
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
               <div>
                 <div className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-amber-500 font-extrabold mb-2">
                   <Trees className="w-4 h-4" />
-                  <span>Exploitation &amp; Séchage Naturel</span>
+                  <span>Explotación y Secado Natural</span>
                 </div>
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-stone-100 tracking-tight">
-                  Catalogue Bois &amp; Granulés
+                  Catálogo de Leña y Pellets
                 </h1>
                 <p className="text-xs sm:text-sm text-stone-400 mt-2 max-w-xl leading-relaxed">
-                  Bûches de chêne et charme fendu séché sous abri (&lt; 20% humidité garanti), granulés 100% résineux Din+ et bûches densifiées. Palettes filmées livrées avec chariot élévateur tout-terrain.
+                  Troncos de roble y carpe partidos y secados bajo techo (&lt; 20% humedad garantizada), pellets 100% coníferas Din+ y briquetas densificadas. Palés retractilados entregados con carretilla elevadora todoterreno.
                 </p>
               </div>
 
@@ -53,12 +53,12 @@ export default async function CataloguePage() {
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 text-xs text-stone-300 bg-stone-950 border border-stone-800 p-3.5 rounded-xl">
                 <div className="flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Norme NF Bois H1</span>
+                  <span>Norma NF Leña H1</span>
                 </div>
                 <span className="hidden sm:inline text-stone-700">•</span>
                 <div className="flex items-center gap-2">
                   <Truck className="w-4 h-4 text-amber-500 shrink-0" />
-                  <span>Dépose au garage / abri</span>
+                  <span>Descarga en garaje / leñera</span>
                 </div>
               </div>
             </div>

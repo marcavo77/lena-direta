@@ -53,10 +53,10 @@ export default async function MonComptePage() {
         <div className="flex items-center justify-between gap-4 mb-6">
           <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
             <Link href="/" className="hover:text-amber-400 transition-colors">
-              Accueil
+              Inicio
             </Link>
             <span>/</span>
-            <span className="text-stone-200">Mon Compte Client</span>
+            <span className="text-stone-200">Mi Cuenta de Cliente</span>
           </nav>
           <div className="flex items-center gap-2">
             <ThemeToggle />
@@ -71,10 +71,10 @@ export default async function MonComptePage() {
             </div>
             <div>
               <h1 className="text-xl sm:text-2xl font-black text-stone-100">
-                Bienvenue, {profile.full_name || user.email}
+                Bienvenido/a, {profile.full_name || user.email}
               </h1>
               <p className="text-xs text-stone-400 mt-0.5">
-                Compte client synchronisé • {user.email}
+                Cuenta de cliente sincronizada • {user.email}
               </p>
             </div>
           </div>
@@ -85,7 +85,7 @@ export default async function MonComptePage() {
               className="inline-flex items-center gap-2 text-xs font-bold text-rose-400 hover:text-rose-300 bg-stone-900 border border-stone-800 hover:border-rose-500/30 px-4 py-2.5 rounded-xl transition-colors min-h-[44px]"
             >
               <LogOut className="w-4 h-4" />
-              <span>Se déconnecter</span>
+              <span>Cerrar sesión</span>
             </button>
           </form>
         </div>
@@ -106,22 +106,22 @@ export default async function MonComptePage() {
             <div className="bg-[#1c1917] border border-amber-500/30 rounded-2xl p-5 space-y-3.5">
               <div className="flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider">
                 <Building2 className="w-4 h-4" />
-                <span>Coordonnées Bancaires Officielles</span>
+                <span>Datos Bancarios Oficiales</span>
               </div>
               <h3 className="font-bold text-sm text-stone-100">
-                Paiement par Virement Bancaire (RIB)
+                Pago por Transferencia Bancaria
               </h3>
               <p className="text-[11px] text-stone-400 leading-relaxed">
-                Effectuez vos virements directement vers le compte de notre scierie. Vos palettes sont préparées dès constatation bancaire.
+                Realiza tus transferencias directamente a la cuenta de nuestro aserradero. Preparamos tus palés en cuanto recibimos la confirmación bancaria.
               </p>
 
               <div className="bg-stone-900 border border-stone-800 rounded-xl p-3 text-xs space-y-2 font-mono">
                 <div>
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titulaire</div>
+                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">Titular</div>
                   <div className="text-stone-200 font-semibold">Javier Valles Escriche</div>
                 </div>
                 <div>
-                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zone SEPA)</div>
+                  <div className="text-[10px] uppercase font-bold text-stone-400 font-sans">IBAN (Zona SEPA)</div>
                   <div className="text-amber-400 font-bold text-[11px] select-all">
                     ES55 0182 0564 9002 0154 6357
                   </div>
@@ -137,10 +137,10 @@ export default async function MonComptePage() {
             <div className="bg-stone-900/60 border border-stone-800 rounded-2xl p-5 text-xs text-stone-300 space-y-2">
               <div className="font-bold text-stone-100 flex items-center gap-1.5 text-emerald-400">
                 <WhatsAppIcon className="w-4 h-4 text-emerald-400" />
-                <span>Support Client &amp; Expéditions</span>
+                <span>Atención al Cliente y Envíos</span>
               </div>
               <p className="text-stone-400 text-[11px] leading-relaxed">
-                Une question sur un cubage, un accès ou un virement ? Nos conseillers répondent en direct sur WhatsApp du lundi au samedi.
+                ¿Tienes alguna duda sobre el volumen, el acceso o una transferencia? Nuestros asesores te atienden en directo por WhatsApp de lunes a sábado.
               </p>
               <a
                 href="https://wa.me/34633522345"

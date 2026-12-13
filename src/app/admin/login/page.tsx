@@ -32,7 +32,7 @@ export default function AdminLoginPage() {
         router.refresh()
       }
     } catch (err: any) {
-      setError(err?.message || "Erreur de connexion. Veuillez réessayer.")
+      setError(err?.message || "Error de conexión. Por favor, inténtalo de nuevo.")
       setLoading(false)
     }
   }
@@ -51,16 +51,16 @@ export default function AdminLoginPage() {
                 Leña<span className="text-amber-500">Directa</span>
               </span>
               <span className="block text-[11px] text-stone-400 uppercase tracking-widest font-bold">
-                Espace Direction &amp; Gestion
+                Área de Dirección y Gestión
               </span>
             </div>
           </Link>
 
           <h1 className="text-2xl font-black text-stone-100 tracking-tight mt-2">
-            Connexion Administration
+            Acceso Administración
           </h1>
           <p className="text-xs text-stone-400 mt-1.5">
-            Accès sécurisé pour la gestion du catalogue, stocks, images et descriptifs.
+            Acceso seguro para la gestión del catálogo, stock, imágenes y descripciones.
           </p>
         </div>
 
@@ -76,7 +76,7 @@ export default function AdminLoginPage() {
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
               <label className="block text-xs font-bold text-stone-300 uppercase tracking-wider mb-2">
-                Identifiant Administrateur (Email)
+                Usuario Administrador (Email)
               </label>
               <div className="relative">
                 <Mail className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -94,7 +94,7 @@ export default function AdminLoginPage() {
             <div>
               <div className="flex items-center justify-between mb-2">
                 <label className="block text-xs font-bold text-stone-300 uppercase tracking-wider">
-                  Mot de passe sécurisé
+                  Contraseña segura
                 </label>
               </div>
               <div className="relative">
@@ -118,11 +118,11 @@ export default function AdminLoginPage() {
               {loading ? (
                 <>
                   <Loader2 className="w-4 h-4 animate-spin" />
-                  <span>Vérification des accès...</span>
+                  <span>Verificando acceso...</span>
                 </>
               ) : (
                 <>
-                  <span>Accéder au Tableau de Bord</span>
+                  <span>Acceder al Panel de Control</span>
                   <ArrowRight className="w-4 h-4" />
                 </>
               )}
@@ -133,23 +133,23 @@ export default function AdminLoginPage() {
           <div className="mt-6 pt-5 border-t border-stone-800 text-[11px] text-stone-400 space-y-1">
             <div className="flex items-center gap-1.5 text-stone-300 font-semibold">
               <CheckCircle2 className="w-3.5 h-3.5 text-amber-500" />
-              <span>Compte d&apos;exploitation initial pré-configuré :</span>
+              <span>Cuenta de explotación inicial preconfigurada:</span>
             </div>
             <p className="font-mono text-stone-300 bg-stone-900 p-2 rounded-lg border border-stone-800">
-              Email : <span className="text-amber-400 font-bold">admin@lena-directa.company</span>
+              Email: <span className="text-amber-400 font-bold">admin@lena-directa.company</span>
               <br />
-              Pass : <span className="text-amber-400 font-bold">LenaDirectaAdmin2026!</span>
+              Contraseña: <span className="text-amber-400 font-bold">LenaDirectaAdmin2026!</span>
             </p>
           </div>
         </div>
 
-        {/* Retour au site */}
+        {/* Volver a la tienda */}
         <div className="text-center mt-6">
           <Link
             href="/"
             className="text-xs text-stone-400 hover:text-amber-400 transition-colors font-medium inline-flex items-center gap-1"
           >
-            <span>← Retourner à la boutique publique</span>
+            <span>← Volver a la tienda pública</span>
           </Link>
         </div>
       </div>

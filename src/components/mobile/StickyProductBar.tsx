@@ -51,7 +51,7 @@ export function StickyProductBar({ product }: StickyProductBarProps) {
           className="min-h-[44px] px-4 py-2.5 rounded-lg text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all bg-amber-500 hover:bg-amber-400 text-stone-950 uppercase tracking-wider shadow-md shrink-0"
         >
           <ShieldCheck className="w-4 h-4 stroke-[2.5]" />
-          <span>Gérer (Admin)</span>
+          <span>Gestionar (Admin)</span>
         </Link>
       ) : (
         <div className="flex items-center gap-1.5 shrink-0">
@@ -59,8 +59,8 @@ export function StickyProductBar({ product }: StickyProductBarProps) {
           <button
             type="button"
             onClick={handleAdd}
-            aria-label="Ajouter au panier"
-            title={added ? "Ajouté !" : "Ajouter au panier"}
+            aria-label="Añadir al carrito"
+            title={added ? "¡Añadido!" : "Añadir al carrito"}
             className={`min-h-[44px] min-w-[44px] p-2 rounded-lg flex items-center justify-center border active:scale-95 transition-all ${
               added
                 ? "bg-emerald-600 text-white border-emerald-500"
@@ -81,7 +81,7 @@ export function StickyProductBar({ product }: StickyProductBarProps) {
             className="min-h-[44px] px-3.5 py-2.5 rounded-lg text-xs font-black flex items-center justify-center gap-1.5 active:scale-95 transition-all bg-amber-500 hover:bg-amber-400 text-stone-950 shadow-md"
           >
             <ArrowRight className="w-4 h-4 stroke-[2.5]" />
-            <span>Commander</span>
+            <span>Pedir</span>
           </button>
         </div>
       )}

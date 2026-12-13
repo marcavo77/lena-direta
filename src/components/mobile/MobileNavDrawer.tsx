@@ -118,7 +118,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
       <button
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Ouvrir le menu de navigation"
+        aria-label="Abrir el menú de navegación"
         aria-expanded={open}
         className="lg:hidden w-11 h-11 rounded-xl bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-200 hover:text-amber-400 hover:border-amber-500/40 transition-colors shrink-0"
       >
@@ -133,7 +133,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
             className="fixed inset-0 z-[100] flex justify-end"
             role="dialog"
             aria-modal="true"
-            aria-label="Menu principal de navigation"
+            aria-label="Menú principal de navegación"
           >
             {/* Voile sombre d'arrière-plan (Backdrop) */}
             <div
@@ -165,7 +165,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                   <button
                     type="button"
                     onClick={closeMenu}
-                    aria-label="Fermer le menu"
+                    aria-label="Cerrar el menú"
                     className="w-9 h-9 rounded-lg bg-stone-900 border border-stone-800 flex items-center justify-center text-stone-300 hover:text-stone-100 active:scale-95 transition-all"
                   >
                     <X className="w-5 h-5" />
@@ -186,7 +186,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                 >
                   <div className="flex items-center gap-2">
                     <Warehouse className="w-4 h-4" />
-                    <span>Choisir mon entrepôt (Drive)</span>
+                    <span>Elegir mi almacén (Drive)</span>
                   </div>
                   <span className="text-[10px] uppercase font-black bg-amber-500 text-stone-950 px-1.5 py-0.5 rounded">
                     -40 €
@@ -204,9 +204,9 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                       >
                         <div className="flex items-center gap-2">
                           <Flame className="w-4 h-4 text-amber-400 shrink-0" />
-                          <span>Administration Scierie</span>
+                          <span>Administración Aserradero</span>
                         </div>
-                        <span className="text-[10px] bg-amber-500 text-stone-950 px-2 py-0.5 rounded font-black">Accéder</span>
+                        <span className="text-[10px] bg-amber-500 text-stone-950 px-2 py-0.5 rounded font-black">Acceder</span>
                       </Link>
                     ) : (
                       <Link
@@ -218,7 +218,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                           <User className="w-4 h-4 text-emerald-400 shrink-0" />
                           <span className="truncate">{user.email}</span>
                         </div>
-                        <span className="text-[10px] text-amber-400 font-bold shrink-0">Mon Compte →</span>
+                        <span className="text-[10px] text-amber-400 font-bold shrink-0">Mi Cuenta →</span>
                       </Link>
                     )}
 
@@ -228,7 +228,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                       className="w-full flex items-center justify-center gap-2 p-2 rounded-lg text-rose-400 hover:bg-stone-900 text-xs font-semibold"
                     >
                       <LogOut className="w-3.5 h-3.5" />
-                      <span>Se déconnecter</span>
+                      <span>Cerrar sesión</span>
                     </button>
                   </div>
                 ) : (
@@ -238,7 +238,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     className="w-full flex items-center justify-center gap-2 p-3 rounded-xl bg-stone-900 border border-stone-800 text-stone-200 font-bold text-xs hover:border-amber-500 transition-colors"
                   >
                     <User className="w-4 h-4 text-amber-500" />
-                    <span>Se connecter / Créer un compte</span>
+                    <span>Iniciar sesión / Crear una cuenta</span>
                   </Link>
                 )}
               </div>
@@ -251,7 +251,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                   onClick={closeMenu}
                   className="block p-3 rounded-xl font-bold uppercase tracking-wider text-amber-400 hover:bg-stone-900 transition-colors bg-stone-900/40 border border-stone-800/60"
                 >
-                  Toute la Boutique
+                  Toda la Tienda
                 </Link>
 
                 {/* Accordéon 1 : Bois de chauffage */}
@@ -261,7 +261,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("bois-chauffage")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Bois de Chauffage</span>
+                    <span>Leña de Calefacción</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "bois-chauffage" ? "rotate-180 text-amber-400" : ""
@@ -275,28 +275,28 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Tout voir en Bois de Chauffage →
+                        Ver todo en Leña →
                       </Link>
                       <Link
                         href="/produit/bois-de-chauffage-25cm-palette-2-steres"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Bûches 25 cm (2 Stères)
+                        Troncos 25 cm (2 Estéreos)
                       </Link>
                       <Link
                         href="/produit/chene-charme-33cm-palette-3-steres"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Bûches 33 cm (3 Stères standard)
+                        Troncos 33 cm (3 Estéreos estándar)
                       </Link>
                       <Link
                         href="/produit/chene-hetre-50cm-palette-4-steres"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Bûches 50 cm (4 Stères grandes cheminées)
+                        Troncos 50 cm (4 Estéreos chimeneas grandes)
                       </Link>
                     </div>
                   )}
@@ -309,7 +309,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("bois-compresse")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Bois Compressé</span>
+                    <span>Leña Comprimida</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "bois-compresse" ? "rotate-180 text-amber-400" : ""
@@ -323,28 +323,28 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Tout voir en Bois Compressé →
+                        Ver todo en Leña Comprimida →
                       </Link>
                       <Link
                         href="/produit/buches-compressees-jour-palette-96-packs"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Bûches densifiées de jour (Haute chaleur)
+                        Briquetas densificadas de día (Alto calor)
                       </Link>
                       <Link
                         href="/produit/buches-compressees-nuit-pack-96-packs"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Bûches de nuit longue durée (Braise 8h)
+                        Briquetas de noche larga duración (Brasa 8h)
                       </Link>
                       <Link
                         href="/produit/paves-bois-compresse-100-chene-palette"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Pavés de bois compressé 100% chêne
+                        Bloques de madera comprimida 100% roble
                       </Link>
                     </div>
                   )}
@@ -357,7 +357,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("granules")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Granulés de Bois / Pellets</span>
+                    <span>Pellets de Madera</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "granules" ? "rotate-180 text-amber-400" : ""
@@ -371,21 +371,21 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Tout voir en Granulés &amp; Pellets →
+                        Ver todo en Pellets →
                       </Link>
                       <Link
                         href="/produit/pellets-granules-din-plus-palette-66-sacs"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Palette de 66 sacs de 15 kg (Din+)
+                        Palé de 66 sacos de 15 kg (Din+)
                       </Link>
                       <Link
                         href="/produit/granules-vrac-camion-souffleur-tonne"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Granulés vrac camion souffleur (silos)
+                        Pellets a granel camión cisterna (silos)
                       </Link>
                     </div>
                   )}
@@ -398,7 +398,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("charbon")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Charbon de Bois (Pro &amp; Resto)</span>
+                    <span>Carbón Vegetal (Pro y Hostelería)</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "charbon" ? "rotate-180 text-amber-400" : ""
@@ -412,35 +412,35 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Tout voir en Charbon de Bois →
+                        Ver todo en Carbón Vegetal →
                       </Link>
                       <Link
                         href="/produit/charbon-de-bois-hexagonal-extrude-sac-10kg"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Charbon Hexagonal Resto 10 kg (Trou central)
+                        Carbón Hexagonal Hostelería 10 kg (Orificio central)
                       </Link>
                       <Link
                         href="/produit/pack-duo-20kg-charbon-hexagonal-haute-performance"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Pack Duo 20 kg (2 x 10 kg)
+                        Pack Dúo 20 kg (2 x 10 kg)
                       </Link>
                       <Link
                         href="/produit/palette-pro-charbon-hexagonal-extrude-1000kg"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Palette Pro 1 Tonne (100 sacs de 10 kg)
+                        Palé Pro 1 Tonelada (100 sacos de 10 kg)
                       </Link>
                       <Link
                         href="/produit/charbon-de-bois-artisanal-chene-charme-sac-50l"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Charbon Artisanal Français (Sac 50L)
+                        Carbón Vegetal Artesanal (Saco 50L)
                       </Link>
                     </div>
                   )}
@@ -453,7 +453,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("poeles")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Poêles à Bois &amp; Cuisinières</span>
+                    <span>Estufas y Cocinas de Leña</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "poeles" ? "rotate-180 text-amber-400" : ""
@@ -467,35 +467,35 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Tout voir en Poêles à Bois →
+                        Ver todo en Estufas de Leña →
                       </Link>
                       <Link
                         href="/produit/poele-a-bois-avec-four-integre-gourmet-9kw"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Poêle avec Four Intégré Gourmet 9 kW
+                        Estufa con Horno Integrado Gourmet 9 kW
                       </Link>
                       <Link
                         href="/produit/poele-cuisiniere-grand-four-panoramique-11kw"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Cuisinière Grand Four 11 kW (Bûches 50cm)
+                        Cocina de Leña Gran Horno 11 kW (Troncos 50cm)
                       </Link>
                       <Link
                         href="/produit/poele-a-bois-fonte-scandinave-epure-7kw"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Poêle Scandinave Fonte 7 kW
+                        Estufa Escandinava Fundición 7 kW
                       </Link>
                       <Link
                         href="/produit/poele-a-granules-etanche-connecte-wifi-9kw"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Poêle à Granulés Étanche WiFi 9 kW
+                        Estufa de Pellets Estanca WiFi 9 kW
                       </Link>
                     </div>
                   )}
@@ -508,7 +508,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                     onClick={() => toggleSection("infos")}
                     className="w-full p-3.5 flex items-center justify-between font-bold text-stone-200 uppercase tracking-wider text-xs"
                   >
-                    <span>Infos Pratiques</span>
+                    <span>Información Práctica</span>
                     <ChevronDown
                       className={`w-4 h-4 text-stone-400 transition-transform ${
                         expandedSection === "infos" ? "rotate-180 text-amber-400" : ""
@@ -522,28 +522,28 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded bg-stone-900 font-bold text-amber-400"
                       >
-                        Centre d&apos;aide &amp; FAQ complète →
+                        Centro de ayuda y FAQ completa →
                       </Link>
                       <Link
                         href="/#simulateur"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Calculateur de stères en m³
+                        Calculadora de estéreos a m³
                       </Link>
                       <Link
                         href="/livraison-et-acces"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Conditions d&apos;accès camion 19T
+                        Condiciones de acceso camión 19T
                       </Link>
                       <Link
                         href="/guide-du-bois"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Méthode d&apos;allumage Top-Down
+                        Método de encendido Top-Down
                       </Link>
                     </div>
                   )}
@@ -555,7 +555,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                   onClick={closeMenu}
                   className="flex items-center justify-between p-3 rounded-xl border border-stone-800 font-bold uppercase tracking-wider text-stone-200 hover:bg-stone-900 hover:text-amber-400 transition-colors bg-stone-900/30"
                 >
-                  <span>Nos 4 Dépôts Drive</span>
+                  <span>Nuestros 4 Almacenes Drive</span>
                   <span className="text-[10px] font-black bg-amber-500 text-stone-950 px-2 py-0.5 rounded">
                     -40 €
                   </span>
@@ -569,7 +569,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                 >
                   <span className="flex items-center gap-2">
                     <Mail className="w-4 h-4 text-amber-500" />
-                    <span>Contact &amp; Assistance Scierie</span>
+                    <span>Contacto y Asistencia Aserradero</span>
                   </span>
                   <span className="text-[10px] text-amber-500 font-bold bg-amber-500/10 px-2 py-0.5 rounded normal-case tracking-normal">
                     Email
@@ -597,14 +597,14 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        L'Exploitation &amp; Scierie
+                        Explotación y Aserradero
                       </Link>
                       <Link
                         href="/qui-sommes-nous"
                         onClick={closeMenu}
                         className="block py-1.5 px-2 rounded hover:bg-stone-800 hover:text-amber-400"
                       >
-                        Nos Forêts Françaises Certifiées PEFC
+                        Nuestros Bosques Certificados PEFC
                       </Link>
                       <Link
                         href="/contact"
@@ -613,10 +613,10 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
                       >
                         <span className="flex items-center gap-2">
                           <Mail className="w-3.5 h-3.5 text-amber-500" />
-                          <span>Contact &amp; Envoi d&apos;email</span>
+                          <span>Contacto y Envío de email</span>
                         </span>
                         <span className="text-[10px] text-amber-500 font-bold bg-amber-500/10 px-1.5 py-0.5 rounded">
-                          Formulaire
+                          Formulario
                         </span>
                       </Link>
                     </div>
@@ -638,7 +638,7 @@ export function MobileNavDrawer({ onOpenWarehouseModal }: MobileNavDrawerProps) 
 
                 <div className="text-center text-[10px] text-stone-400 pt-1 flex items-center justify-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Avis Vérifiés 4.8/5 • Bois sec garanti H1</span>
+                  <span>Opiniones Verificadas 4.8/5 • Leña seca garantizada H1</span>
                 </div>
               </div>
             </div>

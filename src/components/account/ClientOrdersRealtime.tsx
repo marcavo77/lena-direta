@@ -18,42 +18,42 @@ interface ClientOrdersRealtimeProps {
 function getOrderStatusInfo(ord: Order) {
   if (ord.status === "cancelled") {
     return {
-      label: "Annulée",
+      label: "Cancelado",
       badgeClass: "bg-rose-500/10 border-rose-500/30 text-rose-400",
     }
   }
   if (ord.status === "delivered") {
     return {
-      label: "Livrée à domicile",
+      label: "Entregado a domicilio",
       badgeClass: "bg-emerald-600/20 border-emerald-500/40 text-emerald-300",
     }
   }
   if (ord.status === "out_for_delivery") {
     return {
-      label: "En cours de livraison",
+      label: "En reparto",
       badgeClass: "bg-purple-500/10 border-purple-500/30 text-purple-300",
     }
   }
   if (ord.status === "preparing") {
     return {
-      label: "En préparation hangar",
+      label: "En preparación en almacén",
       badgeClass: "bg-sky-500/10 border-sky-500/30 text-sky-300",
     }
   }
   if (ord.status === "paid" || ord.payment_status === "paid") {
     return {
-      label: "Paiement Validé • En Préparation",
+      label: "Pago Validado • En Preparación",
       badgeClass: "bg-emerald-500/10 border-emerald-500/30 text-emerald-400",
     }
   }
   if (ord.status === "payment_notified" || ord.payment_status === "transfer_notified") {
     return {
-      label: "Virement signalé • Vérification scierie",
+      label: "Transferencia notificada • Verificando",
       badgeClass: "bg-amber-500/20 border-amber-500/40 text-amber-300",
     }
   }
   return {
-    label: "En attente de virement",
+    label: "Pendiente de transferencia",
     badgeClass: "bg-stone-800 border-stone-700 text-stone-300",
   }
 }
@@ -137,21 +137,21 @@ export function ClientOrdersRealtime({
         <div className="flex items-center gap-2.5">
           <Package className="w-5 h-5 text-amber-500" />
           <h2 className="font-bold text-base text-stone-100">
-            Mes Commandes &amp; Livraisons ({orders.length})
+            Mis Pedidos y Entregas ({orders.length})
           </h2>
           <span
             className="hidden sm:inline-flex items-center gap-1.5 text-[10px] font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full"
-            title="Les statuts se mettent à jour automatiquement en direct"
+            title="Los estados se actualizan automáticamente en tiempo real"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            <span>En direct</span>
+            <span>En directo</span>
           </span>
         </div>
         <Link
           href="/catalogue"
           className="text-xs text-amber-400 hover:text-amber-300 font-bold"
         >
-          Commander du bois
+          Pedir leña
         </Link>
       </div>
 
@@ -161,17 +161,17 @@ export function ClientOrdersRealtime({
             <Truck className="w-6 h-6" />
           </div>
           <div className="text-sm font-semibold text-stone-300">
-            Vous n&apos;avez pas encore passé de commande
+            Todavía no has realizado ningún pedido
           </div>
           <p className="text-xs text-stone-500 max-w-sm mx-auto">
-            Découvrez nos stères de chêne séché sous abri (&lt; 20% humidité) et nos granulés de bois Din+.
+            Descubre nuestros estéreos de roble secado bajo cubierta (&lt; 20% humedad) y nuestros pellets de madera Din+.
           </p>
           <div className="pt-2">
             <Link
               href="/catalogue"
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs px-5 py-2.5 rounded-xl transition-all uppercase tracking-wider"
             >
-              <span>Voir le catalogue de bois</span>
+              <span>Ver el catálogo de leña</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -200,7 +200,7 @@ export function ClientOrdersRealtime({
                       </span>
                     </div>
                     <span className="text-[11px] text-stone-400 mt-0.5 block">
-                      Passée le {new Date(ord.created_at).toLocaleDateString("fr-FR")}
+                      Realizado el {new Date(ord.created_at).toLocaleDateString("es-ES")}
                     </span>
                   </div>
 
@@ -208,7 +208,7 @@ export function ClientOrdersRealtime({
                     <div className="font-black text-stone-100 text-base">
                       {formatPrice(ord.total_cents)}
                     </div>
-                    <span className="text-[11px] text-stone-500">TTC (TVA 10%)</span>
+                    <span className="text-[11px] text-stone-500">IVA incluido (10%)</span>
                   </div>
                 </div>
 
@@ -217,7 +217,7 @@ export function ClientOrdersRealtime({
                   {ordItems.map((it, idx) => (
                     <div key={idx} className="flex justify-between text-[11px]">
                       <span>{it.name}</span>
-                      <span className="text-stone-400 font-semibold">Qté : {it.quantity}</span>
+                      <span className="text-stone-400 font-semibold">Cant.: {it.quantity}</span>
                     </div>
                   ))}
                 </div>
@@ -249,7 +249,7 @@ export function ClientOrdersRealtime({
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 hover:text-amber-300"
                   >
                     <FileText className="w-3.5 h-3.5" />
-                    <span>Voir le reçu &amp; instructions RIB</span>
+                    <span>Ver recibo y datos bancarios</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>

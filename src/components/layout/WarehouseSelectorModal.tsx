@@ -17,32 +17,32 @@ export interface WarehouseOption {
 export const WAREHOUSES: WarehouseOption[] = [
   {
     id: "nangis-77",
-    name: "Dépôt Central & Exploitation",
-    address: "Carretera de Vilanova a l'Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelone, Espagne",
-    hours: "Lun - Sam : 08h00 - 18h00",
-    distanceInfo: "Stock direct scierie (Palettes & Granulés)",
+    name: "Almacén Central y Explotación",
+    address: "Carretera de Vilanova a l'Arboç, Km. 2, 08800 Vilanova i la Geltrú, Barcelona, España",
+    hours: "Lun - Sáb : 08:00 - 18:00",
+    distanceInfo: "Stock directo de aserradero (Palés y Pellets)",
     isCentral: true,
   },
   {
     id: "melun-77",
-    name: "Dépôt Relais Melun Sud (77)",
+    name: "Almacén Melun Sur (77)",
     address: "Zone Industrielle de Vaux-le-Pénil, 77000 Melun",
-    hours: "Lun - Ven : 08h30 - 17h30",
-    distanceInfo: "Accès remorque et camionnette",
+    hours: "Lun - Vie : 08:30 - 17:30",
+    distanceInfo: "Acceso para remolques y furgonetas",
   },
   {
     id: "meaux-77",
-    name: "Dépôt Relais Meaux Nord (77)",
+    name: "Almacén Meaux Norte (77)",
     address: "Avenue des Sablons Bouillants, 77100 Meaux",
-    hours: "Lun - Ven : 08h30 - 17h30",
-    distanceInfo: "Chargement au transpalette",
+    hours: "Lun - Vie : 08:30 - 17:30",
+    distanceInfo: "Carga con transpaleta",
   },
   {
     id: "evry-91",
-    name: "Dépôt Relais Évry / Corbeil (91)",
+    name: "Almacén Évry / Corbeil (91)",
     address: "Avenue des Roissy-Hauts, 91100 Corbeil-Essonnes",
-    hours: "Lun - Ven : 08h00 - 17h00",
-    distanceInfo: "Proche Francilienne (N104)",
+    hours: "Lun - Vie : 08:00 - 17:00",
+    distanceInfo: "Cerca de la N104",
   },
 ]
 
@@ -113,7 +113,7 @@ export function WarehouseSelectorModal({ isOpen, onClose }: WarehouseSelectorMod
       className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-stone-950/80 backdrop-blur-sm animate-in fade-in duration-200"
       role="dialog"
       aria-modal="true"
-      aria-label="Choisir mon entrepôt de retrait"
+      aria-label="Elegir mi almacén de recogida"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose()
       }}
@@ -130,10 +130,10 @@ export function WarehouseSelectorModal({ isOpen, onClose }: WarehouseSelectorMod
             </div>
             <div>
               <h3 className="font-bold text-base text-stone-100">
-                Choisir mon entrepôt de retrait (Drive)
+                Elegir mi almacén de recogida (Drive)
               </h3>
               <p className="text-xs text-stone-400">
-                Économisez 40 € par palette en venant charger directement
+                Ahorra 40 € por palé viniendo a cargar directamente
               </p>
             </div>
           </div>
@@ -186,7 +186,7 @@ export function WarehouseSelectorModal({ isOpen, onClose }: WarehouseSelectorMod
                   </div>
                 ) : (
                   <div className="text-stone-500 hover:text-stone-300 text-xs shrink-0 mt-1">
-                    Choisir
+                    Elegir
                   </div>
                 )}
               </button>
@@ -196,14 +196,14 @@ export function WarehouseSelectorModal({ isOpen, onClose }: WarehouseSelectorMod
 
         {/* Option Alternative : Livraison à domicile */}
         <div className="pt-3 border-t border-stone-800 flex items-center justify-between text-xs">
-          <span className="text-stone-400">Vous préférez être livré chez vous ?</span>
+          <span className="text-stone-400">¿Prefieres recibirlo en tu domicilio?</span>
           <button
             type="button"
             onClick={handleSwitchToDelivery}
             className="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-1 transition-colors"
           >
             <Truck className="w-3.5 h-3.5" />
-            <span>Passer en livraison camion</span>
+            <span>Cambiar a envío con camión</span>
           </button>
         </div>
       </div>

@@ -20,9 +20,9 @@ import {
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon"
 
 export const metadata = {
-  title: "Infos Pratiques, Guides & FAQ Bois de Chauffage | LeñaDirecta",
+  title: "Información Práctica, Guías y Preguntas Frecuentes | LeñaDirecta",
   description:
-    "Tous nos conseils pratiques : stockage du bois sec, allumage inversé Top-Down, accès camion 19T et modalités de paiement par virement bancaire.",
+    "Todos nuestros consejos prácticos: almacenaje de la leña seca, encendido invertido Top-Down, acceso de camión 19T y formas de pago por transferencia bancaria.",
 }
 
 export default function InfosPratiquesPage() {
@@ -36,10 +36,10 @@ export default function InfosPratiquesPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Infos Pratiques &amp; Guides</span>
+              <span className="text-stone-200">Información Práctica y Guías</span>
             </nav>
           </div>
         </div>
@@ -50,15 +50,15 @@ export default function InfosPratiquesPage() {
             <div className="max-w-3xl space-y-4">
               <div className="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">
                 <HelpCircle className="w-4 h-4 text-amber-500" />
-                <span>Centre de Ressources &amp; Conseils d&apos;Atelier</span>
+                <span>Centro de Recursos y Consejos de Taller</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                Infos Pratiques &amp; <span className="text-amber-500">Guides Métier</span>
+                Información Práctica y <span className="text-amber-500">Guías Técnicas</span>
               </h1>
 
               <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
-                Tout ce qu&apos;il faut savoir pour bien choisir son combustible, préparer l&apos;accès de notre camion porteur 19T, stocker votre bois sans reprise d&apos;humidité et régler votre commande en toute sécurité.
+                Todo lo que necesitas saber para elegir bien tu combustible, preparar el acceso de nuestro camión rígido 19T, almacenar tu leña sin que coja humedad y abonar tu pedido con total seguridad.
               </p>
             </div>
           </div>
@@ -75,10 +75,10 @@ export default function InfosPratiquesPage() {
                 <Ruler className="w-5 h-5" />
               </div>
               <h3 className="font-bold text-stone-100 group-hover:text-amber-400 transition-colors text-sm">
-                Calculateur de Stères
+                Calculadora de Estéreos
               </h3>
               <p className="text-stone-400 text-xs leading-relaxed">
-                Estimez le volume de bois nécessaire pour votre hiver selon votre surface et isolation.
+                Estima el volumen de leña necesario para tu invierno según tu superficie y aislamiento.
               </p>
             </Link>
 
@@ -90,10 +90,10 @@ export default function InfosPratiquesPage() {
                 <Truck className="w-5 h-5" />
               </div>
               <h3 className="font-bold text-stone-100 group-hover:text-amber-400 transition-colors text-sm">
-                Livraison &amp; Accès Camion 19T
+                Entrega y Acceso Camión 19T
               </h3>
               <p className="text-stone-400 text-xs leading-relaxed">
-                Gabarits de voirie, dépose au chariot tout-terrain et prise de rendez-vous téléphonique.
+                Dimensiones de vía, descarga con carretilla todoterreno y cita previa telefónica.
               </p>
             </Link>
 
@@ -105,10 +105,10 @@ export default function InfosPratiquesPage() {
                 <Flame className="w-5 h-5" />
               </div>
               <h3 className="font-bold text-stone-100 group-hover:text-amber-400 transition-colors text-sm">
-                Allumage Top-Down &amp; Stockage
+                Encendido Top-Down y Almacenaje
               </h3>
               <p className="text-stone-400 text-xs leading-relaxed">
-                Méthode sans fumée pour préserver le tirage, garder la vitre propre et économiser 20% de bois.
+                Método sin humo para cuidar el tiro, mantener el cristal limpio y ahorrar un 20% de leña.
               </p>
             </Link>
 
@@ -120,10 +120,10 @@ export default function InfosPratiquesPage() {
                 <Warehouse className="w-5 h-5" />
               </div>
               <h3 className="font-bold text-stone-100 group-hover:text-amber-400 transition-colors text-sm">
-                Nos 4 Dépôts Drive
+                Nuestros 4 Almacenes Drive
               </h3>
               <p className="text-stone-400 text-xs leading-relaxed">
-                Venez retirer directement vos palettes avec votre remorque et économisez 40 € par palette.
+                Ven a recoger directamente tus palés con tu remolque y ahorra 40 € por palé.
               </p>
             </Link>
           </div>
@@ -133,13 +133,13 @@ export default function InfosPratiquesPage() {
         <section className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-6">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="text-xs font-bold uppercase tracking-widest text-amber-500">
-              Questions Fréquentes
+              Preguntas Frecuentes
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-stone-100">
-              Foire Aux Questions de nos Clients
+              Preguntas Frecuentes de Nuestros Clientes
             </h2>
             <p className="text-xs sm:text-sm text-stone-400">
-              Retrouvez toutes les réponses aux questions logistiques, techniques et financières.
+              Encuentra todas las respuestas a las dudas logísticas, técnicas y de pago.
             </p>
           </div>
 
@@ -148,10 +148,10 @@ export default function InfosPratiquesPage() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 space-y-2">
               <h3 className="font-bold text-stone-100 text-base flex items-center gap-2">
                 <Building2 className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>Comment régler ma commande de bois ou granulés ?</span>
+                <span>¿Cómo puedo pagar mi pedido de leña o pellets?</span>
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Le moyen de règlement privilégié et le plus économique est le <strong>Virement Bancaire direct (RIB / SEPA)</strong> vers notre compte d&apos;exploitation officiel. Dès validation de votre panier, vous recevez les coordonnées complètes (IBAN, BIC) ainsi que votre référence unique de commande (<code className="text-amber-400 bg-stone-900 px-1 py-0.5 rounded font-mono">LD-2026-XXXX</code>) à reporter. Nous proposons également l&apos;option Acompte 30% par virement avec solde à la livraison, ainsi que le paiement sécurisé par Carte Bancaire.
+                El método de pago preferente y más económico es la <strong>Transferencia Bancaria directa (IBAN / SEPA)</strong> a nuestra cuenta oficial de explotación. Al confirmar tu carrito, recibirás los datos completos (IBAN, BIC) así como tu referencia única de pedido (<code className="text-amber-400 bg-stone-900 px-1 py-0.5 rounded font-mono">LD-2026-XXXX</code>) para indicar en el concepto. También ofrecemos la opción de Señal del 30% por transferencia con el resto a la entrega, además del pago seguro con Tarjeta Bancaria.
               </p>
             </div>
 
@@ -159,10 +159,10 @@ export default function InfosPratiquesPage() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 space-y-2">
               <h3 className="font-bold text-stone-100 text-base flex items-center gap-2">
                 <Truck className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>Comment se déroule la prise de rendez-vous pour la livraison ?</span>
+                <span>¿Cómo se concierta la cita para la entrega?</span>
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Dès que votre commande est validée et préparée sous hangar, notre transporteur prend contact avec vous par téléphone au moins 24 à 48 heures avant l&apos;expédition. Vous déterminez ensemble le jour exact ainsi que le créneau de demi-journée (Matin 8h-13h ou Après-midi 13h-18h). Le chauffeur vous contacte de nouveau 30 minutes avant son arrivée sur site.
+                En cuanto tu pedido esté confirmado y preparado bajo cubierta, nuestro transportista se pondrá en contacto contigo por teléfono al menos 24 a 48 horas antes del envío. Acordaréis juntos el día exacto y la franja de media jornada (Mañana 8:00-13:00 o Tarde 13:00-18:00). El conductor volverá a llamarte 30 minutos antes de su llegada.
               </p>
             </div>
 
@@ -170,10 +170,10 @@ export default function InfosPratiquesPage() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 space-y-2">
               <h3 className="font-bold text-stone-100 text-base flex items-center gap-2">
                 <Droplet className="w-4 h-4 text-sky-400 shrink-0" />
-                <span>Comment s&apos;assurer que le bois est bien sec (&lt; 20% humidité) ?</span>
+                <span>¿Cómo garantizáis que la leña está bien seca (&lt; 20% humedad)?</span>
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Notre bois est fendu dès l&apos;abattage et entreposé sous nos hangars de stockage ventilés pendant 18 à 24 mois. Avant chaque chargement de palette dans le camion, nos préparateurs effectuent un contrôle à cœur avec un humidimètre professionnel à pointes. Si une bûche dépasse 20% d&apos;humidité, le lot n&apos;est pas expédié.
+                Nuestra madera se parte tras la tala y se almacena bajo nuestras naves ventiladas durante 18 a 24 meses. Antes de cargar cada palé en el camión, nuestros operarios realizan un control en el corazón del tronco con un higrómetro profesional de puntas. Si un tronco supera el 20% de humedad, el lote no se envía.
               </p>
             </div>
 
@@ -181,10 +181,10 @@ export default function InfosPratiquesPage() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 space-y-2">
               <h3 className="font-bold text-stone-100 text-base flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Le chariot peut-il rouler sur une allée en gravier ou une pelouse ?</span>
+                <span>¿Puede la carretilla circular por un camino de grava o césped?</span>
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Oui. Contrairement aux simples transpalettes manuels qui se bloquent immédiatement sur les cailloux, notre matériel est un chariot élévateur tout-terrain motorisé muni de pneus larges basse pression. Il traverse sans difficulté les allées en graviers compactés, les pavés et les terrains herbeux fermes pour déposer la palette au plus près de votre lieu de stockage.
+                Sí. A diferencia de las transpaletas manuales convencionales que se bloquean de inmediato con las piedras, nuestro equipo es una carretilla elevadora todoterreno motorizada con neumáticos anchos de baja presión. Atraviesa sin dificultad caminos de grava compactada, adoquines y terrenos de hierba firme para dejar el palé lo más cerca posible de tu zona de almacenaje.
               </p>
             </div>
 
@@ -192,10 +192,10 @@ export default function InfosPratiquesPage() {
             <div className="bg-[#1c1917] border border-stone-800 rounded-2xl p-6 space-y-2">
               <h3 className="font-bold text-stone-100 text-base flex items-center gap-2">
                 <Warehouse className="w-4 h-4 text-amber-500 shrink-0" />
-                <span>Les palettes en bois sont-elles consignées ? Que dois-je en faire ?</span>
+                <span>¿Los palés de madera tienen fianza? ¿Qué debo hacer con ellos?</span>
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">
-                Les palettes en bois utilisées pour le transport de nos bûches et sacs de granulés sont des palettes perdues non consignées. Elles vous appartiennent. Vous pouvez les conserver pour isoler vos stères du sol humide, ou les débiter pour les utiliser comme bois d&apos;allumage (bois brut non traité). Lors d&apos;une livraison ultérieure, le chauffeur peut également les reprendre gratuitement sur simple demande.
+                Los palés de madera utilizados para transportar nuestros troncos y sacos de pellets son palés perdidos sin fianza. Son de tu propiedad. Puedes conservarlos para aislar tu leña del suelo húmedo o cortarlos para usarlos como madera de encendido (madera natural sin tratar). En una entrega posterior, el conductor también puede retirarlos gratuitamente si lo solicitas.
               </p>
             </div>
           </div>
@@ -207,13 +207,13 @@ export default function InfosPratiquesPage() {
             <div className="space-y-1">
               <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase tracking-wider">
                 <WhatsAppIcon className="w-4 h-4" />
-                <span>Besoin d&apos;un conseil personnalisé ?</span>
+                <span>¿Necesitas asesoramiento personalizado?</span>
               </div>
               <h3 className="text-lg sm:text-xl font-bold text-stone-100">
-                Nos conseillers forestiers sont à votre écoute
+                Nuestros asesores forestales están a tu disposición
               </h3>
               <p className="text-xs text-stone-400">
-                Du lundi au samedi de 8h00 à 19h00 sur WhatsApp au <strong>+34 633 52 23 45</strong> ou par formulaire en ligne.
+                De lunes a sábado de 8:00 a 19:00 por WhatsApp en el <strong>+34 633 52 23 45</strong> o mediante formulario online.
               </p>
             </div>
 
@@ -221,7 +221,7 @@ export default function InfosPratiquesPage() {
               href="/contact"
               className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-stone-950 font-black px-6 py-3.5 rounded-xl text-xs uppercase tracking-wider transition-all shrink-0 min-h-[44px]"
             >
-              <span>Contacter la scierie</span>
+              <span>Contactar con el aserradero</span>
               <ChevronRight className="w-4 h-4" />
             </Link>
           </div>

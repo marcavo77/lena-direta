@@ -10,18 +10,18 @@ export interface Language {
 }
 
 export const SUPPORTED_LANGUAGES: Language[] = [
-  { code: "es", name: "Espagnol", nativeName: "Español" },
-  { code: "fr", name: "Français", nativeName: "Français" },
-  { code: "en", name: "Anglais", nativeName: "English" },
-  { code: "pt", name: "Portugais", nativeName: "Português" },
-  { code: "de", name: "Allemand", nativeName: "Deutsch" },
-  { code: "it", name: "Italien", nativeName: "Italiano" },
-  { code: "nl", name: "Néerlandais", nativeName: "Nederlands" },
-  { code: "pl", name: "Polonais", nativeName: "Polski" },
-  { code: "ro", name: "Roumain", nativeName: "Română" },
-  { code: "cs", name: "Tchèque", nativeName: "Čeština" },
-  { code: "uk", name: "Ukrainien", nativeName: "Українська" },
-  { code: "ar", name: "Arabe", nativeName: "العربية" },
+  { code: "es", name: "Español", nativeName: "Español" },
+  { code: "fr", name: "Francés", nativeName: "Français" },
+  { code: "en", name: "Inglés", nativeName: "English" },
+  { code: "pt", name: "Portugués", nativeName: "Português" },
+  { code: "de", name: "Alemán", nativeName: "Deutsch" },
+  { code: "it", name: "Italiano", nativeName: "Italiano" },
+  { code: "nl", name: "Neerlandés", nativeName: "Nederlands" },
+  { code: "pl", name: "Polaco", nativeName: "Polski" },
+  { code: "ro", name: "Rumano", nativeName: "Română" },
+  { code: "cs", name: "Checo", nativeName: "Čeština" },
+  { code: "uk", name: "Ucraniano", nativeName: "Українська" },
+  { code: "ar", name: "Árabe", nativeName: "العربية" },
 ]
 
 /**
@@ -208,26 +208,27 @@ export function LanguageSelector({
   useEffect(() => {
     setMounted(true)
 
-    // Détecter la langue actuelle depuis googtrans ou localStorage
+    let activeLang = "es"
     const savedCookie = getCookie("googtrans")
     if (savedCookie) {
-      const match = savedCookie.match(/\/fr\/([a-z]{2})/i)
+      const match = savedCookie.match(/\/(?:es|fr)\/([a-z]{2})/i)
       if (match && match[1]) {
         const code = match[1].toLowerCase()
         if (SUPPORTED_LANGUAGES.some((l) => l.code === code)) {
-          setCurrentLang(code)
+          activeLang = code
         }
       }
     } else {
       const stored = localStorage.getItem("preferred_lang")
       if (stored && SUPPORTED_LANGUAGES.some((l) => l.code === stored)) {
-        setCurrentLang(stored)
-      } else {
-        // Par défaut : espagnol comme langue principale
-        setCurrentLang("es")
-        localStorage.setItem("preferred_lang", "es")
-        document.cookie = "googtrans=/fr/es; path=/;"
+        activeLang = stored
       }
+    }
+    setCurrentLang(activeLang)
+
+    // Ne charger Google Translate que si l'utilisateur a choisi une langue étrangère (non espagnole)
+    if (activeLang === "es") {
+      return
     }
 
     // Définir la fonction globale requise par le script Google Translate
@@ -237,14 +238,14 @@ export function LanguageSelector({
           try {
             new (window as any).google.translate.TranslateElement(
               {
-                pageLanguage: "fr",
+                pageLanguage: "es",
                 includedLanguages: SUPPORTED_LANGUAGES.map((l) => l.code).join(","),
                 autoDisplay: false,
               },
               "google_translate_element"
             )
           } catch (e) {
-            console.warn("Erreur d'initialisation Google Translate:", e)
+            console.warn("Error al inicializar Google Translate:", e)
           }
         }
       }
@@ -309,8 +310,8 @@ export function LanguageSelector({
       const rootDomain =
         domainParts.length > 1 ? "." + domainParts.slice(-2).join(".") : hostname
 
-      if (langCode === "fr") {
-        // Retour au français d'origine : suppression propre des cookies
+      if (langCode === "es") {
+        // Retour à l'espagnol natif : suppression propre des cookies de traduction
         const paths = ["/", ""]
         const domains = [hostname, rootDomain, `.${hostname}`, ""]
 
@@ -321,10 +322,9 @@ export function LanguageSelector({
             }`
           })
         })
-        document.cookie = "googtrans=/fr/fr; path=/;"
       } else {
-        // Activation de la traduction vers la langue cible
-        const cookieVal = `/fr/${langCode}`
+        // Activation de la traduction vers la langue cible depuis l'espagnol natif
+        const cookieVal = `/es/${langCode}`
         document.cookie = `googtrans=${cookieVal}; path=/;`
         document.cookie = `googtrans=${cookieVal}; domain=${hostname}; path=/;`
         if (domainParts.length > 1) {
@@ -371,8 +371,8 @@ export function LanguageSelector({
         onClick={() => setIsOpen((prev) => !prev)}
         aria-expanded={isOpen}
         aria-haspopup="listbox"
-        aria-label={`Langue actuelle : ${selectedLang.name}. Cliquer pour changer de langue`}
-        title={`Traduire le site (Actuellement : ${selectedLang.name})`}
+        aria-label={`Idioma actual: ${selectedLang.name}. Haz clic para cambiar de idioma`}
+        title={`Cambiar idioma (Actual: ${selectedLang.name})`}
         className="language-toggle-btn inline-flex items-center gap-1.5 h-7 sm:h-8 px-2 sm:px-2.5 rounded-full bg-stone-800/90 hover:bg-stone-700 text-stone-200 hover:text-amber-400 border border-stone-700/80 transition-all shadow-sm active:scale-95 cursor-pointer select-none shrink-0"
       >
         <FlagIcon code={selectedLang.code} className="w-4 h-2.5 sm:w-4.5 sm:h-3 rounded-[2px]" />
@@ -400,7 +400,7 @@ export function LanguageSelector({
       {isOpen && (
         <div
           role="listbox"
-          aria-label="Sélectionner une langue de traduction"
+          aria-label="Seleccionar idioma"
           className="language-dropdown fixed top-12 left-3 right-3 max-w-[340px] mx-auto z-[120] rounded-2xl bg-[#1c1917] border border-stone-800 p-2 shadow-2xl animate-in fade-in zoom-in-95 duration-150 backdrop-blur-md sm:fixed-none sm:absolute sm:top-full sm:left-auto sm:right-0 sm:inset-x-auto sm:mt-1.5 sm:w-64 sm:max-w-none sm:rounded-xl sm:p-1.5"
         >
           {/* En-tête du menu avec bouton de fermeture sur mobile */}
@@ -408,17 +408,17 @@ export function LanguageSelector({
             <div className="flex items-center gap-1.5">
               <Globe className="w-3.5 h-3.5 text-amber-500" />
               <span className="text-[10px] uppercase font-black tracking-wider text-stone-300">
-                Traduction automatique
+                Idioma del sitio
               </span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-stone-800 text-stone-400">
-                {SUPPORTED_LANGUAGES.length} langues
+                {SUPPORTED_LANGUAGES.length} idiomas
               </span>
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
-                aria-label="Fermer le sélecteur de langue"
+                aria-label="Cerrar selector de idioma"
                 className="sm:hidden w-6 h-6 rounded-md bg-stone-800/80 text-stone-400 hover:text-stone-100 flex items-center justify-center"
               >
                 <X className="w-3.5 h-3.5" />

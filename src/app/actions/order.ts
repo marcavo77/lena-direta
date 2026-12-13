@@ -11,14 +11,14 @@ import type { Product } from "@/lib/supabase/database.types"
 
 // Schéma de validation Zod strict pour la création de commande
 const createOrderSchema = z.object({
-  customerName: z.string().min(2, "Le nom complet est obligatoire"),
-  customerEmail: z.string().email("Adresse email invalide"),
+  customerName: z.string().min(2, "El nombre completo es obligatorio"),
+  customerEmail: z.string().email("Dirección de correo electrónico no válida"),
   customerPhone: z
     .string()
-    .min(10, "Numéro de téléphone mobile obligatoire pour la prise de RDV transporteur"),
-  streetAddress: z.string().min(5, "L'adresse de livraison est obligatoire"),
-  postalCode: z.string().min(4, "Code postal obligatoire"),
-  city: z.string().min(2, "La ville est obligatoire"),
+    .min(10, "Teléfono móvil obligatorio para concertar la cita con el transportista"),
+  streetAddress: z.string().min(5, "La dirección de entrega es obligatoria"),
+  postalCode: z.string().min(4, "Código postal obligatorio"),
+  city: z.string().min(2, "La localidad es obligatoria"),
   deliveryNotes: z.string().optional(),
   fulfillmentMethod: z.enum(["delivery", "drive"]),
   preferredWeek: z.string().optional(),
@@ -29,7 +29,7 @@ const createOrderSchema = z.object({
       productId: z.string().uuid(),
       quantity: z.number().int().positive(),
     })
-  ).min(1, "Votre panier est vide"),
+  ).min(1, "Tu carrito está vacío"),
   promoCode: z.string().nullable().optional(),
   accessDiagnostic: z
     .object({
@@ -43,7 +43,7 @@ const createOrderSchema = z.object({
     })
     .optional()
     .nullable(),
-  accountPassword: z.string().min(6, "Le mot de passe doit comporter au moins 6 caractères").optional().nullable(),
+  accountPassword: z.string().min(6, "La contraseña debe tener al menos 6 caracteres").optional().nullable(),
   isExistingAccount: z.boolean().optional().default(false),
 })
 
@@ -91,7 +91,7 @@ export async function createOrder(input: CreateOrderInput) {
     if (authUser?.email === "admin@lena-directa.company" || authUser?.user_metadata?.role === "admin") {
       return {
         success: false,
-        error: "Compte Administrateur : Vous ne pouvez pas passer de commande avec un compte administrateur. Accédez à votre tableau de bord pour gérer les produits, clients et commandes.",
+        error: "Cuenta de Administrador: No puedes realizar un pedido con una cuenta de administrador. Accede a tu panel de control para gestionar productos, clientes y pedidos.",
       }
     }
 
@@ -104,7 +104,7 @@ export async function createOrder(input: CreateOrderInput) {
         return {
           success: false,
           requiresAccount: true,
-          error: "Veuillez définir un mot de passe (au moins 6 caractères) pour créer votre compte client et valider votre commande.",
+          error: "Por favor, define una contraseña (al menos 6 caracteres) para crear tu cuenta de cliente y validar tu pedido.",
         }
       }
 
@@ -118,7 +118,7 @@ export async function createOrder(input: CreateOrderInput) {
         if (signInErr || !signInData?.user) {
           return {
             success: false,
-            error: `Identifiants incorrects pour le compte ${cleanEmail}. Veuillez vérifier votre mot de passe habituel.`,
+            error: `Credenciales incorrectas para la cuenta ${cleanEmail}. Por favor, verifica tu contraseña habitual.`,
           }
         }
         activeUserId = signInData.user.id
@@ -148,13 +148,13 @@ export async function createOrder(input: CreateOrderInput) {
             } else {
               return {
                 success: false,
-                error: `Un compte client existe déjà avec l'adresse ${cleanEmail}. Veuillez cliquer sur "Déjà un compte ? Se connecter" et renseigner votre mot de passe habituel pour valider votre commande.`,
+                error: `Ya existe una cuenta de cliente con el correo ${cleanEmail}. Haz clic en "¿Ya tienes cuenta? Iniciar sesión" e introduce tu contraseña habitual para validar tu pedido.`,
               }
             }
           } else {
             return {
               success: false,
-              error: `Erreur lors de la création de votre compte : ${createAuthErr.message}`,
+              error: `Error al crear tu cuenta: ${createAuthErr.message}`,
             }
           }
         } else if (createdUserData?.user) {
@@ -220,7 +220,7 @@ export async function createOrder(input: CreateOrderInput) {
     }
 
     if (dbProducts.length === 0) {
-      return { success: false, error: "Impossible de récupérer les articles commandés." }
+      return { success: false, error: "No se han podido recuperar los artículos del pedido." }
     }
 
     // Calcul du sous-total
@@ -231,7 +231,7 @@ export async function createOrder(input: CreateOrderInput) {
     for (const rawItem of rawItems) {
       const prod = dbProducts.find((p) => p.id === rawItem.productId)
       if (!prod) {
-        return { success: false, error: `Produit introuvable (${rawItem.productId})` }
+        return { success: false, error: `Producto no encontrado (${rawItem.productId})` }
       }
       const lineTotal = prod.unit_price_cents * rawItem.quantity
       subtotalCents += lineTotal
@@ -240,7 +240,7 @@ export async function createOrder(input: CreateOrderInput) {
       snapshotItems.push({
         product_id: prod.id,
         name: prod.name,
-        wood_species: prod.species ? prod.species.join(", ") : "Feuillus durs",
+        wood_species: prod.species ? prod.species.join(", ") : "Frondosas duras",
         log_length_cm: prod.wood_length_cm,
         packaging: prod.packaging,
         unit_price_cents: prod.unit_price_cents,
@@ -353,7 +353,7 @@ export async function createOrder(input: CreateOrderInput) {
       console.error("Order insertion error:", insertErr)
       return {
         success: false,
-        error: "Erreur lors de l'enregistrement de votre commande. Veuillez réessayer.",
+        error: "Error al registrar tu pedido. Por favor, inténtalo de nuevo.",
       }
     }
 
@@ -388,7 +388,7 @@ export async function createOrder(input: CreateOrderInput) {
     console.error("Server error creating order:", err)
     return {
       success: false,
-      error: "Une erreur inattendue est survenue lors du traitement.",
+      error: "Se ha producido un error inesperado durante el procesamiento.",
     }
   }
 }
@@ -400,7 +400,7 @@ export async function notifyTransferSent(orderId: string, reference?: string) {
   try {
     const idCheck = z.string().uuid().safeParse(orderId)
     if (!idCheck.success) {
-      return { success: false, error: "Identifiant de commande invalide." }
+      return { success: false, error: "Identificador de pedido no válido." }
     }
 
     const adminSupabase = createAdminClient()
@@ -412,12 +412,12 @@ export async function notifyTransferSent(orderId: string, reference?: string) {
       .single()
 
     if (fetchErr || !existing) {
-      return { success: false, error: "Commande introuvable." }
+      return { success: false, error: "Pedido no encontrado." }
     }
 
     const noteAppend = reference
-      ? `\nVirement bancaire signalé par le client (Réf: ${reference.trim()}) le ${new Date().toLocaleString("fr-FR")}`
-      : `\nVirement bancaire signalé par le client le ${new Date().toLocaleString("fr-FR")}`
+      ? `\nTransferencia bancaria notificada por el cliente (Ref.: ${reference.trim()}) el ${new Date().toLocaleString("es-ES")}`
+      : `\nTransferencia bancaria notificada por el cliente el ${new Date().toLocaleString("es-ES")}`
 
     const updatedNotes = ((existing.admin_notes || "") + noteAppend).trim()
     const notifiedAt = new Date().toISOString()
@@ -434,7 +434,7 @@ export async function notifyTransferSent(orderId: string, reference?: string) {
 
     if (updateErr) {
       console.error("Error updating transfer notified status:", updateErr)
-      return { success: false, error: "Erreur lors de la mise à jour du statut." }
+      return { success: false, error: "Error al actualizar el estado." }
     }
 
     // Alerte email immédiate à l'admin sur contact@lena-directa.company
@@ -462,7 +462,7 @@ export async function notifyTransferSent(orderId: string, reference?: string) {
     }
   } catch (err) {
     console.error("notifyTransferSent error:", err)
-    return { success: false, error: "Erreur serveur lors de la notification." }
+    return { success: false, error: "Error del servidor al enviar la notificación." }
   }
 }
 

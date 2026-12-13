@@ -6,7 +6,7 @@ export default function Loading() {
         <div className="absolute inset-0 rounded-xl border-t-2 border-amber-500 animate-spin" />
       </div>
       <div className="text-xs font-bold uppercase tracking-widest text-stone-400 animate-pulse">
-        Chargement scierie...
+        Cargando aserradero...
       </div>
     </div>
   )

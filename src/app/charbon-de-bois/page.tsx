@@ -18,9 +18,9 @@ import {
 } from "lucide-react"
 
 export const metadata = {
-  title: "Charbon de Bois Hexagonal Restaurant & Artisanal | LeñaDirecta",
+  title: "Carbón Vegetal Hexagonal para Restauración y Artesanal | LeñaDirecta",
   description:
-    "Briquettes de charbon de bois hexagonal extrudé avec trou central (effet cheminée) et charbon artisanal français. Plus de 5h de braises vives, zéro fumée, résidu cendre < 4%. Sacs 10kg et palettes pro.",
+    "Briquetas de carbón vegetal hexagonal extrusionado con orificio central (efecto chimenea) y carbón artesanal. Más de 5h de brasas vivas, cero humo, ceniza < 4%. Sacos de 10 kg y palés profesionales.",
 }
 
 // Rendu dynamique temps réel pour refléter immédiatement toute mise à jour catalogue
@@ -40,14 +40,14 @@ export default async function CharbonDeBoisPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <nav className="flex items-center gap-2 text-xs text-stone-400 font-medium">
               <Link href="/" className="hover:text-amber-400 transition-colors">
-                Accueil
+                Inicio
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
               <Link href="/catalogue" className="hover:text-amber-400 transition-colors">
-                Boutique
+                Tienda
               </Link>
               <ChevronRight className="w-3.5 h-3.5 text-stone-600" />
-              <span className="text-stone-200">Charbon de Bois &amp; Briquettes Hexagonales</span>
+              <span className="text-stone-200">Carbón Vegetal y Briquetas Hexagonales</span>
             </nav>
           </div>
         </div>
@@ -60,35 +60,35 @@ export default async function CharbonDeBoisPage() {
               <div className="lg:col-span-7 space-y-4">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-stone-900 border border-amber-500/40 text-amber-400 text-xs font-bold uppercase tracking-wider">
                   <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                  <span>Qualité Restauration &amp; Barbecue Pro</span>
+                  <span>Calidad Restauración y Barbacoa Profesional</span>
                 </div>
 
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-stone-100 tracking-tight leading-tight">
-                  Charbon de Bois Hexagonal Extrudé &amp; Artisanal
+                  Carbón Vegetal Hexagonal Extrusionado y Artesanal
                 </h1>
 
                 <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
-                  Briquettes hexagonales dures avec trou central effet cheminée, issues de sciures de bois dur densifiées sous très haute pression sans colle ni adjuvant.
-                  Idéal pour les restaurants de grillades, rôtisseries, barbecues Kamado et cuissons lentes.
+                  Briquetas hexagonales duras con orificio central de efecto chimenea, elaboradas con serrín de madera dura densificado a altísima presión sin colas ni aditivos.
+                  Ideal para restaurantes de brasas, asadores, barbacoas Kamado y cocciones lentas.
                 </p>
 
                 {/* 4 Puces Métier Fortes */}
                 <div className="grid grid-cols-2 gap-3 pt-2 text-xs font-bold text-stone-300">
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Clock className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Braises vives 5h à 6h</span>
+                    <span>Brasas vivas de 5h a 6h</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Wind className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Zéro fumée ni odeur parasite</span>
+                    <span>Cero humo ni olores extraños</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <Flame className="w-4 h-4 text-amber-500 shrink-0" />
-                    <span>Chaleur constante &gt; 350°C</span>
+                    <span>Calor constante &gt; 350 °C</span>
                   </div>
                   <div className="flex items-center gap-2 bg-stone-900/90 border border-stone-800 p-2.5 rounded-lg">
                     <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                    <span>Taux de cendre &lt; 4%</span>
+                    <span>Tasa de ceniza &lt; 4%</span>
                   </div>
                 </div>
               </div>
@@ -98,7 +98,7 @@ export default async function CharbonDeBoisPage() {
                 <div className="relative aspect-4/3 sm:aspect-16/10 rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 shadow-2xl">
                   <Image
                     src="/images/products/charbon-hexagonal-extrude.png"
-                    alt="Briquettes de charbon de bois hexagonal extrudé avec trou central"
+                    alt="Briquetas de carbón vegetal hexagonal extrusionado con orificio central"
                     fill
                     priority
                     className="object-cover object-center"
@@ -106,10 +106,10 @@ export default async function CharbonDeBoisPage() {
                   />
                   <div className="absolute bottom-3 left-3 right-3 bg-stone-950/90 border border-stone-800 backdrop-blur-sm p-3 rounded-xl flex items-center justify-between text-xs">
                     <div>
-                      <div className="font-bold text-stone-100">Trou Central Effet Cheminée</div>
-                      <div className="text-[11px] text-stone-400">Allumage rapide et circulation d&apos;air continue</div>
+                      <div className="font-bold text-stone-100">Orificio Central Efecto Chimenea</div>
+                      <div className="text-[11px] text-stone-400">Encendido rápido y circulación de aire continua</div>
                     </div>
-                    <span className="text-amber-400 font-extrabold shrink-0">100% Bois Dur</span>
+                    <span className="text-amber-400 font-extrabold shrink-0">100% Madera Dura</span>
                   </div>
                 </div>
               </div>
@@ -123,14 +123,14 @@ export default async function CharbonDeBoisPage() {
             <div>
               <div className="flex items-center gap-2 text-amber-500 text-xs font-bold uppercase tracking-wider mb-1.5">
                 <Award className="w-4 h-4" />
-                <span>Nos Conditionnements &amp; Tarifs Directs</span>
+                <span>Nuestros Formatos y Precios Directos</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight">
-                Gamme Charbon Hexagonal &amp; Artisanal
+                Gama de Carbón Hexagonal y Artesanal
               </h2>
             </div>
             <span className="text-xs text-stone-400 font-medium">
-              {charcoalProducts.length} références disponibles en stock
+              {charcoalProducts.length} referencias disponibles en stock
             </span>
           </div>
 
@@ -146,13 +146,13 @@ export default async function CharbonDeBoisPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="max-w-3xl mx-auto text-center mb-10">
               <span className="text-amber-500 text-xs font-bold uppercase tracking-wider">
-                Expertise &amp; Rôtisserie
+                Experiencia y Asador
               </span>
               <h3 className="text-2xl sm:text-3xl font-black text-stone-100 mt-1">
-                Pourquoi les Restaurateurs Préfèrent le Charbon Hexagonal Extrudé ?
+                ¿Por Qué los Restauradores Prefieren el Carbón Hexagonal Extrusionado?
               </h3>
               <p className="text-xs sm:text-sm text-stone-400 mt-2">
-                Comparé au charbon de bois classique en morceaux aléatoires, le charbon extrudé offre une régularité de braise et une rentabilité sans comparaison.
+                Frente al carbón vegetal convencional en trozos irregulares, el carbón extrusionado ofrece una regularidad de brasa y una rentabilidad sin comparación.
               </p>
             </div>
 
@@ -161,9 +161,9 @@ export default async function CharbonDeBoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-4">
                   <Flame className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Autonomie Record (5h à 6h)</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Autonomía Récord (5h a 6h)</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Grâce à une densité deux fois supérieure au bois brut, un seul chargement suffit pour tout un service de restauration ou une longue séance de fumage / cuisson lente.
+                  Gracias a una densidad dos veces superior a la madera en bruto, una sola carga basta para todo un servicio de restauración o una larga sesión de ahumado o cocción lenta.
                 </p>
               </div>
 
@@ -171,9 +171,9 @@ export default async function CharbonDeBoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-4">
                   <Wind className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Zéro Fumée &amp; Goût Pur</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Cero Humo y Sabor Puro</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  Totalement exempt de goudrons, liants ou colles chimiques. La combustion ne dégage aucune odeur âcre, préservant ainsi la saveur authentique de vos viandes, poissons et légumes.
+                  Totalmente libre de alquitranes, aglutinantes o colas químicas. La combustión no desprende ningún olor acre, preservando el sabor auténtico de tus carnes, pescados y verduras.
                 </p>
               </div>
 
@@ -181,9 +181,9 @@ export default async function CharbonDeBoisPage() {
                 <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 flex items-center justify-center mb-4">
                   <Zap className="w-5 h-5" />
                 </div>
-                <h4 className="font-bold text-stone-100 text-base mb-2">Économie de Consommation (-40%)</h4>
+                <h4 className="font-bold text-stone-100 text-base mb-2">Ahorro de Consumo (-40%)</h4>
                 <p className="text-xs text-stone-400 leading-relaxed">
-                  La forme géométrique uniforme et la teneur élevée en carbone fixe (&gt; 85%) réduisent de 40% la masse de combustible nécessaire par rapport au charbon de bois standard.
+                  Su forma geométrica uniforme y su alto contenido en carbono fijo (&gt; 85%) reducen en un 40% la masa de combustible necesaria frente al carbón vegetal estándar.
                 </p>
               </div>
             </div>
@@ -196,13 +196,13 @@ export default async function CharbonDeBoisPage() {
             <div className="space-y-2 max-w-xl">
               <div className="flex items-center gap-2 text-amber-500 text-xs font-bold uppercase tracking-wider">
                 <Truck className="w-4 h-4" />
-                <span>Logistique &amp; Déchargement Scierie</span>
+                <span>Logística y Descarga de Aserradero</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-stone-100">
-                Livraison à Domicile ou Retrait Dépôt (-40€)
+                Entrega a Domicilio o Recogida en Almacén (-40 €)
               </h3>
               <p className="text-xs sm:text-sm text-stone-400">
-                Vos sacs ou palettes de charbon sont acheminés par camion avec chariot élévateur tout-terrain embarqué pour une dépose directe dans votre cour, abri ou garage.
+                Tus sacos o palés de carbón se entregan en camión con carretilla elevadora todoterreno embarcada para una descarga directa en tu patio, porche o garaje.
               </p>
             </div>
 
@@ -211,13 +211,13 @@ export default async function CharbonDeBoisPage() {
                 href="/catalogue"
                 className="bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold px-5 py-3 rounded-xl text-xs sm:text-sm transition-all shadow-md"
               >
-                Voir tout le catalogue
+                Ver todo el catálogo
               </Link>
               <Link
                 href="/nos-depots"
                 className="bg-stone-900 hover:bg-stone-800 text-stone-200 border border-stone-700 font-bold px-4 py-3 rounded-xl text-xs sm:text-sm transition-all"
               >
-                Nos 4 Dépôts Drive
+                Nuestros 4 Almacenes Drive
               </Link>
             </div>
           </div>
