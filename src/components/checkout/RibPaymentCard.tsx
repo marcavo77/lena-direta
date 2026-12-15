@@ -25,10 +25,10 @@ export function RibPaymentCard({
 }: RibPaymentCardProps) {
   const [copiedField, setCopiedField] = useState<string | null>(null)
 
-  const iban = "ES55 0182 0564 9002 0154 6357"
+  const iban = "ES46 0182 0303 3902 0162 9095"
   const bic = "BBVAESMM"
-  const titulaire = "Javier Valles Escriche"
-  const banque = "Transferencia SEPA Directa"
+  const titulaire = "MARIA MADALENA ALVES VIEIRA DA COSTA"
+  const banque = "Banco BBVA"
 
   const copyToClipboard = (text: string, fieldName: string) => {
     navigator.clipboard.writeText(text)

@@ -318,9 +318,10 @@ export async function sendOrderCreatedEmails(data: {
       </table>
       <div style="background-color:#121110;border:1px solid #d97706;border-radius:12px;padding:16px;font-size:12px;line-height:1.6;margin-bottom:18px;">
         <strong style="color:#f59e0b;display:block;margin-bottom:6px;text-transform:uppercase;">Datos Bancarios para la transferencia:</strong>
-        Titular: <strong style="color:#f5f5f4;">Javier Valles Escriche</strong><br />
-        IBAN: <strong style="color:#f59e0b;font-family:monospace;">ES55 0182 0564 9002 0154 6357</strong><br />
-        BIC: <strong style="color:#f5f5f4;font-family:monospace;">BBVAESMM</strong><br />
+        Titular: <strong style="color:#f5f5f4;">MARIA MADALENA ALVES VIEIRA DA COSTA</strong><br />
+        Banco: Banco BBVA<br />
+        IBAN: <strong style="color:#f59e0b;font-family:monospace;">ES46 0182 0303 3902 0162 9095</strong><br />
+        SWIFT: <strong style="color:#f5f5f4;font-family:monospace;">BBVAESMM</strong><br />
         Concepto obligatorio: <strong style="color:#f5f5f4;font-family:monospace;">${escapeHtml(data.orderNumber)}</strong>
       </div>
       <div style="text-align:center;">

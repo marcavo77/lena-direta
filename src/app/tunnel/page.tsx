@@ -1085,7 +1085,7 @@ export default function CheckoutTunnelPage() {
                             </span>
                           </div>
                           <div className="text-xs text-stone-400 mt-0.5">
-                            Pago directo por transferencia bancaria SEPA. Datos bancarios facilitados en la confirmación con referencia única.
+                            Pago directo por transferencia bancaria SEPA (Banco BBVA). Datos bancarios facilitados en la confirmación con referencia única.
                           </div>
                         </div>
                       </div>
@@ -1096,15 +1096,15 @@ export default function CheckoutTunnelPage() {
                       <div className="mt-3.5 pt-3 border-t border-amber-500/20 text-xs text-stone-300 grid grid-cols-1 sm:grid-cols-3 gap-2 bg-stone-950/60 p-3 rounded-lg font-mono">
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">Titular</span>
-                          <span className="font-bold text-stone-200">Javier Valles Escriche</span>
+                          <span className="font-bold text-stone-200">MARIA MADALENA ALVES VIEIRA DA COSTA</span>
                         </div>
                         <div>
-                          <span className="text-[10px] uppercase text-stone-500 font-sans block">BIC / SWIFT</span>
-                          <span className="text-stone-300">BBVAESMM</span>
+                          <span className="text-[10px] uppercase text-stone-500 font-sans block">Banco • SWIFT</span>
+                          <span className="text-stone-300">Banco BBVA • BBVAESMM</span>
                         </div>
                         <div>
                           <span className="text-[10px] uppercase text-stone-500 font-sans block">Inicio IBAN</span>
-                          <span className="text-amber-400 font-bold">ES55 0182 0564 ...</span>
+                          <span className="text-amber-400 font-bold">ES46 0182 0303 ...</span>
                         </div>
                       </div>
                     )}
